@@ -1,26 +1,26 @@
 {
- "generated": "2026-12-11 04:30 UTC",
- "data_version": "2026-12-11",
+ "generated": "2026-12-12 04:20 UTC",
+ "data_version": "2026-12-12",
  "counts": {
   "hidden": 10,
-  "veterans-day": 275,
+  "veterans-day": 227,
   "travel": 3,
   "free": 13,
   "discount": 6,
   "crawled": 58
  },
- "total": 365,
+ "total": 317,
  "stats": {
-  "brand_confirmed": 39,
-  "over_20": 83,
+  "brand_confirmed": 41,
+  "over_20": 78,
   "stale": 6,
   "distinct_sites": 127,
   "source_pages": 44,
   "source_pages_read": 41
  },
  "watch": {
-  "checked": "2026-12-11",
-  "run_utc": "2026-12-11T04:27Z",
+  "checked": "2026-12-12",
+  "run_utc": "2026-12-12T04:17Z",
   "source": "https://news.va.gov/150505/2026-veterans-day-discounts-free-meals-offers/",
   "new_names": [],
   "held_single_source": [
@@ -80,55 +80,55 @@
     "url": "https://dealhack.com/blog/military-discounts-guide",
     "kind": "directory",
     "rows": 32,
-    "last_try": "2026-12-11T04:27Z",
-    "last_ok": "2026-12-11T04:27Z",
+    "last_try": "2026-12-12T04:17Z",
+    "last_ok": "2026-12-12T04:17Z",
     "carried_from": null
    },
    {
     "url": "https://hip2save.com/deals/military-discounts/",
     "kind": "directory",
     "rows": 9,
-    "last_try": "2026-12-11T04:27Z",
-    "last_ok": "2026-12-11T04:27Z",
+    "last_try": "2026-12-12T04:17Z",
+    "last_ok": "2026-12-12T04:17Z",
     "carried_from": null
    },
    {
     "url": "https://www.military.com/discounts/best-military-discounts-clothes.html",
     "kind": "directory",
     "rows": 1,
-    "last_try": "2026-12-11T04:27Z",
-    "last_ok": "2026-12-11T04:27Z",
+    "last_try": "2026-12-12T04:17Z",
+    "last_ok": "2026-12-12T04:17Z",
     "carried_from": null
    },
    {
     "url": "https://news.va.gov/85765/veteran-discounts-available-year-round/",
     "kind": "directory",
     "rows": 34,
-    "last_try": "2026-12-11T04:27Z",
-    "last_ok": "2026-12-11T04:27Z",
+    "last_try": "2026-12-12T04:17Z",
+    "last_ok": "2026-12-12T04:17Z",
     "carried_from": null
    },
    {
     "url": "https://www.wearethemighty.com/entertainment/our-huge-list-of-year-round-military-freebies-discounts-and-deals/",
     "kind": "directory",
     "rows": 12,
-    "last_try": "2026-12-11T04:27Z",
-    "last_ok": "2026-12-11T04:27Z",
+    "last_try": "2026-12-12T04:17Z",
+    "last_ok": "2026-12-12T04:17Z",
     "carried_from": null
    },
    {
     "url": "https://www.dealnews.com/features/Oorah-Ka-Ching-Guide-to-Military-Discounts/1114657.html",
     "kind": "directory",
     "rows": 22,
-    "last_try": "2026-12-11T04:27Z",
-    "last_ok": "2026-12-11T04:27Z",
+    "last_try": "2026-12-12T04:17Z",
+    "last_ok": "2026-12-12T04:17Z",
     "carried_from": null
    },
    {
     "url": "https://usmilitary.com/top-25-military-discounts/",
     "kind": "directory",
     "rows": null,
-    "last_try": "2026-12-11T04:27Z",
+    "last_try": "2026-12-12T04:17Z",
     "last_ok": "2026-11-08T20:11Z",
     "carried_from": null
    },
@@ -136,191 +136,191 @@
     "url": "https://militaryfamilies.com/?p=32765",
     "kind": "directory",
     "rows": 4,
-    "last_try": "2026-12-11T04:27Z",
-    "last_ok": "2026-12-11T04:27Z",
+    "last_try": "2026-12-12T04:17Z",
+    "last_ok": "2026-12-12T04:17Z",
     "carried_from": null
    },
    {
     "url": "https://barbend.com/?p=218235",
     "kind": "directory",
     "rows": 0,
-    "last_try": "2026-12-11T04:27Z",
-    "last_ok": "2026-12-11T04:27Z",
+    "last_try": "2026-12-12T04:17Z",
+    "last_ok": "2026-12-12T04:17Z",
     "carried_from": null
    },
    {
     "url": "https://www.honestmos.com/resources/veteran-discounts/category/clothing-apparel",
     "kind": "directory",
     "rows": 1,
-    "last_try": "2026-12-11T04:27Z",
-    "last_ok": "2026-12-11T04:27Z",
+    "last_try": "2026-12-12T04:17Z",
+    "last_ok": "2026-12-12T04:17Z",
     "carried_from": null
    },
    {
     "url": "https://www.sheerid.com/?p=71432",
     "kind": "directory",
     "rows": 13,
-    "last_try": "2026-12-11T04:27Z",
-    "last_ok": "2026-12-11T04:27Z",
+    "last_try": "2026-12-12T04:17Z",
+    "last_ok": "2026-12-12T04:17Z",
     "carried_from": null
    },
    {
     "url": "https://veteran.com/military-discounts/",
     "kind": "directory",
     "rows": 2,
-    "last_try": "2026-12-11T04:27Z",
-    "last_ok": "2026-12-11T04:27Z",
+    "last_try": "2026-12-12T04:17Z",
+    "last_ok": "2026-12-12T04:17Z",
     "carried_from": null
    },
    {
     "url": "https://couponfollow.com/research/best-military-discounts",
     "kind": "directory",
     "rows": 2,
-    "last_try": "2026-12-11T04:27Z",
-    "last_ok": "2026-12-11T04:27Z",
+    "last_try": "2026-12-12T04:17Z",
+    "last_ok": "2026-12-12T04:17Z",
     "carried_from": null
    },
    {
     "url": "https://www.operationmilitarykids.org/military-veterans-discounts/",
     "kind": "directory",
     "rows": 3,
-    "last_try": "2026-12-11T04:27Z",
-    "last_ok": "2026-12-11T04:27Z",
+    "last_try": "2026-12-12T04:17Z",
+    "last_ok": "2026-12-12T04:17Z",
     "carried_from": null
    },
    {
     "url": "https://claimraven.com/military-discounts",
     "kind": "directory",
     "rows": 0,
-    "last_try": "2026-12-11T04:27Z",
-    "last_ok": "2026-12-11T04:27Z",
+    "last_try": "2026-12-12T04:17Z",
+    "last_ok": "2026-12-12T04:17Z",
     "carried_from": null
    },
    {
     "url": "https://vetunlock.com/blog/year-round-veteran-discounts-2026-complete-guide",
     "kind": "directory",
     "rows": 7,
-    "last_try": "2026-12-11T04:27Z",
-    "last_ok": "2026-12-11T04:27Z",
+    "last_try": "2026-12-12T04:17Z",
+    "last_ok": "2026-12-12T04:17Z",
     "carried_from": null
    },
    {
     "url": "https://guidetobargain.com/guides/military-discounts",
     "kind": "directory",
     "rows": 4,
-    "last_try": "2026-12-11T04:27Z",
-    "last_ok": "2026-12-11T04:27Z",
+    "last_try": "2026-12-12T04:17Z",
+    "last_ok": "2026-12-12T04:17Z",
     "carried_from": null
    },
    {
     "url": "https://savingsgrove.com/blogs/guides/military-discount-list",
     "kind": "directory",
     "rows": 5,
-    "last_try": "2026-12-11T04:27Z",
-    "last_ok": "2026-12-11T04:27Z",
+    "last_try": "2026-12-12T04:17Z",
+    "last_ok": "2026-12-12T04:17Z",
     "carried_from": null
    },
    {
     "url": "https://www.veteransbenefitskb.com/discounts-deals",
     "kind": "directory",
     "rows": 72,
-    "last_try": "2026-12-11T04:27Z",
-    "last_ok": "2026-12-11T04:27Z",
+    "last_try": "2026-12-12T04:17Z",
+    "last_ok": "2026-12-12T04:17Z",
     "carried_from": null
    },
    {
     "url": "https://www.dealnews.com/features/discounts/military-discounts/",
     "kind": "directory",
     "rows": 22,
-    "last_try": "2026-12-11T04:27Z",
-    "last_ok": "2026-12-11T04:27Z",
+    "last_try": "2026-12-12T04:17Z",
+    "last_ok": "2026-12-12T04:17Z",
     "carried_from": null
    },
    {
     "url": "https://www.military.com/discounts/best-retail-military-discounts.html",
     "kind": "directory",
     "rows": 0,
-    "last_try": "2026-12-11T04:27Z",
-    "last_ok": "2026-12-11T04:27Z",
+    "last_try": "2026-12-12T04:17Z",
+    "last_ok": "2026-12-12T04:17Z",
     "carried_from": null
    },
    {
     "url": "https://www.militarybenefit.org/get-educated/military-discounts/",
     "kind": "directory",
     "rows": 0,
-    "last_try": "2026-12-11T04:27Z",
-    "last_ok": "2026-12-11T04:27Z",
+    "last_try": "2026-12-12T04:17Z",
+    "last_ok": "2026-12-12T04:17Z",
     "carried_from": null
    },
    {
     "url": "https://baseneed.com/blog/military-discounts-2026-complete-list",
     "kind": "directory",
     "rows": 2,
-    "last_try": "2026-12-11T04:27Z",
-    "last_ok": "2026-12-11T04:27Z",
+    "last_try": "2026-12-12T04:17Z",
+    "last_ok": "2026-12-12T04:17Z",
     "carried_from": null
    },
    {
     "url": "https://storepolicies.com/discounts-for-soldiers/",
     "kind": "directory",
     "rows": 6,
-    "last_try": "2026-12-11T04:27Z",
-    "last_ok": "2026-12-11T04:27Z",
+    "last_try": "2026-12-12T04:17Z",
+    "last_ok": "2026-12-12T04:17Z",
     "carried_from": null
    },
    {
     "url": "https://news.va.gov/150505/2026-veterans-day-discounts-free-meals-offers/",
     "kind": "veterans-day",
     "rows": 55,
-    "last_try": "2026-12-11T04:27Z",
-    "last_ok": "2026-12-11T04:27Z",
+    "last_try": "2026-12-12T04:17Z",
+    "last_ok": "2026-12-12T04:17Z",
     "carried_from": null
    },
    {
     "url": "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html",
     "kind": "veterans-day",
     "rows": 198,
-    "last_try": "2026-12-11T04:27Z",
-    "last_ok": "2026-12-11T04:27Z",
+    "last_try": "2026-12-12T04:17Z",
+    "last_ok": "2026-12-12T04:17Z",
     "carried_from": null
    },
    {
     "url": "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/",
     "kind": "veterans-day",
-    "rows": 143,
-    "last_try": "2026-12-11T04:27Z",
-    "last_ok": "2026-12-11T04:27Z",
+    "rows": 3,
+    "last_try": "2026-12-12T04:17Z",
+    "last_ok": "2026-12-12T04:17Z",
     "carried_from": null
    },
    {
     "url": "https://calegion.org/veterans-day-2026-discounts-and-deals-for-veterans-and-service-members/",
     "kind": "veterans-day",
     "rows": 120,
-    "last_try": "2026-12-11T04:27Z",
-    "last_ok": "2026-12-11T04:27Z",
+    "last_try": "2026-12-12T04:17Z",
+    "last_ok": "2026-12-12T04:17Z",
     "carried_from": null
    },
    {
     "url": "https://usveteransmagazine.com/usvm/veterans-day-discounts-and-freebies-2026/",
     "kind": "veterans-day",
     "rows": 70,
-    "last_try": "2026-12-11T04:27Z",
-    "last_ok": "2026-12-11T04:27Z",
+    "last_try": "2026-12-12T04:17Z",
+    "last_ok": "2026-12-12T04:17Z",
     "carried_from": null
    },
    {
     "url": "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/",
     "kind": "veterans-day",
     "rows": 145,
-    "last_try": "2026-12-11T04:27Z",
-    "last_ok": "2026-12-11T04:27Z",
+    "last_try": "2026-12-12T04:17Z",
+    "last_ok": "2026-12-12T04:17Z",
     "carried_from": null
    },
    {
     "url": "https://freshcalendars.com/news/veterans-day-free-meals-discounts/",
     "kind": "veterans-day",
     "rows": null,
-    "last_try": "2026-12-11T04:27Z",
+    "last_try": "2026-12-12T04:17Z",
     "last_ok": "2026-11-14T06:24Z",
     "carried_from": null
    },
@@ -328,95 +328,95 @@
     "url": "https://veteransdaydeals.us/free-meals/",
     "kind": "veterans-day",
     "rows": 85,
-    "last_try": "2026-12-11T04:27Z",
-    "last_ok": "2026-12-11T04:27Z",
+    "last_try": "2026-12-12T04:17Z",
+    "last_ok": "2026-12-12T04:17Z",
     "carried_from": null
    },
    {
     "url": "https://www.dinova.com/dining-guide/veterans-day-guide/",
     "kind": "veterans-day",
     "rows": 8,
-    "last_try": "2026-12-11T04:27Z",
-    "last_ok": "2026-12-11T04:27Z",
+    "last_try": "2026-12-12T04:17Z",
+    "last_ok": "2026-12-12T04:17Z",
     "carried_from": null
    },
    {
     "url": "https://blog.ahrn.com/veterans-day-discounts/",
     "kind": "veterans-day",
     "rows": 11,
-    "last_try": "2026-12-11T04:27Z",
-    "last_ok": "2026-12-11T04:27Z",
+    "last_try": "2026-12-12T04:17Z",
+    "last_ok": "2026-12-12T04:17Z",
     "carried_from": null
    },
    {
     "url": "https://www.militarytoolkit.com/guides/veterans-day-free-meals-discounts-2026",
     "kind": "veterans-day",
     "rows": 15,
-    "last_try": "2026-12-11T04:27Z",
-    "last_ok": "2026-12-11T04:27Z",
+    "last_try": "2026-12-12T04:17Z",
+    "last_ok": "2026-12-12T04:17Z",
     "carried_from": null
    },
    {
     "url": "https://veteransdmv.com/veterans-day-discounts/",
     "kind": "veterans-day",
     "rows": 237,
-    "last_try": "2026-12-11T04:27Z",
-    "last_ok": "2026-12-11T04:27Z",
+    "last_try": "2026-12-12T04:17Z",
+    "last_ok": "2026-12-12T04:17Z",
     "carried_from": null
    },
    {
     "url": "https://www.combatfitness.co/post/veterans-day",
     "kind": "veterans-day",
     "rows": 32,
-    "last_try": "2026-12-11T04:27Z",
-    "last_ok": "2026-12-11T04:27Z",
+    "last_try": "2026-12-12T04:17Z",
+    "last_ok": "2026-12-12T04:17Z",
     "carried_from": null
    },
    {
     "url": "https://saltyvagabonds.com/veterans-day-freebies-and-deals-for-2024/",
     "kind": "veterans-day",
     "rows": 157,
-    "last_try": "2026-12-11T04:27Z",
-    "last_ok": "2026-12-11T04:27Z",
+    "last_try": "2026-12-12T04:17Z",
+    "last_ok": "2026-12-12T04:17Z",
     "carried_from": null
    },
    {
     "url": "https://themilitarywallet.com/veterans-day-retail-discounts/",
     "kind": "veterans-day",
     "rows": 251,
-    "last_try": "2026-12-11T04:27Z",
-    "last_ok": "2026-12-11T04:27Z",
+    "last_try": "2026-12-12T04:17Z",
+    "last_ok": "2026-12-12T04:17Z",
     "carried_from": null
    },
    {
     "url": "https://www.military.com/veterans-day/retailers-veterans-day-military-discounts.html",
     "kind": "veterans-day",
     "rows": 40,
-    "last_try": "2026-12-11T04:27Z",
-    "last_ok": "2026-12-11T04:27Z",
+    "last_try": "2026-12-12T04:17Z",
+    "last_ok": "2026-12-12T04:17Z",
     "carried_from": null
    },
    {
     "url": "https://valoannetwork.com/veterans-day-deals-2026/",
     "kind": "veterans-day",
     "rows": 128,
-    "last_try": "2026-12-11T04:27Z",
-    "last_ok": "2026-12-11T04:27Z",
+    "last_try": "2026-12-12T04:17Z",
+    "last_ok": "2026-12-12T04:17Z",
     "carried_from": null
    },
    {
     "url": "https://thekrazycouponlady.com/tips/money/35-veterans-day-freebies-free-oil-change-flu-shot-dinner-dessert",
     "kind": "veterans-day",
     "rows": 20,
-    "last_try": "2026-12-11T04:27Z",
-    "last_ok": "2026-12-11T04:27Z",
+    "last_try": "2026-12-12T04:17Z",
+    "last_ok": "2026-12-12T04:17Z",
     "carried_from": null
    },
    {
     "url": "https://www.hotdeals.com/blog/veterans-day-deals/",
     "kind": "veterans-day",
     "rows": null,
-    "last_try": "2026-12-11T04:27Z",
+    "last_try": "2026-12-12T04:17Z",
     "last_ok": "2026-11-08T20:11Z",
     "carried_from": null
    },
@@ -424,8 +424,8 @@
     "url": "https://fedratecalc.com/veterans-day-free-meals-2026/",
     "kind": "veterans-day",
     "rows": 18,
-    "last_try": "2026-12-11T04:27Z",
-    "last_ok": "2026-12-11T04:27Z",
+    "last_try": "2026-12-12T04:17Z",
+    "last_ok": "2026-12-12T04:17Z",
     "carried_from": null
    }
   ],
@@ -445,7 +445,7 @@
   ],
   "counts": {
    "directory_listed": 58,
-   "veterans_day_listed": 219,
+   "veterans_day_listed": 171,
    "held": 50,
    "sources_read": 41,
    "sources_carried": 0,
@@ -889,7 +889,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -898,14 +898,13 @@
    "id": "auto-vd-110-grill",
    "name": "110 Grill",
    "category": "food",
-   "offer": "Veterans Day offer; the lists word the terms differently. Named on 3 independent lists. Confirm with your location.",
+   "offer": "Veterans Day offer; the lists word the terms differently. Named on 2 independent lists. Confirm with your location.",
    "osm_brand": [
     "110 Grill"
    ],
    "source_url": "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=110%20Grill",
    "sources": [
     "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=110%20Grill",
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=110%20Grill",
     "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=110%20Grill"
    ],
    "kind": "veterans-day"
@@ -920,7 +919,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -929,14 +928,13 @@
    "id": "auto-vd-151-coffee",
    "name": "151 Coffee",
    "category": "food",
-   "offer": "Free drink. Bring proof of service. Named on 3 independent lists. Confirm with your location.",
+   "offer": "Free drink. Bring proof of service. Named on 2 independent lists. Confirm with your location.",
    "osm_brand": [
     "151 Coffee"
    ],
    "source_url": "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=151%20Coffee",
    "sources": [
     "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=151%20Coffee",
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=151%20Coffee",
     "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=151%20Coffee"
    ],
    "kind": "veterans-day"
@@ -950,7 +948,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -981,7 +979,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -990,7 +988,7 @@
    "id": "auto-vd-54th-street-grill",
    "name": "54th Street Grill",
    "category": "food",
-   "offer": "15% off. Dine-in only. Bring proof of service. Named on 5 independent lists, 2 of them with this offer. Confirm with your location.",
+   "offer": "$10 off. Dine-in only. Bring proof of service. Named on 4 independent lists. Confirm with your location.",
    "osm_brand": [
     "54th Street Grill"
    ],
@@ -999,11 +997,9 @@
     "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=54th%20Street%20Grill",
     "https://veteransdmv.com/veterans-day-discounts/#:~:text=54th%20Street%20Grill",
     "https://valoannetwork.com/veterans-day-deals-2026/#:~:text=54th%20Street%20Grill",
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=54th%20Street%20Grill%20%26%20Bar",
     "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=54th%20Street%20Grill%20%26%20Bar"
    ],
-   "kind": "veterans-day",
-   "percent": 15
+   "kind": "veterans-day"
   },
   {
    "eligibility": [
@@ -1013,7 +1009,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -1022,14 +1018,13 @@
    "id": "auto-vd-7-brew",
    "name": "7 Brew",
    "category": "food",
-   "offer": "50% off. Named on 3 independent lists. Confirm with your location.",
+   "offer": "50% off. Named on 2 independent lists. Confirm with your location.",
    "osm_brand": [
     "7 Brew"
    ],
    "source_url": "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=7%20Brew",
    "sources": [
     "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=7%20Brew",
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=7%20Brew",
     "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=7%20Brew"
    ],
    "kind": "veterans-day",
@@ -1045,7 +1040,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -1076,7 +1071,7 @@
     "military-id"
    ],
    "scope": "locations",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -1099,35 +1094,6 @@
   },
   {
    "eligibility": [
-    "veteran"
-   ],
-   "verification": [
-    "military-id",
-    "proof-of-service"
-   ],
-   "scope": "nationwide",
-   "last_verified": "2026-12-11",
-   "confidence": "community",
-   "auto": true,
-   "event_start": "2026-11-11",
-   "event_end": "2026-11-11",
-   "slot": "anytime",
-   "id": "auto-vd-andretti-indoor-karting-games",
-   "name": "Andretti Indoor Karting & Games",
-   "category": "attractions",
-   "offer": "Free 1-hour game card. Also mentions 20% off; see a source for what it covers. In-store only. Bring proof of service. Named on 2 independent lists. Confirm with your location.",
-   "osm_brand": [
-    "Andretti Indoor Karting & Games"
-   ],
-   "source_url": "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Andretti%20Indoor%20Karting%20%26%20Games",
-   "sources": [
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Andretti%20Indoor%20Karting%20%26%20Games",
-    "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Andretti%20Indoor%20Karting%20%26%20Games"
-   ],
-   "kind": "veterans-day"
-  },
-  {
-   "eligibility": [
     "active-duty",
     "retiree",
     "veteran"
@@ -1136,7 +1102,7 @@
     "military-id"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -1166,7 +1132,7 @@
     "military-id"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -1175,14 +1141,13 @@
    "id": "auto-vd-anthony-s-coal-fired-pizza",
    "name": "Anthony's Coal Fired Pizza",
    "category": "food",
-   "offer": "10% off. Dine-in only. Bring proof of service. Named on 3 independent lists. Confirm with your location.",
+   "offer": "10% off. Dine-in only. Bring proof of service. Named on 2 independent lists. Confirm with your location.",
    "osm_brand": [
     "Anthony's Coal Fired Pizza"
    ],
    "source_url": "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Anthony%27s%20Coal%20Fired%20Pizza&text=Anthony%E2%80%99s%20Coal%20Fired%20Pizza",
    "sources": [
     "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Anthony%27s%20Coal%20Fired%20Pizza&text=Anthony%E2%80%99s%20Coal%20Fired%20Pizza",
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Anthony%27s%20Coal%20Fired%20Pizza&text=Anthony%E2%80%99s%20Coal%20Fired%20Pizza",
     "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Anthony%27s%20Coal%20Fired%20Pizza&text=Anthony%E2%80%99s%20Coal%20Fired%20Pizza"
    ],
    "kind": "veterans-day",
@@ -1198,7 +1163,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -1207,7 +1172,7 @@
    "id": "auto-vd-aroma-joe-s",
    "name": "Aroma Joe's",
    "category": "food",
-   "offer": "Free drink. Bring proof of service. Named on 4 independent lists, 3 of them with this offer. Confirm with your location.",
+   "offer": "Free drink. Bring proof of service. Named on 3 independent lists, 2 of them with this offer. Confirm with your location.",
    "osm_brand": [
     "Aroma Joe's"
    ],
@@ -1215,7 +1180,6 @@
    "sources": [
     "https://veteransdmv.com/veterans-day-discounts/#:~:text=Aroma%20Joe%27s&text=Aroma%20Joe%E2%80%99s",
     "https://valoannetwork.com/veterans-day-deals-2026/#:~:text=Aroma%20Joe%27s&text=Aroma%20Joe%E2%80%99s",
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Aroma%20Joe%27s%20Coffee&text=Aroma%20Joe%E2%80%99s%20Coffee",
     "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Aroma%20Joe%27s%20Coffee&text=Aroma%20Joe%E2%80%99s%20Coffee"
    ],
    "kind": "veterans-day"
@@ -1233,7 +1197,7 @@
     "sheerid"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -1264,7 +1228,7 @@
     "id.me"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -1287,36 +1251,6 @@
   },
   {
    "eligibility": [
-    "spouse",
-    "veteran"
-   ],
-   "verification": [
-    "military-id",
-    "proof-of-service"
-   ],
-   "scope": "nationwide",
-   "last_verified": "2026-12-11",
-   "confidence": "community",
-   "auto": true,
-   "event_start": "2026-11-09",
-   "event_end": "2026-11-11",
-   "slot": "anytime",
-   "id": "auto-vd-atlantis-casino-resort-spa",
-   "name": "Atlantis Casino Resort Spa",
-   "category": "travel",
-   "offer": "Free buffet. Bring proof of service. Named on 2 independent lists. Confirm with your location.",
-   "osm_brand": [
-    "Atlantis Casino Resort Spa"
-   ],
-   "source_url": "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Atlantis%20Casino%20Resort%20Spa",
-   "sources": [
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Atlantis%20Casino%20Resort%20Spa",
-    "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Atlantis%20Casino%20Resort%20Spa"
-   ],
-   "kind": "veterans-day"
-  },
-  {
-   "eligibility": [
     "active-duty",
     "veteran"
    ],
@@ -1324,7 +1258,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -1356,7 +1290,7 @@
     "military-id"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -1365,44 +1299,14 @@
    "id": "auto-vd-backyard-taco",
    "name": "Backyard Taco",
    "category": "food",
-   "offer": "Free meal up. Bring proof of service. Named on 3 independent lists. Confirm with your location.",
+   "offer": "Free meal up. Bring proof of service. Named on 2 independent lists. Confirm with your location.",
    "osm_brand": [
     "Backyard Taco"
    ],
    "source_url": "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Backyard%20Taco",
    "sources": [
     "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Backyard%20Taco",
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Backyard%20Taco",
     "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Backyard%20Taco"
-   ],
-   "kind": "veterans-day"
-  },
-  {
-   "eligibility": [
-    "active-duty",
-    "veteran"
-   ],
-   "verification": [
-    "see-source"
-   ],
-   "scope": "nationwide",
-   "last_verified": "2026-12-11",
-   "confidence": "community",
-   "auto": true,
-   "event_start": "2026-11-11",
-   "event_end": "2026-11-11",
-   "slot": "coffee",
-   "id": "auto-vd-bad-ass-coffee-of-hawaii",
-   "name": "Bad Ass Coffee of Hawaii",
-   "category": "food",
-   "offer": "Buy one, get one free. Named on 2 independent lists. Confirm with your location.",
-   "osm_brand": [
-    "Bad Ass Coffee of Hawaii"
-   ],
-   "source_url": "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Bad%20Ass%20Coffee%20of%20Hawaii",
-   "sources": [
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Bad%20Ass%20Coffee%20of%20Hawaii",
-    "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Bad%20Ass%20Coffee%20of%20Hawaii"
    ],
    "kind": "veterans-day"
   },
@@ -1415,7 +1319,7 @@
     "military-id"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -1447,7 +1351,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -1477,7 +1381,7 @@
     "id.me"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -1507,7 +1411,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -1538,7 +1442,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -1547,14 +1451,13 @@
    "id": "auto-vd-benihana",
    "name": "Benihana",
    "category": "food",
-   "offer": "Free 5-course hibachi entr\u00e9e. Dine-in only. Bring proof of service. Named on 4 independent lists. Confirm with your location.",
+   "offer": "Free 5-course hibachi entr\u00e9e. Bring proof of service. Named on 3 independent lists. Confirm with your location.",
    "osm_brand": [
     "Benihana"
    ],
    "source_url": "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Benihana",
    "sources": [
     "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Benihana",
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Benihana",
     "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Benihana",
     "https://saltyvagabonds.com/veterans-day-freebies-and-deals-for-2024/#:~:text=Benihana"
    ],
@@ -1571,7 +1474,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -1580,14 +1483,13 @@
    "id": "auto-vd-bibibop-asian-grill",
    "name": "Bibibop Asian Grill",
    "category": "food",
-   "offer": "Free bowl. In-store only. Bring proof of service. Dine-in only. Named on 5 independent lists. Confirm with your location.",
+   "offer": "Free bowl. In-store only. Bring proof of service. Dine-in only. Named on 4 independent lists. Confirm with your location.",
    "osm_brand": [
     "Bibibop Asian Grill"
    ],
    "source_url": "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=BIBIBOP%20Asian%20Grill",
    "sources": [
     "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=BIBIBOP%20Asian%20Grill",
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=BIBIBOP%20Asian%20Grill",
     "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=BIBIBOP%20Asian%20Grill",
     "https://saltyvagabonds.com/veterans-day-freebies-and-deals-for-2024/#:~:text=Bibibop%20Asian%20Grill",
     "https://valoannetwork.com/veterans-day-deals-2026/#:~:text=BIBIBOP%20Asian%20Grill"
@@ -1603,7 +1505,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -1612,14 +1514,13 @@
    "id": "auto-vd-biggby-coffee",
    "name": "BIGGBY Coffee",
    "category": "food",
-   "offer": "Free 16-ounce hot or iced brewed coffee. Named on 5 independent lists, 2 of them with this offer. Confirm with your location.",
+   "offer": "Free 16 oz hot or iced brewed coffee. Named on 4 independent lists. Confirm with your location.",
    "osm_brand": [
     "BIGGBY Coffee"
    ],
    "source_url": "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Biggby%20Coffee",
    "sources": [
     "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Biggby%20Coffee",
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Biggby%20Coffee",
     "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Biggby%20Coffee",
     "https://veteransdmv.com/veterans-day-discounts/#:~:text=BIGGBY%20Coffee",
     "https://saltyvagabonds.com/veterans-day-freebies-and-deals-for-2024/#:~:text=Biggby%20Coffee"
@@ -1637,7 +1538,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -1646,14 +1547,13 @@
    "id": "auto-vd-bj-s-restaurant-and-brewhouse",
    "name": "BJ's Restaurant and Brewhouse",
    "category": "food",
-   "offer": "Free Chocolate Chunk Pizookie. Bring proof of service. Includes something to use later. Dine-in only. Named on 8 independent lists, 4 of them with this offer. Confirm with your location.",
+   "offer": "Free Chocolate Chunk Pizookie. Bring proof of service. Includes something to use later. Dine-in only. Named on 7 independent lists, 3 of them with this offer. Confirm with your location.",
    "osm_brand": [
     "BJ's Restaurant and Brewhouse"
    ],
    "source_url": "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=BJ%27s%20Restaurant%20and%20Brewhouse&text=BJ%E2%80%99s%20Restaurant%20and%20Brewhouse",
    "sources": [
     "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=BJ%27s%20Restaurant%20and%20Brewhouse&text=BJ%E2%80%99s%20Restaurant%20and%20Brewhouse",
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=BJ%27s%20Restaurant%20%26%20Brewhouse&text=BJ%E2%80%99s%20Restaurant%20%26%20Brewhouse",
     "https://usveteransmagazine.com/usvm/veterans-day-discounts-and-freebies-2026/#:~:text=BJ%27s%20Restaurant%20%26%20Brewhouse&text=BJ%E2%80%99s%20Restaurant%20%26%20Brewhouse",
     "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=BJ%27s%20Restaurant%20%26%20Brewhouse&text=BJ%E2%80%99s%20Restaurant%20%26%20Brewhouse",
     "https://veteransdaydeals.us/free-meals/#:~:text=BJ%27s%20Restaurant%20%26%20Brewhouse&text=BJ%E2%80%99s%20Restaurant%20%26%20Brewhouse",
@@ -1671,7 +1571,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -1700,7 +1600,7 @@
     "military-id"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -1729,7 +1629,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -1738,14 +1638,13 @@
    "id": "auto-vd-blaze-pizza",
    "name": "Blaze Pizza",
    "category": "food",
-   "offer": "Free one-topping pizza. At participating locations. Named on 6 independent lists, 4 of them with this offer. Confirm with your location.",
+   "offer": "Free one-topping pizza. At participating locations. Named on 5 independent lists, 3 of them with this offer. Confirm with your location.",
    "osm_brand": [
     "Blaze Pizza"
    ],
    "source_url": "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Blaze%20Pizza",
    "sources": [
     "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Blaze%20Pizza",
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Blaze%20Pizza",
     "https://usveteransmagazine.com/usvm/veterans-day-discounts-and-freebies-2026/#:~:text=Blaze%20Pizza",
     "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Blaze%20Pizza",
     "https://veteransdaydeals.us/free-meals/#:~:text=Blaze%20Pizza",
@@ -1759,11 +1658,10 @@
     "veteran"
    ],
    "verification": [
-    "military-id",
-    "proof-of-service"
+    "military-id"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -1772,14 +1670,13 @@
    "id": "auto-vd-bombshells-restaurant-and-bar",
    "name": "Bombshells Restaurant and Bar",
    "category": "food",
-   "offer": "Free meal. Also mentions 20% off; see a source for what it covers. Dine-in only. Bring proof of service. Named on 7 independent lists, 3 of them with this offer. Confirm with your location.",
+   "offer": "Free meal. Also mentions 20% off; see a source for what it covers. Bring proof of service. Named on 6 independent lists, 3 of them with this offer. Confirm with your location.",
    "osm_brand": [
     "Bombshells Restaurant and Bar"
    ],
    "source_url": "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Bombshells%20Restaurant%20and%20Bar",
    "sources": [
     "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Bombshells%20Restaurant%20and%20Bar",
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Bombshells%20Restaurant%20and%20Bar",
     "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Bombshells%20Restaurant%20and%20Bar",
     "https://veteransdaydeals.us/free-meals/#:~:text=Bombshells%20Restaurant%20%26%20Bar",
     "https://veteransdmv.com/veterans-day-discounts/#:~:text=Bombshells%20Restaurant%20%26%20Bar",
@@ -1791,36 +1688,6 @@
   },
   {
    "eligibility": [
-    "veteran"
-   ],
-   "verification": [
-    "promo-code",
-    "proof-of-service"
-   ],
-   "scope": "nationwide",
-   "last_verified": "2026-12-11",
-   "confidence": "community",
-   "auto": true,
-   "event_start": "2026-11-11",
-   "event_end": "2026-11-11",
-   "slot": "coffee",
-   "id": "auto-vd-bones-coffee",
-   "name": "Bones Coffee",
-   "category": "food",
-   "offer": "10% off. Bring proof of service. Named on 2 independent lists. Confirm with your location.",
-   "osm_brand": [
-    "Bones Coffee"
-   ],
-   "source_url": "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Bones%20Coffee",
-   "sources": [
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Bones%20Coffee",
-    "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Bones%20Coffee"
-   ],
-   "kind": "veterans-day",
-   "percent": 10
-  },
-  {
-   "eligibility": [
     "active-duty",
     "veteran"
    ],
@@ -1828,36 +1695,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
-   "confidence": "community",
-   "auto": true,
-   "event_start": "2026-11-11",
-   "event_end": "2026-11-11",
-   "slot": "anytime",
-   "id": "auto-vd-bout-time-pub-grub",
-   "name": "Bout Time Pub & Grub",
-   "category": "food",
-   "offer": "Free meal. Named on 2 independent lists. Confirm with your location.",
-   "osm_brand": [
-    "Bout Time Pub & Grub"
-   ],
-   "source_url": "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Bout%20Time%20Pub%20%26%20Grub",
-   "sources": [
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Bout%20Time%20Pub%20%26%20Grub",
-    "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Bout%20Time%20Pub%20%26%20Grub"
-   ],
-   "kind": "veterans-day"
-  },
-  {
-   "eligibility": [
-    "active-duty",
-    "veteran"
-   ],
-   "verification": [
-    "see-source"
-   ],
-   "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -1886,7 +1724,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -1908,35 +1746,6 @@
   },
   {
    "eligibility": [
-    "veteran"
-   ],
-   "verification": [
-    "military-id"
-   ],
-   "scope": "nationwide",
-   "last_verified": "2026-12-11",
-   "confidence": "community",
-   "auto": true,
-   "event_start": "2026-11-11",
-   "event_end": "2026-11-11",
-   "slot": "anytime",
-   "id": "auto-vd-brickhouse-tavern-tap",
-   "name": "Brickhouse Tavern & Tap",
-   "category": "food",
-   "offer": "20% off. Bring proof of service. Named on 2 independent lists. Confirm with your location.",
-   "osm_brand": [
-    "Brickhouse Tavern & Tap"
-   ],
-   "source_url": "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Brickhouse%20Tavern%20%26%20Tap",
-   "sources": [
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Brickhouse%20Tavern%20%26%20Tap",
-    "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Brickhouse%20Tavern%20%26%20Tap"
-   ],
-   "kind": "veterans-day",
-   "percent": 20
-  },
-  {
-   "eligibility": [
     "active-duty",
     "veteran"
    ],
@@ -1944,7 +1753,7 @@
     "promo-code"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -1974,7 +1783,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -2003,7 +1812,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -2034,7 +1843,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -2064,7 +1873,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -2073,14 +1882,13 @@
    "id": "auto-vd-buca-di-beppo",
    "name": "Buca di Beppo",
    "category": "food",
-   "offer": "Free lunch salad. Dine-in only. Bring proof of service. Named on 4 independent lists, 2 of them with this offer. Confirm with your location.",
+   "offer": "Free lunch salad. Dine-in only. Bring proof of service. Named on 3 independent lists. Confirm with your location.",
    "osm_brand": [
     "Buca di Beppo"
    ],
    "source_url": "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Buca%20di%20Beppo",
    "sources": [
     "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Buca%20di%20Beppo",
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Buca%20di%20Beppo",
     "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Buca%20di%20Beppo",
     "https://valoannetwork.com/veterans-day-deals-2026/#:~:text=Buca%20di%20Beppo"
    ],
@@ -2097,7 +1905,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -2127,68 +1935,11 @@
     "veteran"
    ],
    "verification": [
-    "see-source"
-   ],
-   "scope": "nationwide",
-   "last_verified": "2026-12-11",
-   "confidence": "community",
-   "auto": true,
-   "event_start": "2026-11-11",
-   "event_end": "2026-11-11",
-   "slot": "anytime",
-   "id": "auto-vd-buffalo-wings-rings",
-   "name": "Buffalo Wings & Rings",
-   "category": "food",
-   "offer": "Free boneless wings and fries. Named on 2 independent lists. Confirm with your location.",
-   "osm_brand": [
-    "Buffalo Wings & Rings"
-   ],
-   "source_url": "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Buffalo%20Wings%20%26%20Rings",
-   "sources": [
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Buffalo%20Wings%20%26%20Rings",
-    "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Buffalo%20Wings%20%26%20Rings"
-   ],
-   "kind": "veterans-day"
-  },
-  {
-   "eligibility": [
-    "veteran"
-   ],
-   "verification": [
-    "see-source"
-   ],
-   "scope": "nationwide",
-   "last_verified": "2026-12-11",
-   "confidence": "community",
-   "auto": true,
-   "event_start": "2026-11-11",
-   "event_end": "2026-11-11",
-   "slot": "anytime",
-   "id": "auto-vd-calhoun-s",
-   "name": "Calhoun's",
-   "category": "food",
-   "offer": "Free meal. Named on 2 independent lists. Confirm with your location.",
-   "osm_brand": [
-    "Calhoun's"
-   ],
-   "source_url": "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Calhoun%27s&text=Calhoun%E2%80%99s",
-   "sources": [
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Calhoun%27s&text=Calhoun%E2%80%99s",
-    "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Calhoun%27s&text=Calhoun%E2%80%99s"
-   ],
-   "kind": "veterans-day"
-  },
-  {
-   "eligibility": [
-    "active-duty",
-    "veteran"
-   ],
-   "verification": [
     "military-id",
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -2197,14 +1948,13 @@
    "id": "auto-vd-california-pizza-kitchen",
    "name": "California Pizza Kitchen",
    "category": "food",
-   "offer": "Buy one, get one free. Includes something to use later. Bring proof of service. Named on 8 independent lists, 2 of them with this offer. Confirm with your location.",
+   "offer": "Free meal. Includes something to use later. Bring proof of service. Named on 7 independent lists. Confirm with your location.",
    "osm_brand": [
     "California Pizza Kitchen"
    ],
    "source_url": "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=California%20Pizza%20Kitchen",
    "sources": [
     "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=California%20Pizza%20Kitchen",
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=California%20Pizza%20Kitchen",
     "https://calegion.org/veterans-day-2026-discounts-and-deals-for-veterans-and-service-members/#:~:text=California%20Pizza%20Kitchen",
     "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=California%20Pizza%20Kitchen",
     "https://veteransdaydeals.us/free-meals/#:~:text=California%20Pizza%20Kitchen",
@@ -2224,7 +1974,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -2251,41 +2001,11 @@
     "veteran"
    ],
    "verification": [
-    "see-source"
-   ],
-   "scope": "nationwide",
-   "last_verified": "2026-12-11",
-   "confidence": "community",
-   "auto": true,
-   "event_start": "2026-11-11",
-   "event_end": "2026-11-11",
-   "slot": "anytime",
-   "id": "auto-vd-casa-do-brasil",
-   "name": "Casa do Brasil",
-   "category": "food",
-   "offer": "50% off. Bring proof of service. Named on 2 independent lists. Confirm with your location.",
-   "osm_brand": [
-    "Casa do Brasil"
-   ],
-   "source_url": "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Casa%20do%20Brasil",
-   "sources": [
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Casa%20do%20Brasil",
-    "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Casa%20do%20Brasil"
-   ],
-   "kind": "veterans-day",
-   "percent": 50
-  },
-  {
-   "eligibility": [
-    "active-duty",
-    "veteran"
-   ],
-   "verification": [
     "military-id",
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -2294,7 +2014,7 @@
    "id": "auto-vd-casey-s",
    "name": "Casey's",
    "category": "services",
-   "offer": "Free car wash where. Bring proof of service. Named on 7 independent lists, 2 of them with this offer. Confirm with your location.",
+   "offer": "Free car wash where. Bring proof of service. Named on 6 independent lists, 2 of them with this offer. Confirm with your location.",
    "osm_brand": [
     "Casey's"
    ],
@@ -2302,7 +2022,6 @@
    "sources": [
     "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Casey%27s&text=Casey%E2%80%99s",
     "https://saltyvagabonds.com/veterans-day-freebies-and-deals-for-2024/#:~:text=Casey%27s&text=Casey%E2%80%99s",
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Casey%27s%20General%20Store&text=Casey%E2%80%99s%20General%20Store",
     "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Casey%27s%20General%20Store&text=Casey%E2%80%99s%20General%20Store",
     "https://veteransdmv.com/veterans-day-discounts/#:~:text=Casey%27s%20General%20Store&text=Casey%E2%80%99s%20General%20Store",
     "https://www.combatfitness.co/post/veterans-day#:~:text=Casey%27s%20General%20Stores&text=Casey%E2%80%99s%20General%20Stores",
@@ -2312,75 +2031,14 @@
   },
   {
    "eligibility": [
-    "veteran"
-   ],
-   "verification": [
-    "store-program"
-   ],
-   "scope": "nationwide",
-   "last_verified": "2026-12-11",
-   "confidence": "community",
-   "auto": true,
-   "event_start": "2026-11-11",
-   "event_end": "2026-11-11",
-   "slot": "anytime",
-   "id": "auto-vd-casino-fandango",
-   "name": "Casino Fandango",
-   "category": "food",
-   "offer": "Free buffet. Bring proof of service. Named on 2 independent lists. Confirm with your location.",
-   "osm_brand": [
-    "Casino Fandango"
-   ],
-   "source_url": "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Casino%20Fandango",
-   "sources": [
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Casino%20Fandango",
-    "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Casino%20Fandango"
-   ],
-   "family": true,
-   "kind": "veterans-day"
-  },
-  {
-   "eligibility": [
-    "retiree",
-    "veteran"
-   ],
-   "verification": [
-    "proof-of-service",
-    "store-program"
-   ],
-   "scope": "nationwide",
-   "last_verified": "2026-12-11",
-   "confidence": "community",
-   "auto": true,
-   "event_start": "2026-11-11",
-   "event_end": "2026-11-11",
-   "slot": "anytime",
-   "id": "auto-vd-cattlemens-steakhouse",
-   "name": "Cattlemens Steakhouse",
-   "category": "food",
-   "offer": "Veterans Day offer; the lists word the terms differently. Bring proof of service. Named on 2 independent lists. Confirm with your location.",
-   "osm_brand": [
-    "Cattlemens Steakhouse"
-   ],
-   "source_url": "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Cattlemen%27s%20Steakhouse&text=Cattlemen%E2%80%99s%20Steakhouse",
-   "sources": [
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Cattlemen%27s%20Steakhouse&text=Cattlemen%E2%80%99s%20Steakhouse",
-    "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Cattlemen%27s%20Steakhouse&text=Cattlemen%E2%80%99s%20Steakhouse"
-   ],
-   "redeem_by": "2026-11-18",
-   "kind": "veterans-day"
-  },
-  {
-   "eligibility": [
     "active-duty",
     "veteran"
    ],
    "verification": [
-    "military-id",
-    "proof-of-service"
+    "military-id"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -2389,14 +2047,13 @@
    "id": "auto-vd-centraarchy-restaurants",
    "name": "CentraArchy Restaurants",
    "category": "food",
-   "offer": "50% off. Dine-in only. Bring proof of service. Named on 3 independent lists. Confirm with your location.",
+   "offer": "50% off. Dine-in only. Bring proof of service. Named on 2 independent lists. Confirm with your location.",
    "osm_brand": [
     "CentraArchy Restaurants"
    ],
    "source_url": "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=CentraArchy%20Restaurants",
    "sources": [
     "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=CentraArchy%20Restaurants",
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=CentraArchy%20Restaurants",
     "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=CentraArchy%20Restaurants"
    ],
    "kind": "veterans-day",
@@ -2412,7 +2069,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -2434,35 +2091,6 @@
   },
   {
    "eligibility": [
-    "veteran"
-   ],
-   "verification": [
-    "see-source"
-   ],
-   "scope": "nationwide",
-   "last_verified": "2026-12-11",
-   "confidence": "community",
-   "auto": true,
-   "event_start": "2026-11-11",
-   "event_end": "2026-11-11",
-   "slot": "anytime",
-   "id": "auto-vd-chicken-n-pickle",
-   "name": "Chicken N Pickle",
-   "category": "food",
-   "offer": "50% off. Named on 2 independent lists. Confirm with your location.",
-   "osm_brand": [
-    "Chicken N Pickle"
-   ],
-   "source_url": "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Chicken%20N%20Pickle",
-   "sources": [
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Chicken%20N%20Pickle",
-    "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Chicken%20N%20Pickle"
-   ],
-   "kind": "veterans-day",
-   "percent": 50
-  },
-  {
-   "eligibility": [
     "active-duty",
     "veteran"
    ],
@@ -2470,7 +2098,7 @@
     "military-id"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -2479,14 +2107,13 @@
    "id": "auto-vd-chicken-salad-chick",
    "name": "Chicken Salad Chick",
    "category": "food",
-   "offer": "50% off. Bring proof of service. Named on 3 independent lists, 2 of them with this offer. Confirm with your location.",
+   "offer": "50% off. Bring proof of service. Named on 2 independent lists. Confirm with your location.",
    "osm_brand": [
     "Chicken Salad Chick"
    ],
    "source_url": "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Chicken%20Salad%20Chick",
    "sources": [
     "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Chicken%20Salad%20Chick",
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Chicken%20Salad%20Chick",
     "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Chicken%20Salad%20Chick"
    ],
    "kind": "veterans-day",
@@ -2501,7 +2128,7 @@
     "military-id"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -2533,7 +2160,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -2542,14 +2169,13 @@
    "id": "auto-vd-claim-jumper",
    "name": "Claim Jumper",
    "category": "food",
-   "offer": "15% off. Bring proof of service. Named on 3 independent lists, 2 of them with this offer. Confirm with your location.",
+   "offer": "15% off. Bring proof of service. Named on 2 independent lists. Confirm with your location.",
    "osm_brand": [
     "Claim Jumper"
    ],
    "source_url": "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Claim%20Jumper",
    "sources": [
     "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Claim%20Jumper",
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Claim%20Jumper",
     "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Claim%20Jumper"
    ],
    "kind": "veterans-day",
@@ -2563,7 +2189,7 @@
     "military-id"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -2572,44 +2198,14 @@
    "id": "auto-vd-common-man",
    "name": "Common Man",
    "category": "food",
-   "offer": "Veterans Day offer; the lists word the terms differently. Bring proof of service. Named on 3 independent lists. Confirm with your location.",
+   "offer": "Veterans Day offer; the lists word the terms differently. Bring proof of service. Named on 2 independent lists. Confirm with your location.",
    "osm_brand": [
     "Common Man"
    ],
    "source_url": "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Common%20Man",
    "sources": [
     "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Common%20Man",
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=The%20Common%20Man%20Family",
     "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=The%20Common%20Man%20Family"
-   ],
-   "kind": "veterans-day"
-  },
-  {
-   "eligibility": [
-    "active-duty",
-    "veteran"
-   ],
-   "verification": [
-    "proof-of-service"
-   ],
-   "scope": "nationwide",
-   "last_verified": "2026-12-11",
-   "confidence": "community",
-   "auto": true,
-   "event_start": "2026-11-11",
-   "event_end": "2026-11-11",
-   "slot": "anytime",
-   "id": "auto-vd-cousins-subs",
-   "name": "Cousins Subs",
-   "category": "food",
-   "offer": "Free 7 \u00bd-inch Classic or Deli Fresh sub. Bring proof of service. Named on 2 independent lists. Confirm with your location.",
-   "osm_brand": [
-    "Cousins Subs"
-   ],
-   "source_url": "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Cousins%20Subs",
-   "sources": [
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Cousins%20Subs",
-    "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Cousins%20Subs"
    ],
    "kind": "veterans-day"
   },
@@ -2627,7 +2223,7 @@
     "store-program"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -2636,7 +2232,7 @@
    "id": "auto-vd-cracker-barrel",
    "name": "Cracker Barrel",
    "category": "food",
-   "offer": "Free Sunrise Pancake Special. Bring proof of service. Dine-in only. At participating locations. Named on 8 independent lists, 5 of them with this offer. Confirm with your location.",
+   "offer": "Free Sunrise Pancake Special. Bring proof of service. Dine-in only. At participating locations. Named on 7 independent lists, 5 of them with this offer. Confirm with your location.",
    "osm_brand": [
     "Cracker Barrel"
    ],
@@ -2648,7 +2244,6 @@
     "https://www.combatfitness.co/post/veterans-day#:~:text=Cracker%20Barrel",
     "https://saltyvagabonds.com/veterans-day-freebies-and-deals-for-2024/#:~:text=Cracker%20Barrel",
     "https://valoannetwork.com/veterans-day-deals-2026/#:~:text=Cracker%20Barrel",
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Cracker%20Barrel%20Old%20Country%20Store",
     "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Cracker%20Barrel%20Old%20Country%20Store"
    ],
    "kind": "veterans-day"
@@ -2662,7 +2257,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -2671,46 +2266,16 @@
    "id": "auto-vd-crooked-pint-ale-house",
    "name": "Crooked Pint Ale House",
    "category": "food",
-   "offer": "Free select menu item. Dine-in only. At participating locations. Bring proof of service. Named on 3 independent lists. Confirm with your location.",
+   "offer": "Free select menu item. Dine-in only. At participating locations. Bring proof of service. Named on 2 independent lists. Confirm with your location.",
    "osm_brand": [
     "Crooked Pint Ale House"
    ],
    "source_url": "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Crooked%20Pint%20Ale%20House",
    "sources": [
     "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Crooked%20Pint%20Ale%20House",
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Crooked%20Pint%20Ale%20House",
     "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Crooked%20Pint%20Ale%20House"
    ],
    "kind": "veterans-day"
-  },
-  {
-   "eligibility": [
-    "veteran"
-   ],
-   "verification": [
-    "see-source"
-   ],
-   "scope": "nationwide",
-   "last_verified": "2026-12-11",
-   "confidence": "community",
-   "auto": true,
-   "event_start": "2026-11-11",
-   "event_end": "2026-11-11",
-   "slot": "anytime",
-   "id": "auto-vd-culver-s",
-   "name": "Culver's",
-   "category": "food",
-   "offer": "10% off. Named on 2 independent lists. Confirm with your location.",
-   "osm_brand": [
-    "Culver's"
-   ],
-   "source_url": "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Culver%27s&text=Culver%E2%80%99s",
-   "sources": [
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Culver%27s&text=Culver%E2%80%99s",
-    "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Culver%27s&text=Culver%E2%80%99s"
-   ],
-   "kind": "veterans-day",
-   "percent": 10
   },
   {
    "eligibility": [
@@ -2723,7 +2288,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-02",
@@ -2756,7 +2321,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -2765,21 +2330,19 @@
    "id": "auto-vd-dickey-s-barbecue-pit",
    "name": "Dickey's Barbecue Pit",
    "category": "food",
-   "offer": "10% off. Bring proof of service. At participating locations. In-store only. Named on 6 independent lists, 2 of them with this offer. Confirm with your location.",
+   "offer": "Free Pulled Pork Sandwich. Bring proof of service. At participating locations. In-store only. Named on 5 independent lists, 2 of them with this offer. Confirm with your location.",
    "osm_brand": [
     "Dickey's Barbecue Pit"
    ],
    "source_url": "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Dickey%27s%20Barbecue%20Pit&text=Dickey%E2%80%99s%20Barbecue%20Pit",
    "sources": [
     "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Dickey%27s%20Barbecue%20Pit&text=Dickey%E2%80%99s%20Barbecue%20Pit",
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Dickey%27s%20Barbecue%20Pit&text=Dickey%E2%80%99s%20Barbecue%20Pit",
     "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Dickey%27s%20Barbecue%20Pit&text=Dickey%E2%80%99s%20Barbecue%20Pit",
     "https://veteransdaydeals.us/free-meals/#:~:text=Dickey%27s%20Barbecue%20Pit&text=Dickey%E2%80%99s%20Barbecue%20Pit",
     "https://veteransdmv.com/veterans-day-discounts/#:~:text=Dickey%27s%20Barbecue%20Pit&text=Dickey%E2%80%99s%20Barbecue%20Pit",
     "https://valoannetwork.com/veterans-day-deals-2026/#:~:text=Dickey%27s%20Barbecue%20Pit&text=Dickey%E2%80%99s%20Barbecue%20Pit"
    ],
-   "kind": "veterans-day",
-   "percent": 10
+   "kind": "veterans-day"
   },
   {
    "eligibility": [
@@ -2789,7 +2352,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -2819,7 +2382,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -2850,7 +2413,7 @@
     "store-program"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -2884,7 +2447,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -2912,7 +2475,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -2942,7 +2505,7 @@
     "store-program"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -2972,7 +2535,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -3001,7 +2564,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -3030,7 +2593,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -3039,14 +2602,13 @@
    "id": "auto-vd-famous-dave-s",
    "name": "Famous Dave's",
    "category": "food",
-   "offer": "Free Two-Meat Lunch Combo. Dine-in only. At participating locations. Bring proof of service. Named on 6 independent lists. Confirm with your location.",
+   "offer": "Free Two-Meat Lunch Combo. Dine-in only. At participating locations. Bring proof of service. Named on 5 independent lists. Confirm with your location.",
    "osm_brand": [
     "Famous Dave's"
    ],
    "source_url": "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Famous%20Dave%27s&text=Famous%20Dave%E2%80%99s",
    "sources": [
     "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Famous%20Dave%27s&text=Famous%20Dave%E2%80%99s",
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Famous%20Dave%27s&text=Famous%20Dave%E2%80%99s",
     "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Famous%20Dave%27s&text=Famous%20Dave%E2%80%99s",
     "https://blog.ahrn.com/veterans-day-discounts/#:~:text=Famous%20Dave%27s&text=Famous%20Dave%E2%80%99s",
     "https://valoannetwork.com/veterans-day-deals-2026/#:~:text=Famous%20Dave%27s&text=Famous%20Dave%E2%80%99s",
@@ -3063,7 +2625,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -3092,7 +2654,7 @@
     "promo-code"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -3118,39 +2680,10 @@
     "veteran"
    ],
    "verification": [
-    "see-source"
-   ],
-   "scope": "nationwide",
-   "last_verified": "2026-12-11",
-   "confidence": "community",
-   "auto": true,
-   "event_start": "2026-11-11",
-   "event_end": "2026-11-11",
-   "slot": "anytime",
-   "id": "auto-vd-feges-bbq",
-   "name": "Feges BBQ",
-   "category": "food",
-   "offer": "Free meal. Named on 2 independent lists. Confirm with your location.",
-   "osm_brand": [
-    "Feges BBQ"
-   ],
-   "source_url": "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Feges%20BBQ",
-   "sources": [
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Feges%20BBQ",
-    "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Feges%20BBQ"
-   ],
-   "kind": "veterans-day"
-  },
-  {
-   "eligibility": [
-    "active-duty",
-    "veteran"
-   ],
-   "verification": [
     "military-id"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -3182,7 +2715,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -3191,13 +2724,12 @@
    "id": "auto-vd-fish-shop",
    "name": "Fish Shop",
    "category": "outdoor",
-   "offer": "15% off. Named on 3 independent lists, 2 of them with this offer. Confirm with your location.",
+   "offer": "15% off. Named on 2 independent lists. Confirm with your location.",
    "osm_brand": [
     "Fish Shop"
    ],
-   "source_url": "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Fish%20Shop",
+   "source_url": "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Fish%20Shop",
    "sources": [
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Fish%20Shop",
     "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Fish%20Shop",
     "https://calegion.org/veterans-day-2026-discounts-and-deals-for-veterans-and-service-members/#:~:text=Fish%20Shop%20operates%20four%20locations"
    ],
@@ -3214,7 +2746,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-09",
@@ -3248,7 +2780,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -3257,14 +2789,13 @@
    "id": "auto-vd-fogo-de-ch-o",
    "name": "Fogo de Ch\u00e3o",
    "category": "food",
-   "offer": "50% off. Bring proof of service. Named on 6 independent lists. Confirm with your location.",
+   "offer": "50% off. Bring proof of service. Named on 5 independent lists. Confirm with your location.",
    "osm_brand": [
     "Fogo de Ch\u00e3o"
    ],
    "source_url": "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Fogo%20de%20Ch%C3%A3o",
    "sources": [
     "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Fogo%20de%20Ch%C3%A3o",
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Fogo%20de%20Ch%C3%A3o",
     "https://usveteransmagazine.com/usvm/veterans-day-discounts-and-freebies-2026/#:~:text=Fogo%20de%20Chao",
     "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Fogo%20de%20Ch%C3%A3o",
     "https://veteransdmv.com/veterans-day-discounts/#:~:text=Fogo%20de%20Chao",
@@ -3285,7 +2816,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -3294,14 +2825,13 @@
    "id": "auto-vd-food-city",
    "name": "Food City",
    "category": "food",
-   "offer": "Free meal. Bring proof of service. Named on 3 independent lists. Confirm with your location.",
+   "offer": "Free meals. Bring proof of service. Named on 2 independent lists. Confirm with your location.",
    "osm_brand": [
     "Food City"
    ],
    "source_url": "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Food%20City",
    "sources": [
     "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Food%20City",
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Food%20City",
     "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Food%20City"
    ],
    "kind": "veterans-day"
@@ -3314,7 +2844,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -3344,7 +2874,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -3375,7 +2905,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -3398,36 +2928,6 @@
   },
   {
    "eligibility": [
-    "retiree",
-    "veteran"
-   ],
-   "verification": [
-    "military-id",
-    "proof-of-service"
-   ],
-   "scope": "nationwide",
-   "last_verified": "2026-12-11",
-   "confidence": "community",
-   "auto": true,
-   "event_start": "2026-11-11",
-   "event_end": "2026-11-11",
-   "slot": "anytime",
-   "id": "auto-vd-gold-dust-west-casino",
-   "name": "Gold Dust West Casino",
-   "category": "food",
-   "offer": "Free meal. Dine-in only. Bring proof of service. Named on 2 independent lists. Confirm with your location.",
-   "osm_brand": [
-    "Gold Dust West Casino"
-   ],
-   "source_url": "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Gold%20Dust%20West%20Casino",
-   "sources": [
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Gold%20Dust%20West%20Casino",
-    "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Gold%20Dust%20West%20Casino"
-   ],
-   "kind": "veterans-day"
-  },
-  {
-   "eligibility": [
     "active-duty",
     "veteran"
    ],
@@ -3435,7 +2935,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -3444,44 +2944,15 @@
    "id": "auto-vd-gold-star-chili",
    "name": "Gold Star Chili",
    "category": "food",
-   "offer": "$12 off. Bring proof of service. Named on 4 independent lists. Confirm with your location.",
+   "offer": "$12 off. Bring proof of service. Named on 3 independent lists. Confirm with your location.",
    "osm_brand": [
     "Gold Star Chili"
    ],
    "source_url": "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Gold%20Star%20Chili",
    "sources": [
     "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Gold%20Star%20Chili",
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Gold%20Star%20Chili",
     "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Gold%20Star%20Chili",
     "https://valoannetwork.com/veterans-day-deals-2026/#:~:text=Gold%20Star%20Chili"
-   ],
-   "kind": "veterans-day"
-  },
-  {
-   "eligibility": [
-    "veteran"
-   ],
-   "verification": [
-    "see-source"
-   ],
-   "scope": "nationwide",
-   "last_verified": "2026-12-11",
-   "confidence": "community",
-   "auto": true,
-   "event_start": "2026-11-11",
-   "event_end": "2026-11-11",
-   "slot": "anytime",
-   "id": "auto-vd-granite-city-brewery",
-   "name": "Granite City Brewery",
-   "category": "food",
-   "offer": "Free lunch. Named on 2 independent lists. Confirm with your location.",
-   "osm_brand": [
-    "Granite City Brewery"
-   ],
-   "source_url": "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Granite%20City%20Brewery",
-   "sources": [
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Granite%20City%20Brewery",
-    "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Granite%20City%20Brewery"
    ],
    "kind": "veterans-day"
   },
@@ -3494,7 +2965,7 @@
     "promo-code"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -3524,7 +2995,7 @@
     "military-id"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -3554,7 +3025,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -3563,14 +3034,13 @@
    "id": "auto-vd-green-mill-restaurant-and-bar",
    "name": "Green Mill Restaurant and Bar",
    "category": "food",
-   "offer": "Free select menu item. Dine-in only. Bring proof of service. Named on 3 independent lists. Confirm with your location.",
+   "offer": "Free select menu item. Dine-in only. Bring proof of service. Named on 2 independent lists. Confirm with your location.",
    "osm_brand": [
     "Green Mill Restaurant and Bar"
    ],
    "source_url": "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Green%20Mill%20Restaurant%20and%20Bar",
    "sources": [
     "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Green%20Mill%20Restaurant%20and%20Bar",
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Green%20Mill%20Restaurant%20and%20Bar",
     "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Green%20Mill%20Restaurant%20and%20Bar"
    ],
    "kind": "veterans-day"
@@ -3585,7 +3055,7 @@
     "military-id"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -3614,7 +3084,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -3623,14 +3093,13 @@
    "id": "auto-vd-hacienda-mexican-restaurant",
    "name": "Hacienda Mexican Restaurant",
    "category": "food",
-   "offer": "Free Large Wet Burrito. Bring proof of service. Named on 4 independent lists, 3 of them with this offer. Confirm with your location.",
+   "offer": "Free Large Wet Burrito. Bring proof of service. Named on 3 independent lists, 2 of them with this offer. Confirm with your location.",
    "osm_brand": [
     "Hacienda Mexican Restaurant"
    ],
    "source_url": "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Hacienda%20Mexican%20Restaurant",
    "sources": [
     "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Hacienda%20Mexican%20Restaurant",
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Hacienda%20Mexican%20Restaurant",
     "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Hacienda%20Mexican%20Restaurant",
     "https://valoannetwork.com/veterans-day-deals-2026/#:~:text=Hacienda%20Mexican%20Restaurant"
    ],
@@ -3645,7 +3114,7 @@
     "military-id"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -3654,18 +3123,16 @@
    "id": "auto-vd-hamburger-stand",
    "name": "Hamburger Stand",
    "category": "food",
-   "offer": "Free Hamburger. At participating locations. Bring proof of service. Named on 4 independent lists, 3 of them with this offer. Confirm with your location.",
+   "offer": "Free Hamburger. At participating locations. Bring proof of service. Named on 3 independent lists, 2 of them with this offer. Confirm with your location.",
    "osm_brand": [
     "Hamburger Stand"
    ],
    "source_url": "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Hamburger%20Stand",
    "sources": [
     "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Hamburger%20Stand",
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Hamburger%20Stand",
     "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Hamburger%20Stand",
     "https://valoannetwork.com/veterans-day-deals-2026/#:~:text=Hamburger%20Stand"
    ],
-   "family": true,
    "kind": "veterans-day"
   },
   {
@@ -3680,7 +3147,7 @@
     "store-program"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -3689,20 +3156,18 @@
    "id": "auto-vd-hard-rock-cafe",
    "name": "Hard Rock Cafe",
    "category": "food",
-   "offer": "15% off. Bring proof of service. Named on 5 independent lists, 2 of them with this offer. Confirm with your location.",
+   "offer": "Free Classic Smashed Burger. Bring proof of service. Named on 4 independent lists, 2 of them with this offer. Confirm with your location.",
    "osm_brand": [
     "Hard Rock Cafe"
    ],
    "source_url": "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Hard%20Rock%20Cafe",
    "sources": [
     "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Hard%20Rock%20Cafe",
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Hard%20Rock%20Cafe",
     "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Hard%20Rock%20Cafe",
     "https://veteransdmv.com/veterans-day-discounts/#:~:text=Hard%20Rock%20Cafe",
     "https://saltyvagabonds.com/veterans-day-freebies-and-deals-for-2024/#:~:text=Hard%20Rock%20Cafe"
    ],
-   "kind": "veterans-day",
-   "percent": 15
+   "kind": "veterans-day"
   },
   {
    "eligibility": [
@@ -3713,7 +3178,7 @@
     "military-id"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -3742,7 +3207,7 @@
     "military-id"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -3751,14 +3216,13 @@
    "id": "auto-vd-hickory-river-smokehouse",
    "name": "Hickory River Smokehouse",
    "category": "food",
-   "offer": "Free meal. Bring proof of service. Named on 3 independent lists. Confirm with your location.",
+   "offer": "Free meal. Bring proof of service. Named on 2 independent lists. Confirm with your location.",
    "osm_brand": [
     "Hickory River Smokehouse"
    ],
    "source_url": "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Hickory%20River%20Smokehouse",
    "sources": [
     "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Hickory%20River%20Smokehouse",
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Hickory%20River%20Smokehouse",
     "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Hickory%20River%20Smokehouse"
    ],
    "kind": "veterans-day"
@@ -3774,7 +3238,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -3783,47 +3247,16 @@
    "id": "auto-vd-hickory-tavern",
    "name": "Hickory Tavern",
    "category": "food",
-   "offer": "Free entr\u00e9e. Bring proof of service. Named on 3 independent lists, 2 of them with this offer. Confirm with your location.",
+   "offer": "Free entree. Bring proof of service. Named on 2 independent lists. Confirm with your location.",
    "osm_brand": [
     "Hickory Tavern"
    ],
    "source_url": "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Hickory%20Tavern",
    "sources": [
     "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Hickory%20Tavern",
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Hickory%20Tavern",
     "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Hickory%20Tavern"
    ],
    "kind": "veterans-day"
-  },
-  {
-   "eligibility": [
-    "active-duty",
-    "veteran"
-   ],
-   "verification": [
-    "see-source"
-   ],
-   "scope": "nationwide",
-   "last_verified": "2026-12-11",
-   "confidence": "community",
-   "auto": true,
-   "event_start": "2026-11-11",
-   "event_end": "2026-11-11",
-   "slot": "anytime",
-   "id": "auto-vd-high-street-place",
-   "name": "High Street Place",
-   "category": "retail",
-   "offer": "10% off. Named on 2 independent lists. Confirm with your location.",
-   "osm_brand": [
-    "High Street Place"
-   ],
-   "source_url": "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=High%20Street%20Place",
-   "sources": [
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=High%20Street%20Place",
-    "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=High%20Street%20Place"
-   ],
-   "kind": "veterans-day",
-   "percent": 10
   },
   {
    "eligibility": [
@@ -3835,7 +3268,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -3844,7 +3277,7 @@
    "id": "auto-vd-hof-s-hut",
    "name": "Hof's Hut",
    "category": "food",
-   "offer": "Free Hofburger or Pancakes Combo and a $10 Bonus. Bring proof of service. While supplies last. Named on 4 independent lists. Confirm with your location.",
+   "offer": "Free Hofburger or Pancakes Combo and a $10 Bonus. Bring proof of service. While supplies last. Named on 3 independent lists. Confirm with your location.",
    "osm_brand": [
     "Hof's Hut"
    ],
@@ -3852,7 +3285,6 @@
    "sources": [
     "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Hof%27s%20Hut&text=Hof%E2%80%99s%20Hut",
     "https://valoannetwork.com/veterans-day-deals-2026/#:~:text=Hof%27s%20Hut&text=Hof%E2%80%99s%20Hut",
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Hof%27s%20Hut%20Restaurant%20%26%20Bakery&text=Hof%E2%80%99s%20Hut%20Restaurant%20%26%20Bakery",
     "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Hof%27s%20Hut%20Restaurant%20%26%20Bakery&text=Hof%E2%80%99s%20Hut%20Restaurant%20%26%20Bakery"
    ],
    "kind": "veterans-day"
@@ -3862,10 +3294,11 @@
     "veteran"
    ],
    "verification": [
-    "see-source"
+    "military-id",
+    "promo-code"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -3874,20 +3307,20 @@
    "id": "auto-vd-hooters",
    "name": "Hooters",
    "category": "food",
-   "offer": "Free menu item. Dine-in only. At participating locations. Named on 8 independent lists, 5 of them with this offer. Confirm with your location.",
+   "offer": "Free menu item. Dine-in only. At participating locations. Bring proof of service. Named on 8 independent lists, 4 of them with this offer. Confirm with your location.",
    "osm_brand": [
     "Hooters"
    ],
    "source_url": "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Hooters",
    "sources": [
     "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Hooters",
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Hooters",
     "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Hooters",
     "https://veteransdaydeals.us/free-meals/#:~:text=Hooters",
     "https://veteransdmv.com/veterans-day-discounts/#:~:text=Hooters",
     "https://saltyvagabonds.com/veterans-day-freebies-and-deals-for-2024/#:~:text=Hooters",
     "https://valoannetwork.com/veterans-day-deals-2026/#:~:text=Hooters",
-    "https://fedratecalc.com/veterans-day-free-meals-2026/#:~:text=Hooters"
+    "https://fedratecalc.com/veterans-day-free-meals-2026/#:~:text=Hooters",
+    "https://themilitarywallet.com/veterans-day-retail-discounts/#:~:text=Hooters%20Casino%20Hotel"
    ],
    "kind": "veterans-day"
   },
@@ -3900,7 +3333,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -3909,14 +3342,13 @@
    "id": "auto-vd-hopdoddy-burger-bar",
    "name": "Hopdoddy Burger Bar",
    "category": "food",
-   "offer": "Free Classic Burger or Classic Burger. Dine-in only. Bring proof of service. Named on 4 independent lists, 3 of them with this offer. Confirm with your location.",
+   "offer": "Free Classic Burger or Classic Burger. Dine-in only. Bring proof of service. Named on 3 independent lists, 2 of them with this offer. Confirm with your location.",
    "osm_brand": [
     "Hopdoddy Burger Bar"
    ],
    "source_url": "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Hopdoddy%20Burger%20Bar",
    "sources": [
     "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Hopdoddy%20Burger%20Bar",
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Hopdoddy%20Burger%20Bar",
     "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Hopdoddy%20Burger%20Bar",
     "https://veteransdmv.com/veterans-day-discounts/#:~:text=Hopdoddy%20Burger%20Bar"
    ],
@@ -3931,7 +3363,7 @@
     "military-id"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -3961,37 +3393,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
-   "confidence": "community",
-   "auto": true,
-   "event_start": "2026-11-11",
-   "event_end": "2026-11-11",
-   "slot": "anytime",
-   "id": "auto-vd-huddle-house",
-   "name": "Huddle House",
-   "category": "food",
-   "offer": "Free Original French Toast entr\u00e9e. At participating locations. Bring proof of service. Dine-in only. Named on 2 independent lists. Confirm with your location.",
-   "osm_brand": [
-    "Huddle House"
-   ],
-   "source_url": "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Huddle%20House",
-   "sources": [
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Huddle%20House",
-    "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Huddle%20House"
-   ],
-   "kind": "veterans-day"
-  },
-  {
-   "eligibility": [
-    "active-duty",
-    "veteran"
-   ],
-   "verification": [
-    "military-id",
-    "proof-of-service"
-   ],
-   "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -4000,13 +3402,12 @@
    "id": "auto-vd-huey-magoo-s",
    "name": "Huey Magoo's",
    "category": "food",
-   "offer": "Free 3-piece Tender Meal. Bring proof of service. At participating locations. Named on 4 independent lists, 3 of them with this offer. Confirm with your location.",
+   "offer": "Free 3-piece Tender Meal. Bring proof of service. At participating locations. Named on 3 independent lists, 2 of them with this offer. Confirm with your location.",
    "osm_brand": [
     "Huey Magoo's"
    ],
-   "source_url": "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Huey%20Magoo%27s&text=Huey%20Magoo%E2%80%99s",
+   "source_url": "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Huey%20Magoo%27s&text=Huey%20Magoo%E2%80%99s",
    "sources": [
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Huey%20Magoo%27s&text=Huey%20Magoo%E2%80%99s",
     "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Huey%20Magoo%27s&text=Huey%20Magoo%E2%80%99s",
     "https://saltyvagabonds.com/veterans-day-freebies-and-deals-for-2024/#:~:text=Huey%20Magoo%27s&text=Huey%20Magoo%E2%80%99s",
     "https://valoannetwork.com/veterans-day-deals-2026/#:~:text=Huey%20Magoo%27s&text=Huey%20Magoo%E2%80%99s"
@@ -4022,7 +3423,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -4052,7 +3453,7 @@
     "promo-code"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -4083,7 +3484,7 @@
     "promo-code"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -4092,14 +3493,13 @@
    "id": "auto-vd-hyvee",
    "name": "HyVee",
    "category": "food",
-   "offer": "Free breakfast. Also mentions 15% off; see a source for what it covers. Named on 5 independent lists, 3 of them with this offer. Confirm with your location.",
+   "offer": "Free breakfast. Also mentions 15% off; see a source for what it covers. Named on 4 independent lists, 2 of them with this offer. Confirm with your location.",
    "osm_brand": [
     "HyVee"
    ],
    "source_url": "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Hy-Vee",
    "sources": [
     "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Hy-Vee",
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=HyVee",
     "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=HyVee",
     "https://veteransdaydeals.us/free-meals/#:~:text=Hy-Vee",
     "https://fedratecalc.com/veterans-day-free-meals-2026/#:~:text=Hy-Vee"
@@ -4115,7 +3515,7 @@
     "military-id"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-10",
@@ -4145,7 +3545,7 @@
     "military-id"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -4167,64 +3567,6 @@
   },
   {
    "eligibility": [
-    "retiree",
-    "veteran"
-   ],
-   "verification": [
-    "military-id"
-   ],
-   "scope": "nationwide",
-   "last_verified": "2026-12-11",
-   "confidence": "community",
-   "auto": true,
-   "event_start": "2026-11-11",
-   "event_end": "2026-11-11",
-   "slot": "anytime",
-   "id": "auto-vd-j-resort-reno",
-   "name": "J Resort Reno",
-   "category": "travel",
-   "offer": "Free buffet. Dine-in only. Bring proof of service. Named on 2 independent lists. Confirm with your location.",
-   "osm_brand": [
-    "J Resort Reno"
-   ],
-   "source_url": "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=J%20Resort%20Reno",
-   "sources": [
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=J%20Resort%20Reno",
-    "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=J%20Resort%20Reno"
-   ],
-   "kind": "veterans-day"
-  },
-  {
-   "eligibility": [
-    "veteran"
-   ],
-   "verification": [
-    "see-source"
-   ],
-   "scope": "nationwide",
-   "last_verified": "2026-12-11",
-   "confidence": "community",
-   "auto": true,
-   "event_start": "2026-11-11",
-   "event_end": "2026-11-11",
-   "slot": "anytime",
-   "id": "auto-vd-jet-s-pizza",
-   "name": "Jet's Pizza",
-   "category": "food",
-   "offer": "50% off. Named on 2 independent lists. Confirm with your location.",
-   "osm_brand": [
-    "Jet's Pizza"
-   ],
-   "source_url": "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Jet%27s%20Pizza&text=Jet%E2%80%99s%20Pizza",
-   "sources": [
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Jet%27s%20Pizza&text=Jet%E2%80%99s%20Pizza",
-    "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Jet%27s%20Pizza&text=Jet%E2%80%99s%20Pizza"
-   ],
-   "kind": "veterans-day",
-   "percent": 50
-  },
-  {
-   "eligibility": [
     "active-duty",
     "retiree",
     "veteran"
@@ -4233,7 +3575,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -4262,7 +3604,7 @@
     "military-id"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -4286,35 +3628,6 @@
   },
   {
    "eligibility": [
-    "military"
-   ],
-   "verification": [
-    "military-id"
-   ],
-   "scope": "nationwide",
-   "last_verified": "2026-12-11",
-   "confidence": "community",
-   "auto": true,
-   "event_start": "2026-11-11",
-   "event_end": "2026-11-11",
-   "slot": "anytime",
-   "id": "auto-vd-keel-farms",
-   "name": "Keel Farms",
-   "category": "retail",
-   "offer": "20% off. Bring proof of service. Named on 2 independent lists. Confirm with your location.",
-   "osm_brand": [
-    "Keel Farms"
-   ],
-   "source_url": "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Keel%20Farms",
-   "sources": [
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Keel%20Farms",
-    "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Keel%20Farms"
-   ],
-   "kind": "veterans-day",
-   "percent": 20
-  },
-  {
-   "eligibility": [
     "active-duty",
     "veteran"
    ],
@@ -4322,7 +3635,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -4354,7 +3667,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-09",
@@ -4363,14 +3676,13 @@
    "id": "auto-vd-kona-grill",
    "name": "Kona Grill",
    "category": "food",
-   "offer": "Free entr\u00e9e. Dine-in only. Bring proof of service. Named on 5 independent lists. Confirm with your location.",
+   "offer": "Free entr\u00e9e. Dine-in only. Bring proof of service. Named on 4 independent lists. Confirm with your location.",
    "osm_brand": [
     "Kona Grill"
    ],
    "source_url": "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Kona%20Grill",
    "sources": [
     "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Kona%20Grill",
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Kona%20Grill",
     "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Kona%20Grill",
     "https://saltyvagabonds.com/veterans-day-freebies-and-deals-for-2024/#:~:text=Kona%20Grill",
     "https://valoannetwork.com/veterans-day-deals-2026/#:~:text=Kona%20Grill"
@@ -4386,7 +3698,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -4417,7 +3729,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-09",
@@ -4426,14 +3738,13 @@
    "id": "auto-vd-kura-sushi",
    "name": "Kura Sushi",
    "category": "food",
-   "offer": "20% off. Bring proof of service. Named on 3 independent lists. Confirm with your location.",
+   "offer": "20% off. Bring proof of service. Named on 2 independent lists. Confirm with your location.",
    "osm_brand": [
     "Kura Sushi"
    ],
    "source_url": "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Kura%20Sushi",
    "sources": [
     "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Kura%20Sushi",
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Kura%20Sushi",
     "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Kura%20Sushi"
    ],
    "kind": "veterans-day",
@@ -4448,7 +3759,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -4457,48 +3768,16 @@
    "id": "auto-vd-kwik-trip",
    "name": "Kwik Trip",
    "category": "food",
-   "offer": "Free breakfast sandwich. Named on 3 independent lists. Confirm with your location.",
+   "offer": "Free breakfast sandwich. Named on 2 independent lists. Confirm with your location.",
    "osm_brand": [
     "Kwik Trip"
    ],
-   "source_url": "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Kwik%20Trip",
+   "source_url": "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Kwik%20Trip",
    "sources": [
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Kwik%20Trip",
     "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Kwik%20Trip",
     "https://veteransdmv.com/veterans-day-discounts/#:~:text=Kwik%20Trip"
    ],
    "kind": "veterans-day"
-  },
-  {
-   "eligibility": [
-    "active-duty",
-    "veteran"
-   ],
-   "verification": [
-    "military-id",
-    "proof-of-service"
-   ],
-   "scope": "nationwide",
-   "last_verified": "2026-12-11",
-   "confidence": "community",
-   "auto": true,
-   "event_start": "2026-11-11",
-   "event_end": "2026-11-11",
-   "slot": "anytime",
-   "id": "auto-vd-landry-s",
-   "name": "Landry's",
-   "category": "food",
-   "offer": "10% off. Bring proof of service. Named on 2 independent lists. Confirm with your location.",
-   "osm_brand": [
-    "Landry's"
-   ],
-   "source_url": "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Landry%27s&text=Landry%E2%80%99s",
-   "sources": [
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Landry%27s&text=Landry%E2%80%99s",
-    "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Landry%27s&text=Landry%E2%80%99s"
-   ],
-   "kind": "veterans-day",
-   "percent": 10
   },
   {
    "eligibility": [
@@ -4511,7 +3790,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -4520,14 +3799,13 @@
    "id": "auto-vd-lazy-dog-restaurants",
    "name": "Lazy Dog Restaurants",
    "category": "food",
-   "offer": "Free Fireside Favorite. Named on 5 independent lists. Confirm with your location.",
+   "offer": "Free Fireside Favorite. Named on 4 independent lists. Confirm with your location.",
    "osm_brand": [
     "Lazy Dog Restaurants"
    ],
    "source_url": "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Lazy%20Dog%20Restaurants",
    "sources": [
     "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Lazy%20Dog%20Restaurants",
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Lazy%20Dog%20Restaurants",
     "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Lazy%20Dog%20Restaurants",
     "https://veteransdmv.com/veterans-day-discounts/#:~:text=Lazy%20Dog%20Restaurants",
     "https://valoannetwork.com/veterans-day-deals-2026/#:~:text=Lazy%20Dog%20Restaurants"
@@ -4545,7 +3823,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-10-01",
@@ -4567,36 +3845,6 @@
   },
   {
    "eligibility": [
-    "veteran"
-   ],
-   "verification": [
-    "military-id"
-   ],
-   "scope": "nationwide",
-   "last_verified": "2026-12-11",
-   "confidence": "community",
-   "auto": true,
-   "event_start": "2026-11-11",
-   "event_end": "2026-11-11",
-   "slot": "anytime",
-   "id": "auto-vd-liberty-kitchen-oysterette",
-   "name": "Liberty Kitchen & Oysterette",
-   "category": "home-improvement",
-   "offer": "10% off. Dine-in only. Bring proof of service. Named on 2 independent lists. Confirm with your location.",
-   "osm_brand": [
-    "Liberty Kitchen & Oysterette"
-   ],
-   "source_url": "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Liberty%20Kitchen%20%26%20Oysterette",
-   "sources": [
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Liberty%20Kitchen%20%26%20Oysterette",
-    "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Liberty%20Kitchen%20%26%20Oysterette"
-   ],
-   "family": true,
-   "kind": "veterans-day",
-   "percent": 10
-  },
-  {
-   "eligibility": [
     "active-duty",
     "veteran"
    ],
@@ -4606,7 +3854,7 @@
     "store-program"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -4615,7 +3863,7 @@
    "id": "auto-vd-little-caesars",
    "name": "Little Caesars",
    "category": "food",
-   "offer": "Free lunch combo. In-store only. At participating locations. Bring proof of service. While supplies last. Named on 8 independent lists, 2 of them with this offer. Confirm with your location.",
+   "offer": "Free lunch combo. In-store only. At participating locations. Bring proof of service. While supplies last. Named on 7 independent lists, 2 of them with this offer. Confirm with your location.",
    "osm_brand": [
     "Little Caesars"
    ],
@@ -4627,7 +3875,6 @@
     "https://veteransdmv.com/veterans-day-discounts/#:~:text=Little%20Caesars",
     "https://saltyvagabonds.com/veterans-day-freebies-and-deals-for-2024/#:~:text=Little%20Caesars",
     "https://valoannetwork.com/veterans-day-deals-2026/#:~:text=Little%20Caesars",
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Little%20Caesars%20Pizza",
     "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Little%20Caesars%20Pizza"
    ],
    "kind": "veterans-day"
@@ -4641,7 +3888,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -4650,14 +3897,13 @@
    "id": "auto-vd-logan-s-roadhouse",
    "name": "Logan's Roadhouse",
    "category": "food",
-   "offer": "Free meal. Bring proof of service. Named on 7 independent lists. Confirm with your location.",
+   "offer": "Free meal. Bring proof of service. Named on 6 independent lists. Confirm with your location.",
    "osm_brand": [
     "Logan's Roadhouse"
    ],
    "source_url": "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Logan%27s%20Roadhouse&text=Logan%E2%80%99s%20Roadhouse",
    "sources": [
     "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Logan%27s%20Roadhouse&text=Logan%E2%80%99s%20Roadhouse",
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Logan%27s%20Roadhouse&text=Logan%E2%80%99s%20Roadhouse",
     "https://usveteransmagazine.com/usvm/veterans-day-discounts-and-freebies-2026/#:~:text=Logan%27s%20Roadhouse&text=Logan%E2%80%99s%20Roadhouse",
     "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Logan%27s%20Roadhouse&text=Logan%E2%80%99s%20Roadhouse",
     "https://veteransdmv.com/veterans-day-discounts/#:~:text=Logan%27s%20Roadhouse&text=Logan%E2%80%99s%20Roadhouse",
@@ -4668,42 +3914,13 @@
   },
   {
    "eligibility": [
-    "active-duty",
     "veteran"
    ],
    "verification": [
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
-   "confidence": "community",
-   "auto": true,
-   "event_start": "2026-11-11",
-   "event_end": "2026-11-11",
-   "slot": "anytime",
-   "id": "auto-vd-lucille-s-smokehouse-bar-b-que",
-   "name": "Lucille's Smokehouse Bar-B-Que",
-   "category": "food",
-   "offer": "Veterans Day offer; the lists word the terms differently. Named on 2 independent lists. Confirm with your location.",
-   "osm_brand": [
-    "Lucille's Smokehouse Bar-B-Que"
-   ],
-   "source_url": "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Lucille%27s%20Smokehouse%20Bar-B-Que&text=Lucille%E2%80%99s%20Smokehouse%20Bar-B-Que",
-   "sources": [
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Lucille%27s%20Smokehouse%20Bar-B-Que&text=Lucille%E2%80%99s%20Smokehouse%20Bar-B-Que",
-    "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Lucille%27s%20Smokehouse%20Bar-B-Que&text=Lucille%E2%80%99s%20Smokehouse%20Bar-B-Que"
-   ],
-   "kind": "veterans-day"
-  },
-  {
-   "eligibility": [
-    "veteran"
-   ],
-   "verification": [
-    "see-source"
-   ],
-   "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -4737,7 +3954,7 @@
     "sheerid"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -4760,34 +3977,6 @@
   },
   {
    "eligibility": [
-    "veteran"
-   ],
-   "verification": [
-    "military-id"
-   ],
-   "scope": "nationwide",
-   "last_verified": "2026-12-11",
-   "confidence": "community",
-   "auto": true,
-   "event_start": "2026-11-11",
-   "event_end": "2026-11-11",
-   "slot": "anytime",
-   "id": "auto-vd-macayo-s-mexican-food",
-   "name": "Macayo's Mexican Food",
-   "category": "food",
-   "offer": "Free \u00e0 la carte chimichanga. Also mentions 10% off; see a source for what it covers. Bring proof of service. Named on 2 independent lists. Confirm with your location.",
-   "osm_brand": [
-    "Macayo's Mexican Food"
-   ],
-   "source_url": "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Macayo%27s%20Mexican%20Food&text=Macayo%E2%80%99s%20Mexican%20Food",
-   "sources": [
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Macayo%27s%20Mexican%20Food&text=Macayo%E2%80%99s%20Mexican%20Food",
-    "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Macayo%27s%20Mexican%20Food&text=Macayo%E2%80%99s%20Mexican%20Food"
-   ],
-   "kind": "veterans-day"
-  },
-  {
-   "eligibility": [
     "active-duty",
     "veteran"
    ],
@@ -4795,7 +3984,7 @@
     "military-id"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -4804,20 +3993,17 @@
    "id": "auto-vd-main-event",
    "name": "Main Event",
    "category": "food",
-   "offer": "10% off. Bring proof of service. Dine-in only. At participating locations. Named on 4 independent lists, 2 of them with this offer. Confirm with your location.",
+   "offer": "Free Double Cheeseburger. Bring proof of service. Dine-in only. At participating locations. Named on 3 independent lists, 2 of them with this offer. Confirm with your location.",
    "osm_brand": [
     "Main Event"
    ],
    "source_url": "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Main%20Event",
    "sources": [
     "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Main%20Event",
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Main%20Event",
     "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Main%20Event",
     "https://valoannetwork.com/veterans-day-deals-2026/#:~:text=Main%20Event"
    ],
-   "family": true,
-   "kind": "veterans-day",
-   "percent": 10
+   "kind": "veterans-day"
   },
   {
    "eligibility": [
@@ -4828,7 +4014,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -4859,7 +4045,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -4881,65 +4067,6 @@
   },
   {
    "eligibility": [
-    "military"
-   ],
-   "verification": [
-    "id.me"
-   ],
-   "scope": "nationwide",
-   "last_verified": "2026-12-11",
-   "confidence": "community",
-   "auto": true,
-   "event_start": "2026-11-11",
-   "event_end": "2026-11-11",
-   "slot": "anytime",
-   "id": "auto-vd-medieval-times",
-   "name": "Medieval Times",
-   "category": "attractions",
-   "offer": "Free Royalty upgrade. Named on 2 independent lists. Confirm with your location.",
-   "osm_brand": [
-    "Medieval Times"
-   ],
-   "source_url": "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Medieval%20Times",
-   "sources": [
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Medieval%20Times",
-    "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Medieval%20Times"
-   ],
-   "family": true,
-   "kind": "veterans-day"
-  },
-  {
-   "eligibility": [
-    "military"
-   ],
-   "verification": [
-    "see-source"
-   ],
-   "scope": "nationwide",
-   "last_verified": "2026-12-11",
-   "confidence": "community",
-   "auto": true,
-   "event_start": "2026-11-11",
-   "event_end": "2026-11-11",
-   "slot": "anytime",
-   "id": "auto-vd-melting-pot",
-   "name": "Melting Pot",
-   "category": "food",
-   "offer": "25% off. At participating locations. Named on 2 independent lists. Confirm with your location.",
-   "osm_brand": [
-    "Melting Pot"
-   ],
-   "source_url": "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Melting%20Pot",
-   "sources": [
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Melting%20Pot",
-    "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Melting%20Pot"
-   ],
-   "family": true,
-   "kind": "veterans-day",
-   "percent": 25
-  },
-  {
-   "eligibility": [
     "active-duty",
     "veteran"
    ],
@@ -4947,7 +4074,7 @@
     "military-id"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -4971,66 +4098,6 @@
   {
    "eligibility": [
     "active-duty",
-    "veteran"
-   ],
-   "verification": [
-    "see-source"
-   ],
-   "scope": "nationwide",
-   "last_verified": "2026-12-11",
-   "confidence": "community",
-   "auto": true,
-   "event_start": "2026-11-11",
-   "event_end": "2026-11-11",
-   "slot": "anytime",
-   "id": "auto-vd-milton-s-pizza-pasta",
-   "name": "Milton's Pizza & Pasta",
-   "category": "food",
-   "offer": "Free entr\u00e9e or buffet. Named on 2 independent lists. Confirm with your location.",
-   "osm_brand": [
-    "Milton's Pizza & Pasta"
-   ],
-   "source_url": "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Milton%27s%20Pizza%20%26%20Pasta&text=Milton%E2%80%99s%20Pizza%20%26%20Pasta",
-   "sources": [
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Milton%27s%20Pizza%20%26%20Pasta&text=Milton%E2%80%99s%20Pizza%20%26%20Pasta",
-    "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Milton%27s%20Pizza%20%26%20Pasta&text=Milton%E2%80%99s%20Pizza%20%26%20Pasta"
-   ],
-   "kind": "veterans-day"
-  },
-  {
-   "eligibility": [
-    "veteran"
-   ],
-   "verification": [
-    "military-id",
-    "proof-of-service"
-   ],
-   "scope": "nationwide",
-   "last_verified": "2026-12-11",
-   "confidence": "community",
-   "auto": true,
-   "event_start": "2026-11-11",
-   "event_end": "2026-11-11",
-   "slot": "anytime",
-   "id": "auto-vd-mitchell-s-fish-market",
-   "name": "Mitchell's Fish Market",
-   "category": "outdoor",
-   "offer": "20% off. Bring proof of service. Named on 2 independent lists. Confirm with your location.",
-   "osm_brand": [
-    "Mitchell's Fish Market"
-   ],
-   "source_url": "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Mitchell%27s%20Fish%20Market&text=Mitchell%E2%80%99s%20Fish%20Market",
-   "sources": [
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Mitchell%27s%20Fish%20Market&text=Mitchell%E2%80%99s%20Fish%20Market",
-    "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Mitchell%27s%20Fish%20Market&text=Mitchell%E2%80%99s%20Fish%20Market"
-   ],
-   "family": true,
-   "kind": "veterans-day",
-   "percent": 20
-  },
-  {
-   "eligibility": [
-    "active-duty",
     "spouse",
     "veteran"
    ],
@@ -5039,7 +4106,7 @@
     "store-program"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -5048,17 +4115,15 @@
    "id": "auto-vd-mod-pizza",
    "name": "MOD Pizza",
    "category": "food",
-   "offer": "50% off. Bring proof of service. Named on 3 independent lists. Confirm with your location.",
+   "offer": "50% off. Bring proof of service. Named on 2 independent lists. Confirm with your location.",
    "osm_brand": [
     "MOD Pizza"
    ],
    "source_url": "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=MOD%20Pizza",
    "sources": [
     "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=MOD%20Pizza",
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=MOD%20Pizza",
     "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=MOD%20Pizza"
    ],
-   "family": true,
    "kind": "veterans-day",
    "percent": 50
   },
@@ -5071,7 +4136,7 @@
     "military-id"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -5101,7 +4166,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -5131,7 +4196,7 @@
     "see-source"
    ],
    "scope": "locations",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -5161,7 +4226,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -5191,7 +4256,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -5220,7 +4285,7 @@
     "military-id"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -5250,7 +4315,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -5259,14 +4324,13 @@
    "id": "auto-vd-ninety-nine-restaurant-and-pub",
    "name": "Ninety Nine Restaurant and Pub",
    "category": "food",
-   "offer": "Free lunch. Bring proof of service. Dine-in only. Named on 5 independent lists, 3 of them with this offer. Confirm with your location.",
+   "offer": "Free lunch. Bring proof of service. Dine-in only. Named on 4 independent lists, 2 of them with this offer. Confirm with your location.",
    "osm_brand": [
     "Ninety Nine Restaurant and Pub"
    ],
    "source_url": "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Ninety%20Nine%20Restaurant%20and%20Pub",
    "sources": [
     "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Ninety%20Nine%20Restaurant%20and%20Pub",
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Ninety%20Nine%20Restaurant%20%26%20Pub",
     "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Ninety%20Nine%20Restaurant%20%26%20Pub",
     "https://veteransdmv.com/veterans-day-discounts/#:~:text=Ninety-Nine%20Restaurant%20%26%20Pub",
     "https://valoannetwork.com/veterans-day-deals-2026/#:~:text=Ninety%20Nine%20Restaurant%20and%20Pub"
@@ -5286,7 +4350,7 @@
     "proof-of-service"
    ],
    "scope": "locations",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-07",
@@ -5317,7 +4381,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -5346,7 +4410,7 @@
     "military-id"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -5374,7 +4438,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -5407,7 +4471,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -5440,7 +4504,7 @@
     "id.me"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -5472,7 +4536,7 @@
     "promo-code"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -5481,14 +4545,13 @@
    "id": "auto-vd-paisano-s-pizza",
    "name": "Paisano's Pizza",
    "category": "food",
-   "offer": "25% off. Named on 3 independent lists. Confirm with your location.",
+   "offer": "25% off. Named on 2 independent lists. Confirm with your location.",
    "osm_brand": [
     "Paisano's Pizza"
    ],
    "source_url": "https://news.va.gov/150505/2026-veterans-day-discounts-free-meals-offers/#:~:text=Paisano%27s%20Pizza&text=Paisano%E2%80%99s%20Pizza",
    "sources": [
     "https://news.va.gov/150505/2026-veterans-day-discounts-free-meals-offers/#:~:text=Paisano%27s%20Pizza&text=Paisano%E2%80%99s%20Pizza",
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Paisano%27s%20Pizza&text=Paisano%E2%80%99s%20Pizza",
     "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Paisano%27s%20Pizza&text=Paisano%E2%80%99s%20Pizza"
    ],
    "kind": "veterans-day",
@@ -5504,7 +4567,7 @@
     "military-id"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -5513,13 +4576,12 @@
    "id": "auto-vd-peet-s-coffee",
    "name": "Peet's Coffee",
    "category": "food",
-   "offer": "10% off. Bring proof of service. Named on 4 independent lists, 2 of them with this offer. Confirm with your location.",
+   "offer": "10% off. Bring proof of service. Named on 3 independent lists. Confirm with your location.",
    "osm_brand": [
     "Peet's Coffee"
    ],
-   "source_url": "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Peet%27s%20Coffee&text=Peet%E2%80%99s%20Coffee",
+   "source_url": "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Peet%27s%20Coffee&text=Peet%E2%80%99s%20Coffee",
    "sources": [
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Peet%27s%20Coffee&text=Peet%E2%80%99s%20Coffee",
     "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Peet%27s%20Coffee&text=Peet%E2%80%99s%20Coffee",
     "https://saltyvagabonds.com/veterans-day-freebies-and-deals-for-2024/#:~:text=Peet%27s%20Coffee&text=Peet%E2%80%99s%20Coffee",
     "https://valoannetwork.com/veterans-day-deals-2026/#:~:text=Peet%27s%20Coffee&text=Peet%E2%80%99s%20Coffee"
@@ -5537,7 +4599,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -5546,14 +4608,13 @@
    "id": "auto-vd-perry-s-steakhouse-grille",
    "name": "Perry's Steakhouse & Grille",
    "category": "food",
-   "offer": "Veterans Day offer; the lists word the terms differently. Named on 4 independent lists. Confirm with your location.",
+   "offer": "Veterans Day offer; the lists word the terms differently. Named on 3 independent lists. Confirm with your location.",
    "osm_brand": [
     "Perry's Steakhouse & Grille"
    ],
    "source_url": "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Perry%27s%20Steakhouse%20%26%20Grille&text=Perry%E2%80%99s%20Steakhouse%20%26%20Grille",
    "sources": [
     "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Perry%27s%20Steakhouse%20%26%20Grille&text=Perry%E2%80%99s%20Steakhouse%20%26%20Grille",
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Perry%27s%20Steakhouse%20%26%20Grille&text=Perry%E2%80%99s%20Steakhouse%20%26%20Grille",
     "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Perry%27s%20Steakhouse%20%26%20Grille&text=Perry%E2%80%99s%20Steakhouse%20%26%20Grille",
     "https://valoannetwork.com/veterans-day-deals-2026/#:~:text=Perry%27s%20Steakhouse%20%26%20Grille&text=Perry%E2%80%99s%20Steakhouse%20%26%20Grille"
    ],
@@ -5569,7 +4630,7 @@
     "military-id"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -5578,50 +4639,19 @@
    "id": "auto-vd-piada-italian-street-food",
    "name": "Piada Italian Street Food",
    "category": "food",
-   "offer": "Free entr\u00e9e. Bring proof of service. In-store only. Named on 6 independent lists, 2 of them with this offer. Confirm with your location.",
+   "offer": "Free entr\u00e9e. Bring proof of service. In-store only. Named on 5 independent lists, 2 of them with this offer. Confirm with your location.",
    "osm_brand": [
     "Piada Italian Street Food"
    ],
    "source_url": "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Piada%20Italian%20Street%20Food",
    "sources": [
     "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Piada%20Italian%20Street%20Food",
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Piada%20Italian%20Street%20Food",
     "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Piada%20Italian%20Street%20Food",
     "https://veteransdmv.com/veterans-day-discounts/#:~:text=Piada%20Italian%20Street%20Food",
     "https://saltyvagabonds.com/veterans-day-freebies-and-deals-for-2024/#:~:text=Piada%20Italian%20Street%20Food",
     "https://valoannetwork.com/veterans-day-deals-2026/#:~:text=Piada%20Italian%20Street%20Food"
    ],
    "kind": "veterans-day"
-  },
-  {
-   "eligibility": [
-    "guard-reserve",
-    "retiree"
-   ],
-   "verification": [
-    "military-id"
-   ],
-   "scope": "nationwide",
-   "last_verified": "2026-12-11",
-   "confidence": "community",
-   "auto": true,
-   "event_start": "2026-11-11",
-   "event_end": "2026-11-11",
-   "slot": "anytime",
-   "id": "auto-vd-pinstack",
-   "name": "Pinstack",
-   "category": "food",
-   "offer": "10% off. Bring proof of service. Named on 2 independent lists. Confirm with your location.",
-   "osm_brand": [
-    "Pinstack"
-   ],
-   "source_url": "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Pinstack",
-   "sources": [
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Pinstack",
-    "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Pinstack"
-   ],
-   "kind": "veterans-day",
-   "percent": 10
   },
   {
    "eligibility": [
@@ -5633,7 +4663,7 @@
     "military-id"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -5642,7 +4672,7 @@
    "id": "auto-vd-playa-bowls",
    "name": "Playa Bowls",
    "category": "food",
-   "offer": "50% off. Bring proof of service. At participating locations. Named on 7 independent lists, 5 of them with this offer. Confirm with your location.",
+   "offer": "50% off. Bring proof of service. At participating locations. Named on 6 independent lists, 4 of them with this offer. Confirm with your location.",
    "osm_brand": [
     "Playa Bowls"
    ],
@@ -5650,7 +4680,6 @@
    "sources": [
     "https://news.va.gov/150505/2026-veterans-day-discounts-free-meals-offers/#:~:text=Playa%20Bowls",
     "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Playa%20Bowls",
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Playa%20Bowls",
     "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Playa%20Bowls",
     "https://veteransdaydeals.us/free-meals/#:~:text=Playa%20Bowls",
     "https://saltyvagabonds.com/veterans-day-freebies-and-deals-for-2024/#:~:text=Playa%20Bowls",
@@ -5663,35 +4692,6 @@
   {
    "eligibility": [
     "active-duty",
-    "veteran"
-   ],
-   "verification": [
-    "military-id"
-   ],
-   "scope": "nationwide",
-   "last_verified": "2026-12-11",
-   "confidence": "community",
-   "auto": true,
-   "event_start": "2026-11-11",
-   "event_end": "2026-11-11",
-   "slot": "anytime",
-   "id": "auto-vd-pluckers-wing-bar",
-   "name": "Pluckers Wing Bar",
-   "category": "food",
-   "offer": "Free meal. Dine-in only. Bring proof of service. Named on 2 independent lists. Confirm with your location.",
-   "osm_brand": [
-    "Pluckers Wing Bar"
-   ],
-   "source_url": "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Pluckers%20Wing%20Bar",
-   "sources": [
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Pluckers%20Wing%20Bar",
-    "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Pluckers%20Wing%20Bar"
-   ],
-   "kind": "veterans-day"
-  },
-  {
-   "eligibility": [
-    "active-duty",
     "spouse",
     "veteran"
    ],
@@ -5699,7 +4699,7 @@
     "proof-of-service"
    ],
    "scope": "locations",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -5728,7 +4728,7 @@
     "military-id"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-10",
@@ -5755,40 +4755,11 @@
     "veteran"
    ],
    "verification": [
-    "proof-of-service"
-   ],
-   "scope": "nationwide",
-   "last_verified": "2026-12-11",
-   "confidence": "community",
-   "auto": true,
-   "event_start": "2026-11-11",
-   "event_end": "2026-11-11",
-   "slot": "anytime",
-   "id": "auto-vd-potawatomi-casino-hotel",
-   "name": "Potawatomi Casino Hotel",
-   "category": "food",
-   "offer": "Free order of street tacos. Bring proof of service. Named on 2 independent lists. Confirm with your location.",
-   "osm_brand": [
-    "Potawatomi Casino Hotel"
-   ],
-   "source_url": "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Potawatomi%20Casino%20Hotel",
-   "sources": [
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Potawatomi%20Casino%20Hotel",
-    "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Potawatomi%20Casino%20Hotel"
-   ],
-   "kind": "veterans-day"
-  },
-  {
-   "eligibility": [
-    "active-duty",
-    "veteran"
-   ],
-   "verification": [
     "military-id",
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -5811,36 +4782,6 @@
   {
    "eligibility": [
     "active-duty",
-    "retiree"
-   ],
-   "verification": [
-    "military-id"
-   ],
-   "scope": "nationwide",
-   "last_verified": "2026-12-11",
-   "confidence": "community",
-   "auto": true,
-   "event_start": "2026-11-11",
-   "event_end": "2026-11-11",
-   "slot": "anytime",
-   "id": "auto-vd-pt-s-taverns",
-   "name": "PT's Taverns",
-   "category": "food",
-   "offer": "20% off. Bring proof of service. Named on 2 independent lists. Confirm with your location.",
-   "osm_brand": [
-    "PT's Taverns"
-   ],
-   "source_url": "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=PT%27s%20Taverns&text=PT%E2%80%99s%20Taverns",
-   "sources": [
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=PT%27s%20Taverns&text=PT%E2%80%99s%20Taverns",
-    "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=PT%27s%20Taverns&text=PT%E2%80%99s%20Taverns"
-   ],
-   "kind": "veterans-day",
-   "percent": 20
-  },
-  {
-   "eligibility": [
-    "active-duty",
     "guard-reserve",
     "veteran"
    ],
@@ -5849,7 +4790,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-09",
@@ -5858,46 +4799,16 @@
    "id": "auto-vd-ra-sushi",
    "name": "RA Sushi",
    "category": "food",
-   "offer": "Free entr\u00e9e. Bring proof of service. Named on 3 independent lists. Confirm with your location.",
+   "offer": "Free entr\u00e9e. Bring proof of service. Named on 2 independent lists. Confirm with your location.",
    "osm_brand": [
     "RA Sushi"
    ],
    "source_url": "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=RA%20Sushi",
    "sources": [
     "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=RA%20Sushi",
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=RA%20Sushi",
     "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=RA%20Sushi"
    ],
    "family": true,
-   "kind": "veterans-day"
-  },
-  {
-   "eligibility": [
-    "active-duty",
-    "veteran"
-   ],
-   "verification": [
-    "military-id"
-   ],
-   "scope": "nationwide",
-   "last_verified": "2026-12-11",
-   "confidence": "community",
-   "auto": true,
-   "event_start": "2026-11-11",
-   "event_end": "2026-11-11",
-   "slot": "anytime",
-   "id": "auto-vd-red-arrow-diner",
-   "name": "Red Arrow Diner",
-   "category": "food",
-   "offer": "Free meal. Bring proof of service. Named on 2 independent lists. Confirm with your location.",
-   "osm_brand": [
-    "Red Arrow Diner"
-   ],
-   "source_url": "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Red%20Arrow%20Diner",
-   "sources": [
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Red%20Arrow%20Diner",
-    "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Red%20Arrow%20Diner"
-   ],
    "kind": "veterans-day"
   },
   {
@@ -5911,7 +4822,7 @@
     "store-program"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -5935,74 +4846,14 @@
   },
   {
    "eligibility": [
-    "military"
-   ],
-   "verification": [
-    "military-id"
-   ],
-   "scope": "nationwide",
-   "last_verified": "2026-12-11",
-   "confidence": "community",
-   "auto": true,
-   "event_start": "2026-11-11",
-   "event_end": "2026-11-11",
-   "slot": "anytime",
-   "id": "auto-vd-redwater-restaurants",
-   "name": "RedWater Restaurants",
-   "category": "food",
-   "offer": "Free food item valued. Dine-in only. Bring proof of service. Named on 2 independent lists. Confirm with your location.",
-   "osm_brand": [
-    "RedWater Restaurants"
-   ],
-   "source_url": "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=RedWater%20Restaurants",
-   "sources": [
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=RedWater%20Restaurants",
-    "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=RedWater%20Restaurants"
-   ],
-   "family": true,
-   "kind": "veterans-day"
-  },
-  {
-   "eligibility": [
     "active-duty",
     "veteran"
    ],
    "verification": [
-    "military-id"
+    "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
-   "confidence": "community",
-   "auto": true,
-   "event_start": "2026-11-11",
-   "event_end": "2026-11-11",
-   "slot": "anytime",
-   "id": "auto-vd-roaring-fork",
-   "name": "Roaring Fork",
-   "category": "food",
-   "offer": "20% off. Bring proof of service. Named on 2 independent lists. Confirm with your location.",
-   "osm_brand": [
-    "Roaring Fork"
-   ],
-   "source_url": "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Roaring%20Fork",
-   "sources": [
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Roaring%20Fork",
-    "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Roaring%20Fork"
-   ],
-   "family": true,
-   "kind": "veterans-day",
-   "percent": 20
-  },
-  {
-   "eligibility": [
-    "active-duty",
-    "veteran"
-   ],
-   "verification": [
-    "military-id"
-   ],
-   "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -6011,43 +4862,14 @@
    "id": "auto-vd-rock-and-brews",
    "name": "Rock and Brews",
    "category": "food",
-   "offer": "Free Pulled Pork Sandwich or Strawberry Fields Salad. Dine-in only. At participating locations. Bring proof of service. Named on 3 independent lists. Confirm with your location.",
+   "offer": "Free Pulled Pork Sandwich or Strawberry Fields Salad. Dine-in only. At participating locations. Bring proof of service. Named on 2 independent lists. Confirm with your location.",
    "osm_brand": [
     "Rock and Brews"
    ],
    "source_url": "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Rock%20and%20Brews",
    "sources": [
     "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Rock%20and%20Brews",
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Rock%20%26%20Brews",
     "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Rock%20%26%20Brews"
-   ],
-   "kind": "veterans-day"
-  },
-  {
-   "eligibility": [
-    "veteran"
-   ],
-   "verification": [
-    "proof-of-service"
-   ],
-   "scope": "nationwide",
-   "last_verified": "2026-12-11",
-   "confidence": "community",
-   "auto": true,
-   "event_start": "2026-11-11",
-   "event_end": "2026-11-11",
-   "slot": "anytime",
-   "id": "auto-vd-rodizio-grill",
-   "name": "Rodizio Grill",
-   "category": "food",
-   "offer": "Free meal. Bring proof of service. Named on 2 independent lists. Confirm with your location.",
-   "osm_brand": [
-    "Rodizio Grill"
-   ],
-   "source_url": "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Rodizio%20Grill",
-   "sources": [
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Rodizio%20Grill",
-    "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Rodizio%20Grill"
    ],
    "kind": "veterans-day"
   },
@@ -6060,7 +4882,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -6090,7 +4912,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -6099,108 +4921,18 @@
    "id": "auto-vd-salt-grass-steak-house",
    "name": "Salt Grass Steak House",
    "category": "food",
-   "offer": "20% off. Bring proof of service. Named on 3 independent lists. Confirm with your location.",
+   "offer": "20% off. Bring proof of service. Named on 2 independent lists. Confirm with your location.",
    "osm_brand": [
     "Salt Grass Steak House"
    ],
    "source_url": "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Saltgrass%20Steak%20House",
    "sources": [
     "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Saltgrass%20Steak%20House",
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Saltgrass%20Steak%20House",
     "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Saltgrass%20Steak%20House"
    ],
    "family": true,
    "kind": "veterans-day",
    "percent": 20
-  },
-  {
-   "eligibility": [
-    "active-duty",
-    "guard-reserve",
-    "veteran"
-   ],
-   "verification": [
-    "military-id",
-    "proof-of-service"
-   ],
-   "scope": "nationwide",
-   "last_verified": "2026-12-11",
-   "confidence": "community",
-   "auto": true,
-   "event_start": "2026-11-09",
-   "event_end": "2026-11-11",
-   "slot": "anytime",
-   "id": "auto-vd-salt-water-social",
-   "name": "Salt Water Social",
-   "category": "food",
-   "offer": "Free select entr\u00e9e. Dine-in only. Bring proof of service. Named on 2 independent lists. Confirm with your location.",
-   "osm_brand": [
-    "Salt Water Social"
-   ],
-   "source_url": "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Salt%20Water%20Social",
-   "sources": [
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Salt%20Water%20Social",
-    "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Salt%20Water%20Social"
-   ],
-   "kind": "veterans-day"
-  },
-  {
-   "eligibility": [
-    "active-duty",
-    "veteran"
-   ],
-   "verification": [
-    "proof-of-service"
-   ],
-   "scope": "nationwide",
-   "last_verified": "2026-12-11",
-   "confidence": "community",
-   "auto": true,
-   "event_start": "2026-11-11",
-   "event_end": "2026-11-11",
-   "slot": "anytime",
-   "id": "auto-vd-salvatore-s-old-fashioned-pizzeria",
-   "name": "Salvatore's Old Fashioned Pizzeria",
-   "category": "food",
-   "offer": "Free 12-inch Thin Thin one-topping pizza. Bring proof of service. Named on 2 independent lists. Confirm with your location.",
-   "osm_brand": [
-    "Salvatore's Old Fashioned Pizzeria"
-   ],
-   "source_url": "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Salvatore%27s%20Old%20Fashioned%20Pizzeria&text=Salvatore%E2%80%99s%20Old%20Fashioned%20Pizzeria",
-   "sources": [
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Salvatore%27s%20Old%20Fashioned%20Pizzeria&text=Salvatore%E2%80%99s%20Old%20Fashioned%20Pizzeria",
-    "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Salvatore%27s%20Old%20Fashioned%20Pizzeria&text=Salvatore%E2%80%99s%20Old%20Fashioned%20Pizzeria"
-   ],
-   "kind": "veterans-day"
-  },
-  {
-   "eligibility": [
-    "veteran"
-   ],
-   "verification": [
-    "see-source"
-   ],
-   "scope": "nationwide",
-   "last_verified": "2026-12-11",
-   "confidence": "community",
-   "auto": true,
-   "event_start": "2026-11-11",
-   "event_end": "2026-11-11",
-   "slot": "anytime",
-   "id": "auto-vd-san-diego-s-fish-shop",
-   "name": "San Diego's Fish Shop",
-   "category": "outdoor",
-   "offer": "15% off. Named on 2 independent lists. Confirm with your location.",
-   "osm_brand": [
-    "San Diego's Fish Shop"
-   ],
-   "source_url": "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=San%20Diego%27s%20Fish%20Shop&text=San%20Diego%E2%80%99s%20Fish%20Shop",
-   "sources": [
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=San%20Diego%27s%20Fish%20Shop&text=San%20Diego%E2%80%99s%20Fish%20Shop",
-    "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=San%20Diego%27s%20Fish%20Shop&text=San%20Diego%E2%80%99s%20Fish%20Shop"
-   ],
-   "kind": "veterans-day",
-   "percent": 15
   },
   {
    "eligibility": [
@@ -6211,7 +4943,7 @@
     "military-id"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -6220,14 +4952,13 @@
    "id": "auto-vd-scooter-s-coffee",
    "name": "Scooter's Coffee",
    "category": "food",
-   "offer": "Free medium drink. In-store only. Bring proof of service. Named on 5 independent lists, 4 of them with this offer. Confirm with your location.",
+   "offer": "Free medium drink. In-store only. Bring proof of service. Named on 4 independent lists, 3 of them with this offer. Confirm with your location.",
    "osm_brand": [
     "Scooter's Coffee"
    ],
    "source_url": "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Scooter%27s%20Coffee&text=Scooter%E2%80%99s%20Coffee",
    "sources": [
     "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Scooter%27s%20Coffee&text=Scooter%E2%80%99s%20Coffee",
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Scooter%27s%20Coffee&text=Scooter%E2%80%99s%20Coffee",
     "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Scooter%27s%20Coffee&text=Scooter%E2%80%99s%20Coffee",
     "https://saltyvagabonds.com/veterans-day-freebies-and-deals-for-2024/#:~:text=Scooter%27s%20Coffee&text=Scooter%E2%80%99s%20Coffee",
     "https://valoannetwork.com/veterans-day-deals-2026/#:~:text=Scooter%27s%20Coffee&text=Scooter%E2%80%99s%20Coffee"
@@ -6246,7 +4977,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -6278,7 +5009,7 @@
     "military-id"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -6309,7 +5040,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -6318,17 +5049,15 @@
    "id": "auto-vd-seven-doors-kitchen-cocktails",
    "name": "Seven Doors Kitchen & Cocktails",
    "category": "home-improvement",
-   "offer": "Free dining. Dine-in only. Named on 3 independent lists. Confirm with your location.",
+   "offer": "Veterans Day offer; the lists word the terms differently. Dine-in only. Named on 2 independent lists. Confirm with your location.",
    "osm_brand": [
     "Seven Doors Kitchen & Cocktails"
    ],
    "source_url": "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Seven%20Doors%20Kitchen%20%26%20Cocktails",
    "sources": [
     "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Seven%20Doors%20Kitchen%20%26%20Cocktails",
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Seven%20Doors%20Kitchen%20%26%20Cocktails",
     "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Seven%20Doors%20Kitchen%20%26%20Cocktails"
    ],
-   "family": true,
    "kind": "veterans-day"
   },
   {
@@ -6342,7 +5071,7 @@
     "store-program"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -6351,7 +5080,7 @@
    "id": "auto-vd-shake-shack",
    "name": "Shake Shack",
    "category": "food",
-   "offer": "Free single ShackBurger. Bring proof of service. At participating locations. Named on 9 independent lists, 5 of them with this offer. Confirm with your location.",
+   "offer": "Free single ShackBurger. Bring proof of service. At participating locations. Named on 8 independent lists, 4 of them with this offer. Confirm with your location.",
    "osm_brand": [
     "Shake Shack"
    ],
@@ -6359,7 +5088,6 @@
    "sources": [
     "https://news.va.gov/150505/2026-veterans-day-discounts-free-meals-offers/#:~:text=Shake%20Shack",
     "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Shake%20Shack",
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Shake%20Shack",
     "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Shake%20Shack",
     "https://veteransdaydeals.us/free-meals/#:~:text=Shake%20Shack",
     "https://www.militarytoolkit.com/guides/veterans-day-free-meals-discounts-2026#:~:text=Shake%20Shack",
@@ -6379,7 +5107,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -6395,11 +5123,11 @@
    "source_url": "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Sheetz",
    "sources": [
     "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Sheetz",
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Sheetz",
     "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Sheetz",
     "https://veteransdaydeals.us/free-meals/#:~:text=Sheetz",
     "https://veteransdmv.com/veterans-day-discounts/#:~:text=Sheetz",
     "https://saltyvagabonds.com/veterans-day-freebies-and-deals-for-2024/#:~:text=Sheetz",
+    "https://themilitarywallet.com/veterans-day-retail-discounts/#:~:text=Sheetz",
     "https://valoannetwork.com/veterans-day-deals-2026/#:~:text=Sheetz"
    ],
    "kind": "veterans-day"
@@ -6413,7 +5141,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -6422,45 +5150,16 @@
    "id": "auto-vd-shoney-s",
    "name": "Shoney's",
    "category": "food",
-   "offer": "Free Legendary Breakfast Bar. At participating locations. Named on 5 independent lists, 2 of them with this offer. Confirm with your location.",
+   "offer": "Free Legendary Breakfast Bar. At participating locations. Named on 4 independent lists, 2 of them with this offer. Confirm with your location.",
    "osm_brand": [
     "Shoney's"
    ],
    "source_url": "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Shoney%27s&text=Shoney%E2%80%99s",
    "sources": [
     "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Shoney%27s&text=Shoney%E2%80%99s",
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Shoney%27s&text=Shoney%E2%80%99s",
     "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Shoney%27s&text=Shoney%E2%80%99s",
     "https://veteransdmv.com/veterans-day-discounts/#:~:text=Shoney%27s&text=Shoney%E2%80%99s",
     "https://valoannetwork.com/veterans-day-deals-2026/#:~:text=Shoney%27s&text=Shoney%E2%80%99s"
-   ],
-   "kind": "veterans-day"
-  },
-  {
-   "eligibility": [
-    "veteran"
-   ],
-   "verification": [
-    "see-source"
-   ],
-   "scope": "nationwide",
-   "last_verified": "2026-12-11",
-   "confidence": "community",
-   "auto": true,
-   "event_start": "2026-11-11",
-   "event_end": "2026-11-11",
-   "slot": "anytime",
-   "id": "auto-vd-sickies-garage-burgers-and-brews",
-   "name": "Sickies Garage Burgers and Brews",
-   "category": "food",
-   "offer": "Free Cheeseburger Basket. Also mentions 20% off; see a source for what it covers. Named on 2 independent lists. Confirm with your location.",
-   "osm_brand": [
-    "Sickies Garage Burgers and Brews"
-   ],
-   "source_url": "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Sickies%20Garage%20Burgers%20and%20Brews",
-   "sources": [
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Sickies%20Garage%20Burgers%20and%20Brews",
-    "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Sickies%20Garage%20Burgers%20and%20Brews"
    ],
    "kind": "veterans-day"
   },
@@ -6475,7 +5174,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -6506,7 +5205,7 @@
     "see-source"
    ],
    "scope": "locations",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -6538,7 +5237,7 @@
     "promo-code"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-03",
@@ -6570,7 +5269,7 @@
     "military-id"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -6601,7 +5300,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -6631,7 +5330,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -6640,14 +5339,13 @@
    "id": "auto-vd-sonny-s-bbq",
    "name": "Sonny's BBQ",
    "category": "food",
-   "offer": "Free Pork Big Deal. Bring proof of service. Named on 5 independent lists, 4 of them with this offer. Confirm with your location.",
+   "offer": "Free Pork Big Deal. Bring proof of service. Named on 4 independent lists, 3 of them with this offer. Confirm with your location.",
    "osm_brand": [
     "Sonny's BBQ"
    ],
    "source_url": "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Sonny%27s%20BBQ&text=Sonny%E2%80%99s%20BBQ",
    "sources": [
     "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Sonny%27s%20BBQ&text=Sonny%E2%80%99s%20BBQ",
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Sonny%27s%20BBQ&text=Sonny%E2%80%99s%20BBQ",
     "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Sonny%27s%20BBQ&text=Sonny%E2%80%99s%20BBQ",
     "https://saltyvagabonds.com/veterans-day-freebies-and-deals-for-2024/#:~:text=Sonny%27s%20BBQ&text=Sonny%E2%80%99s%20BBQ",
     "https://valoannetwork.com/veterans-day-deals-2026/#:~:text=Sonny%27s%20BBQ&text=Sonny%E2%80%99s%20BBQ"
@@ -6666,7 +5364,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-09",
@@ -6675,14 +5373,13 @@
    "id": "auto-vd-stk-steakhouse",
    "name": "STK Steakhouse",
    "category": "food",
-   "offer": "Free STK signature entree. Bring proof of service. Dine-in only. Named on 5 independent lists. Confirm with your location.",
+   "offer": "Free STK signature entree. Bring proof of service. Dine-in only. Named on 4 independent lists. Confirm with your location.",
    "osm_brand": [
     "STK Steakhouse"
    ],
    "source_url": "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=STK%20Steakhouse",
    "sources": [
     "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=STK%20Steakhouse",
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=STK%20Steakhouse",
     "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=STK%20Steakhouse",
     "https://saltyvagabonds.com/veterans-day-freebies-and-deals-for-2024/#:~:text=STK%20Steakhouse",
     "https://valoannetwork.com/veterans-day-deals-2026/#:~:text=STK%20Steakhouse"
@@ -6699,66 +5396,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
-   "confidence": "community",
-   "auto": true,
-   "event_start": "2026-11-11",
-   "event_end": "2026-11-11",
-   "slot": "anytime",
-   "id": "auto-vd-stonefire-grill",
-   "name": "Stonefire Grill",
-   "category": "food",
-   "offer": "50% off. Named on 2 independent lists. Confirm with your location.",
-   "osm_brand": [
-    "Stonefire Grill"
-   ],
-   "source_url": "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Stonefire%20Grill",
-   "sources": [
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Stonefire%20Grill",
-    "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Stonefire%20Grill"
-   ],
-   "kind": "veterans-day",
-   "percent": 50
-  },
-  {
-   "eligibility": [
-    "veteran"
-   ],
-   "verification": [
-    "see-source"
-   ],
-   "scope": "nationwide",
-   "last_verified": "2026-12-11",
-   "confidence": "community",
-   "auto": true,
-   "event_start": "2026-11-11",
-   "event_end": "2026-11-11",
-   "slot": "anytime",
-   "id": "auto-vd-sugarfire-smokehouse",
-   "name": "Sugarfire Smokehouse",
-   "category": "food",
-   "offer": "10% off. Named on 2 independent lists. Confirm with your location.",
-   "osm_brand": [
-    "Sugarfire Smokehouse"
-   ],
-   "source_url": "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Sugarfire%20Smokehouse",
-   "sources": [
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Sugarfire%20Smokehouse",
-    "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Sugarfire%20Smokehouse"
-   ],
-   "kind": "veterans-day",
-   "percent": 10
-  },
-  {
-   "eligibility": [
-    "active-duty",
-    "veteran"
-   ],
-   "verification": [
-    "see-source"
-   ],
-   "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-05",
@@ -6796,7 +5434,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -6805,14 +5443,13 @@
    "id": "auto-vd-taziki-s",
    "name": "Taziki's",
    "category": "food",
-   "offer": "Free Grilled Chicken Gyro. At participating locations. In-store only. Bring proof of service. Named on 3 independent lists, 2 of them with this offer. Confirm with your location.",
+   "offer": "Free Grilled Chicken Gyro. At participating locations. In-store only. Bring proof of service. Named on 2 independent lists. Confirm with your location.",
    "osm_brand": [
     "Taziki's"
    ],
    "source_url": "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Taziki%27s&text=Taziki%E2%80%99s",
    "sources": [
     "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Taziki%27s&text=Taziki%E2%80%99s",
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Taziki%27s%20Mediterranean%20Cafe&text=Taziki%E2%80%99s%20Mediterranean%20Cafe",
     "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Taziki%27s%20Mediterranean%20Cafe&text=Taziki%E2%80%99s%20Mediterranean%20Cafe"
    ],
    "kind": "veterans-day"
@@ -6827,7 +5464,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -6836,14 +5473,13 @@
    "id": "auto-vd-tcby",
    "name": "TCBY",
    "category": "food",
-   "offer": "Free 6 oz serving of frozen yogurt. At participating locations. Bring proof of service. Named on 6 independent lists. Confirm with your location.",
+   "offer": "Free 6 oz serving of frozen yogurt. At participating locations. Bring proof of service. Named on 5 independent lists. Confirm with your location.",
    "osm_brand": [
     "TCBY"
    ],
    "source_url": "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=TCBY",
    "sources": [
     "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=TCBY",
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=TCBY",
     "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=TCBY",
     "https://veteransdmv.com/veterans-day-discounts/#:~:text=TCBY",
     "https://saltyvagabonds.com/veterans-day-freebies-and-deals-for-2024/#:~:text=TCBY",
@@ -6859,7 +5495,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -6889,7 +5525,7 @@
     "store-program"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -6898,14 +5534,13 @@
    "id": "auto-vd-teriyaki-madness",
    "name": "Teriyaki Madness",
    "category": "food",
-   "offer": "Free JR or REG sized bowl. At participating locations. Bring proof of service. Named on 4 independent lists, 2 of them with this offer. Confirm with your location.",
+   "offer": "Free bowl. At participating locations. Bring proof of service. Named on 3 independent lists. Confirm with your location.",
    "osm_brand": [
     "Teriyaki Madness"
    ],
    "source_url": "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Teriyaki%20Madness",
    "sources": [
     "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Teriyaki%20Madness",
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Teriyaki%20Madness",
     "https://usveteransmagazine.com/usvm/veterans-day-discounts-and-freebies-2026/#:~:text=Teriyaki%20Madness",
     "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Teriyaki%20Madness"
    ],
@@ -6922,7 +5557,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -6931,7 +5566,7 @@
    "id": "auto-vd-texas-roadhouse",
    "name": "Texas Roadhouse",
    "category": "food",
-   "offer": "Free meal. Includes something to use later. Bring proof of service. Named on 11 independent lists, 2 of them with this offer. Confirm with your location.",
+   "offer": "Free meals. Includes something to use later. Bring proof of service. Named on 10 independent lists, 2 of them with this offer. Confirm with your location.",
    "osm_brand": [
     "Texas Roadhouse"
    ],
@@ -6939,7 +5574,6 @@
    "sources": [
     "https://news.va.gov/150505/2026-veterans-day-discounts-free-meals-offers/#:~:text=Texas%20Roadhouse",
     "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Texas%20Roadhouse",
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Texas%20Roadhouse",
     "https://usveteransmagazine.com/usvm/veterans-day-discounts-and-freebies-2026/#:~:text=Texas%20Roadhouse",
     "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Texas%20Roadhouse",
     "https://veteransdaydeals.us/free-meals/#:~:text=Texas%20Roadhouse",
@@ -6961,7 +5595,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -6990,40 +5624,10 @@
     "veteran"
    ],
    "verification": [
-    "promo-code"
-   ],
-   "scope": "nationwide",
-   "last_verified": "2026-12-11",
-   "confidence": "community",
-   "auto": true,
-   "event_start": "2026-11-11",
-   "event_end": "2026-11-11",
-   "slot": "coffee",
-   "id": "auto-vd-the-coffee-project",
-   "name": "The Coffee Project",
-   "category": "food",
-   "offer": "15% off. Named on 2 independent lists. Confirm with your location.",
-   "osm_brand": [
-    "The Coffee Project"
-   ],
-   "source_url": "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=The%20Coffee%20Project",
-   "sources": [
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=The%20Coffee%20Project",
-    "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=The%20Coffee%20Project"
-   ],
-   "kind": "veterans-day",
-   "percent": 15
-  },
-  {
-   "eligibility": [
-    "active-duty",
-    "veteran"
-   ],
-   "verification": [
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -7053,7 +5657,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -7082,7 +5686,7 @@
     "military-id"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -7113,7 +5717,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -7144,7 +5748,7 @@
     "id.me"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -7174,7 +5778,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -7207,7 +5811,7 @@
     "id.me"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -7238,7 +5842,7 @@
     "store-program"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -7267,7 +5871,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -7297,7 +5901,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -7326,7 +5930,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -7357,7 +5961,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -7366,14 +5970,13 @@
    "id": "auto-vd-wendy-s",
    "name": "Wendy's",
    "category": "food",
-   "offer": "Free Dave's Single. Named on 5 independent lists, 4 of them with this offer. Confirm with your location.",
+   "offer": "Free Dave's Single. Named on 4 independent lists, 3 of them with this offer. Confirm with your location.",
    "osm_brand": [
     "Wendy's"
    ],
    "source_url": "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Wendy%27s&text=Wendy%E2%80%99s",
    "sources": [
     "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Wendy%27s&text=Wendy%E2%80%99s",
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Wendy%27s&text=Wendy%E2%80%99s",
     "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Wendy%27s&text=Wendy%E2%80%99s",
     "https://veteransdmv.com/veterans-day-discounts/#:~:text=Wendy%27s&text=Wendy%E2%80%99s",
     "https://saltyvagabonds.com/veterans-day-freebies-and-deals-for-2024/#:~:text=Wendy%27s&text=Wendy%E2%80%99s"
@@ -7390,7 +5993,7 @@
     "store-program"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -7421,7 +6024,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -7455,7 +6058,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -7484,39 +6087,10 @@
     "veteran"
    ],
    "verification": [
-    "proof-of-service"
-   ],
-   "scope": "nationwide",
-   "last_verified": "2026-12-11",
-   "confidence": "community",
-   "auto": true,
-   "event_start": "2026-11-11",
-   "event_end": "2026-11-11",
-   "slot": "anytime",
-   "id": "auto-vd-wings-etc",
-   "name": "Wings Etc",
-   "category": "food",
-   "offer": "Free entr\u00e9e worth up. Dine-in only. Bring proof of service. Named on 2 independent lists. Confirm with your location.",
-   "osm_brand": [
-    "Wings Etc"
-   ],
-   "source_url": "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Wings%20Etc",
-   "sources": [
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Wings%20Etc",
-    "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Wings%20Etc"
-   ],
-   "kind": "veterans-day"
-  },
-  {
-   "eligibility": [
-    "active-duty",
-    "veteran"
-   ],
-   "verification": [
     "military-id"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -7539,43 +6113,13 @@
   },
   {
    "eligibility": [
-    "active-duty",
-    "veteran"
-   ],
-   "verification": [
-    "military-id",
-    "proof-of-service"
-   ],
-   "scope": "nationwide",
-   "last_verified": "2026-12-11",
-   "confidence": "community",
-   "auto": true,
-   "event_start": "2026-11-11",
-   "event_end": "2026-11-11",
-   "slot": "anytime",
-   "id": "auto-vd-wolf-bay-restaurant",
-   "name": "Wolf Bay Restaurant",
-   "category": "food",
-   "offer": "Free meal. Bring proof of service. Named on 2 independent lists. Confirm with your location.",
-   "osm_brand": [
-    "Wolf Bay Restaurant"
-   ],
-   "source_url": "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Wolf%20Bay%20Restaurant",
-   "sources": [
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Wolf%20Bay%20Restaurant",
-    "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Wolf%20Bay%20Restaurant"
-   ],
-   "kind": "veterans-day"
-  },
-  {
-   "eligibility": [
     "veteran"
    ],
    "verification": [
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -7598,34 +6142,6 @@
   },
   {
    "eligibility": [
-    "veteran"
-   ],
-   "verification": [
-    "military-id"
-   ],
-   "scope": "nationwide",
-   "last_verified": "2026-12-11",
-   "confidence": "community",
-   "auto": true,
-   "event_start": "2026-11-11",
-   "event_end": "2026-11-11",
-   "slot": "anytime",
-   "id": "auto-vd-yardbird-southern-table-bar",
-   "name": "Yardbird Southern Table & Bar",
-   "category": "food",
-   "offer": "Free appetizer. Dine-in only. Bring proof of service. Named on 2 independent lists. Confirm with your location.",
-   "osm_brand": [
-    "Yardbird Southern Table & Bar"
-   ],
-   "source_url": "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Yardbird%20Southern%20Table%20%26%20Bar",
-   "sources": [
-    "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Yardbird%20Southern%20Table%20%26%20Bar",
-    "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Yardbird%20Southern%20Table%20%26%20Bar"
-   ],
-   "kind": "veterans-day"
-  },
-  {
-   "eligibility": [
     "active-duty",
     "veteran"
    ],
@@ -7633,7 +6149,7 @@
     "military-id"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -7664,7 +6180,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -9800,7 +8316,7 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "auto": true,
    "id": "auto-1-800-flowers-com",
    "name": "1-800-Flowers.com",
@@ -9825,7 +8341,7 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "auto": true,
    "id": "auto-adidas",
    "name": "Adidas",
@@ -9860,7 +8376,7 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "auto": true,
    "id": "auto-alpha-industries",
    "name": "Alpha Industries",
@@ -9886,7 +8402,7 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "auto": true,
    "id": "auto-alpine-rings",
    "name": "Alpine Rings",
@@ -9913,7 +8429,7 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "auto": true,
    "id": "auto-asics",
    "name": "ASICS",
@@ -9944,7 +8460,7 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "auto": true,
    "id": "auto-at-t",
    "name": "AT&T",
@@ -9974,7 +8490,7 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "auto": true,
    "id": "auto-avis",
    "name": "Avis",
@@ -10000,7 +8516,7 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "auto": true,
    "id": "auto-bear-mattress",
    "name": "Bear Mattress",
@@ -10025,7 +8541,7 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "auto": true,
    "id": "auto-beard-sorcery",
    "name": "Beard Sorcery",
@@ -10051,7 +8567,7 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "auto": true,
    "id": "auto-berklee-online",
    "name": "Berklee Online",
@@ -10076,7 +8592,7 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "auto": true,
    "id": "auto-bioionic",
    "name": "Bioionic",
@@ -10101,16 +8617,16 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "auto": true,
    "id": "auto-birch",
    "name": "Birch",
    "category": "retail",
-   "offer": "25% off with the military discount, as reported by 2 independent directories (veteransbenefitskb.com, va.gov). Confirm current terms and who qualifies before buying.",
-   "percent": 25,
+   "offer": "30% off with the military discount. Confirmed on the brand's own page; also listed by veteransbenefitskb.com, va.gov. Confirm current terms and who qualifies before buying.",
+   "percent": 30,
    "percent_up": false,
-   "verified_by": "two directories",
-   "confidence": "community",
+   "verified_by": "brand page",
+   "confidence": "official",
    "source_url": "https://birchliving.com/pages/discount-military?irclickid=XCYTeny2vxyLU6V0MdV3iVCmUkETRlxmEUgW0o0&irgwc=1",
    "sources": [
     "https://birchliving.com/pages/discount-military?irclickid=XCYTeny2vxyLU6V0MdV3iVCmUkETRlxmEUgW0o0&irgwc=1",
@@ -10127,7 +8643,7 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "auto": true,
    "id": "auto-brooks-running",
    "name": "Brooks Running",
@@ -10152,7 +8668,7 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "auto": true,
    "id": "auto-budget",
    "name": "Budget",
@@ -10162,9 +8678,9 @@
    "percent_up": true,
    "verified_by": "brand page",
    "confidence": "official",
-   "source_url": "https://www.budget.com/en/offers/partner-offers/25-off-car-rentals-for-military-veterans?x-target=euwest-30",
+   "source_url": "https://go.budget.com/en/offers/partner-offers/25-off-car-rentals-for-military-veterans?x-target=global-30",
    "sources": [
-    "https://www.budget.com/en/offers/partner-offers/25-off-car-rentals-for-military-veterans?x-target=euwest-30",
+    "https://go.budget.com/en/offers/partner-offers/25-off-car-rentals-for-military-veterans?x-target=global-30",
     "https://www.veteransbenefitskb.com/discounts-deals#:~:text=Budget",
     "https://www.dealnews.com/features/Oorah-Ka-Ching-Guide-to-Military-Discounts/1114657.html#:~:text=Budget"
    ],
@@ -10178,7 +8694,7 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "auto": true,
    "id": "auto-budget-car-rental",
    "name": "Budget Car Rental",
@@ -10188,9 +8704,9 @@
    "percent_up": true,
    "verified_by": "brand page",
    "confidence": "official",
-   "source_url": "https://www.budget.com/en/offers/partner-offers/25-off-car-rentals-for-military-veterans",
+   "source_url": "https://go.budget.com/en/offers/partner-offers/25-off-car-rentals-for-military-veterans?x-target=global-30",
    "sources": [
-    "https://www.budget.com/en/offers/partner-offers/25-off-car-rentals-for-military-veterans",
+    "https://go.budget.com/en/offers/partner-offers/25-off-car-rentals-for-military-veterans?x-target=global-30",
     "https://dealhack.com/blog/military-discounts-guide#:~:text=Budget%20Car%20Rental"
    ],
    "kind": "crawled"
@@ -10203,7 +8719,7 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "auto": true,
    "id": "auto-butchart-gardens",
    "name": "Butchart Gardens",
@@ -10228,7 +8744,7 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "auto": true,
    "id": "auto-carhartt",
    "name": "Carhartt",
@@ -10253,7 +8769,7 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "auto": true,
    "id": "auto-codecademy",
    "name": "Codecademy",
@@ -10278,7 +8794,7 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "auto": true,
    "id": "auto-disney",
    "name": "Disney+",
@@ -10304,7 +8820,7 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "auto": true,
    "id": "auto-eset",
    "name": "ESET",
@@ -10329,7 +8845,7 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "auto": true,
    "id": "auto-florence-marine-x",
    "name": "Florence Marine X",
@@ -10354,7 +8870,7 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "auto": true,
    "id": "auto-flying-squirrel-trampoline-park",
    "name": "Flying Squirrel Trampoline Park",
@@ -10379,7 +8895,7 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "auto": true,
    "id": "auto-ford-s-theatre",
    "name": "Ford's Theatre",
@@ -10404,7 +8920,7 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "auto": true,
    "id": "auto-gelpro",
    "name": "GelPro",
@@ -10432,7 +8948,7 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "auto": true,
    "id": "auto-great-wolf-lodge",
    "name": "Great Wolf Lodge",
@@ -10463,7 +8979,7 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "auto": true,
    "id": "auto-harry-david",
    "name": "Harry & David",
@@ -10488,7 +9004,7 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "auto": true,
    "id": "auto-helix-mattress-helix-mattress",
    "name": "Helix Mattress Helix Mattress",
@@ -10513,16 +9029,16 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "auto": true,
    "id": "auto-helix-sleep",
    "name": "Helix Sleep",
    "category": "retail",
-   "offer": "30% off with the military discount, as reported by 2 independent directories (va.gov, veteransbenefitskb.com). Confirm current terms and who qualifies before buying.",
+   "offer": "30% off with the military discount. Confirmed on the brand's own page; also listed by va.gov, veteransbenefitskb.com. Confirm current terms and who qualifies before buying.",
    "percent": 30,
    "percent_up": false,
-   "verified_by": "two directories",
-   "confidence": "community",
+   "verified_by": "brand page",
+   "confidence": "official",
    "source_url": "https://helixsleep.com/pages/military-discount?irgwc=1&irclickid=zc%3AxRfy2qxyLRkt0TbWK8Xs3UkETRlW3EUgW0o0",
    "sources": [
     "https://helixsleep.com/pages/military-discount?irgwc=1&irclickid=zc%3AxRfy2qxyLRkt0TbWK8Xs3UkETRlW3EUgW0o0",
@@ -10539,7 +9055,7 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "auto": true,
    "id": "auto-hellofresh",
    "name": "HelloFresh",
@@ -10564,7 +9080,7 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "auto": true,
    "id": "auto-helly-hansen",
    "name": "Helly Hansen",
@@ -10590,7 +9106,7 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "auto": true,
    "id": "auto-helm-audio",
    "name": "HELM Audio",
@@ -10615,7 +9131,7 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "auto": true,
    "id": "auto-houston-zoo",
    "name": "Houston Zoo",
@@ -10640,7 +9156,7 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "auto": true,
    "id": "auto-hp-hewlett-packard",
    "name": "HP (Hewlett Packard)",
@@ -10666,7 +9182,7 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "auto": true,
    "id": "auto-hulu",
    "name": "Hulu",
@@ -10693,7 +9209,7 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "auto": true,
    "id": "auto-jungle-island",
    "name": "Jungle Island",
@@ -10718,7 +9234,7 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "auto": true,
    "id": "auto-kawaii-stop",
    "name": "Kawaii Stop",
@@ -10743,7 +9259,7 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "auto": true,
    "id": "auto-leatherman",
    "name": "Leatherman",
@@ -10770,7 +9286,7 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "auto": true,
    "id": "auto-mlb-tv",
    "name": "MLB TV",
@@ -10795,7 +9311,7 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "auto": true,
    "id": "auto-mountain-khakis",
    "name": "Mountain Khakis",
@@ -10820,7 +9336,7 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "auto": true,
    "id": "auto-new-balance",
    "name": "New Balance",
@@ -10845,7 +9361,7 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "auto": true,
    "id": "auto-nutrex",
    "name": "Nutrex",
@@ -10870,7 +9386,7 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "auto": true,
    "id": "auto-oakley",
    "name": "Oakley",
@@ -10898,7 +9414,7 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "auto": true,
    "id": "auto-oakley-standard-issue",
    "name": "Oakley Standard Issue",
@@ -10923,7 +9439,7 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "auto": true,
    "id": "auto-paramount",
    "name": "Paramount+",
@@ -10953,7 +9469,7 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "auto": true,
    "id": "auto-pods",
    "name": "PODS",
@@ -10978,7 +9494,7 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "auto": true,
    "id": "auto-pure-flix",
    "name": "Pure Flix",
@@ -11003,7 +9519,7 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "auto": true,
    "id": "auto-reebok",
    "name": "Reebok",
@@ -11032,7 +9548,7 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "auto": true,
    "id": "auto-roboform",
    "name": "RoboForm",
@@ -11057,7 +9573,7 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "auto": true,
    "id": "auto-samsung",
    "name": "Samsung",
@@ -11089,7 +9605,7 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "auto": true,
    "id": "auto-siriusxm",
    "name": "SiriusXM",
@@ -11117,7 +9633,7 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "auto": true,
    "id": "auto-siriusxm-radio",
    "name": "SiriusXM Radio",
@@ -11142,7 +9658,7 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "auto": true,
    "id": "auto-t-mobile",
    "name": "T-Mobile",
@@ -11168,7 +9684,7 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "auto": true,
    "id": "auto-take-5-oil-change",
    "name": "Take 5 Oil Change",
@@ -11194,7 +9710,7 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "auto": true,
    "id": "auto-tarte-cosmetics",
    "name": "Tarte Cosmetics",
@@ -11219,7 +9735,7 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "auto": true,
    "id": "auto-tough-mudder",
    "name": "Tough Mudder",
@@ -11246,7 +9762,7 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "auto": true,
    "id": "auto-tri-county-humane-society",
    "name": "Tri-County Humane Society",
@@ -11271,7 +9787,7 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "auto": true,
    "id": "auto-untuckit",
    "name": "UNTUCKit",
@@ -11299,7 +9815,7 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "auto": true,
    "id": "auto-yardsigns-com",
    "name": "Yardsigns.com",
