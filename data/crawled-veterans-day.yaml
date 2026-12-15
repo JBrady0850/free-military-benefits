@@ -2896,7 +2896,7 @@ entries:
   - proof-of-service
 - id: auto-vd-pt-s-taverns
   name: PT's Taverns
-  category: retail
+  category: food
   slot: anytime
   scope: nationwide
   offer: 20% off. Bring proof of service. Named on 2 independent lists. Confirm with your location.
