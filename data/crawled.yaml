@@ -313,9 +313,9 @@ entries:
   percent_up: true
   verified_by: brand page
   confidence: official
-  source_url: https://www.budget.com/en/offers/partner-offers/25-off-car-rentals-for-military-veterans
+  source_url: https://www.budget.com/en/offers/partner-offers/25-off-car-rentals-for-military-veterans?x-target=euwest-30
   sources:
-  - https://www.budget.com/en/offers/partner-offers/25-off-car-rentals-for-military-veterans
+  - https://www.budget.com/en/offers/partner-offers/25-off-car-rentals-for-military-veterans?x-target=euwest-30
   - https://www.veteransbenefitskb.com/discounts-deals#:~:text=Budget
   - https://www.dealnews.com/features/Oorah-Ka-Ching-Guide-to-Military-Discounts/1114657.html#:~:text=Budget
 - id: auto-budget-car-rental
@@ -326,9 +326,9 @@ entries:
   percent_up: true
   verified_by: brand page
   confidence: official
-  source_url: https://www.budget.com/en/offers/partner-offers/25-off-car-rentals-for-military-veterans
+  source_url: https://go.budget.com/en/offers/partner-offers/25-off-car-rentals-for-military-veterans?x-target=global-30
   sources:
-  - https://www.budget.com/en/offers/partner-offers/25-off-car-rentals-for-military-veterans
+  - https://go.budget.com/en/offers/partner-offers/25-off-car-rentals-for-military-veterans?x-target=global-30
   - https://dealhack.com/blog/military-discounts-guide#:~:text=Budget%20Car%20Rental
 - id: auto-helly-hansen
   name: Helly Hansen
