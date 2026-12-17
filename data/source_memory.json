@@ -2,7 +2,7 @@
 "note": "Last good read of each source, parsed; replayed up to 7 days when a source refuses.",
 "sources": {
 "https://dealhack.com/blog/military-discounts-guide": {
-"read_utc": "2026-12-16T20:19Z",
+"read_utc": "2026-12-17T17:14Z",
 "rows": [
 [
 "Adidas",
@@ -289,7 +289,7 @@ true,
 ]
 },
 "https://hip2save.com/deals/military-discounts/": {
-"read_utc": "2026-12-16T20:19Z",
+"read_utc": "2026-12-17T17:14Z",
 "rows": [
 [
 "Adidas",
@@ -357,7 +357,7 @@ false,
 ]
 },
 "https://www.military.com/discounts/best-military-discounts-clothes.html": {
-"read_utc": "2026-12-16T20:19Z",
+"read_utc": "2026-12-17T17:14Z",
 "rows": [
 [
 "UNTUCKit",
@@ -369,316 +369,11 @@ false,
 ]
 },
 "https://news.va.gov/85765/veteran-discounts-available-year-round/": {
-"read_utc": "2026-12-16T20:19Z",
-"rows": [
-[
-"Oakley",
-50,
-true,
-"retail",
-[
-"https://www.oakleysi.com/en-us"
-]
-],
-[
-"Take 5 Oil Change",
-25,
-false,
-"services",
-[
-"https://www.take5.com/oil-change/newsroom/veterans-discount/"
-]
-],
-[
-"Adidas",
-30,
-true,
-"apparel",
-[
-"https://www.adidas.com/us/discount-programs"
-]
-],
-[
-"Asics",
-25,
-false,
-"apparel",
-[
-"https://www.asics.com/us/en-us/discount-programs.html"
-]
-],
-[
-"Brooks Running",
-25,
-false,
-"apparel",
-[
-"https://www.brooksrunning.com/en_us/community-heroes-program/?srsltid=AfmBOoqYLPgpWz8kVJj5AsDZ_ai3pwmV7_cbxJ62xXtCoWJ9hJNtkUlo"
-]
-],
-[
-"Helly Hansen",
-35,
-true,
-"apparel",
-[
-"https://www.hellyhansen.com/en_us/military"
-]
-],
-[
-"UNTUCKit",
-25,
-false,
-"apparel",
-[
-"https://www.untuckit.com/pages/idme"
-]
-],
-[
-"HP",
-40,
-true,
-"technology",
-[
-"https://www.hp.com/us-en/shop/cv/hp-frontline-heroes"
-]
-],
-[
-"Tough Mudder",
-25,
-true,
-"attractions",
-[
-"https://toughmudder.com/tough-mudder-discounts/"
-]
-],
-[
-"Black Rifle Coffee",
-50,
-false,
-"food",
-[
-"https://www.blackriflecoffee.com/id-me-military-discount"
-]
-],
-[
-"Birch",
-25,
-false,
-"retail",
-[
-"https://birchliving.com/pages/discount-military?irclickid=XCYTeny2vxyLU6V0MdV3iVCmUkETRlxmEUgW0o0&utm_source=impact&utm_content=2415042&utm_medium=611983&irgwc=1"
-]
-],
-[
-"GelPro",
-25,
-false,
-"retail",
-[
-"https://www.gelpro.com/military-discounts/"
-]
-],
-[
-"Ghost Bed",
-27,
-false,
-"retail",
-[
-"https://www.ghostbed.com/pages/military-discount"
-]
-],
-[
-"Helix",
-30,
-false,
-"retail",
-[
-"https://helixsleep.com/pages/military-discount/?irgwc=1&irclickid=zc%3AxRfy2qxyLRkt0TbWK8Xs3UkETRlW3EUgW0o0&utm_source=impact&utm_content=1317881&utm_medium=605588"
-]
-],
-[
-"Yardsigns.com",
-25,
-false,
-"retail",
-[
-"https://yardsigns.com/pages/discount-for-military-and-veterans"
-]
-],
-[
-"Alpine Rings",
-30,
-false,
-"apparel",
-[
-"https://alpinerings.com/pages/military-and-first-responder-discounts"
-]
-],
-[
-"Beard Sorcery",
-25,
-false,
-"retail",
-[
-"https://beardsorcery.com/military?srsltid=AfmBOorXivQzsg-7HaxnfLjbRBnAKwplxzfdPFQJ6lQLyIVRwJclyQBx"
-]
-],
-[
-"e.l.f Cosmetics",
-25,
-false,
-"retail",
-[
-"https://www.elfcosmetics.com/pages/essential-workers?srsltid=AfmBOop4WsHHTWy_zDA2GHdLepXHRhqSrFEBWAZdZJjDVHiw-j7Yy5xF"
-]
-],
-[
-"RoboForm",
-40,
-true,
-"retail",
-[
-"https://www.roboform.com/military-discount"
-]
-],
-[
-"Stanley",
-40,
-true,
-"retail",
-[]
-],
-[
-"PODS",
-30,
-true,
-"retail",
-[
-"https://www.pods.com/resource-center/military"
-]
-],
-[
-"Uncharted Supply Co",
-25,
-true,
-"outdoor",
-[
-"https://unchartedsupplyco.com/pages/gov-x-discount?srsltid=AfmBOopydxKc_JfkNk6mkfTl4HvjjxZu_pooFMZOzE2rq2XqCpcbwGpT"
-]
-],
-[
-"Winkler Knives",
-25,
-false,
-"outdoor",
-[
-"https://winklerknives.com/pages/winkler-knives-actual"
-]
-],
-[
-"DOG iD",
-50,
-false,
-"retail",
-[
-"https://dogid.com/pages/first-responder-military-discount"
-]
-],
-[
-"Samsung",
-30,
-true,
-"technology",
-[
-"https://www.samsung.com/us/shop/discount-program/military/?CID=afl-ecomm-cjn-cha-092118-53038&cjevent=d373746a680211eb814a03b00a24060c&utm_source=11497444&utm_medium=552179&utm_campaign=pr5ps0pteao10q16bh5ahttQfLO4DHyi&AID=11497444&PID=552179&SID=pr5ps0pteao10q16bh5ahttQfLO4DHyi"
-]
-],
-[
-"Disney+",
-25,
-false,
-"technology",
-[
-"https://www.shopmyexchange.com/disney-military-exclusive-offer/3255283",
-"https://www.aafes.com/exchange-stores/patrons.htm"
-]
-],
-[
-"Hulu",
-25,
-false,
-"technology",
-[
-"https://help.hulu.com/article/hulu-military-discount-on-hulu",
-"https://www.aafes.com/exchange-stores/patrons.htm"
-]
-],
-[
-"MLB TV",
-35,
-false,
-"technology",
-[
-"https://www.mlb.com/news/us-military-college-students-eligible-for-mlbtv-discount/c-119835004"
-]
-],
-[
-"NBA TV",
-30,
-false,
-"technology",
-[
-"https://support.watch.nba.com/hc/en-us/articles/27007279497239-NBA-League-Pass-GOVX-Offer"
-]
-],
-[
-"Paramount+",
-50,
-false,
-"technology",
-[
-"https://services.sheerid.com/verify/635044dddc9b1e36a888e212/?layout=landing&gclsrc=aw.ds&ds_rl=1289065&ftag=PPM-02-10cbc4c&vndid=google$null$null$paramount%20plus%20veterans%20discount&gad_source=1&gad_campaignid=17873670690&gbraid=0AAAAADtO7xETLApVPZZmbLuTS_UN-AZ7E"
-]
-],
-[
-"Pure Flix",
-50,
-false,
-"technology",
-[
-"https://www.pureflix.com/service-plans?utm_source=Event&utm_medium=QR&utm_campaign=ministry-outreach&utm_term=promo&utm_content=military"
-]
-],
-[
-"Sirius XM",
-25,
-false,
-"technology",
-[
-"https://www.siriusxm.com/offers/military"
-]
-],
-[
-"Great Wolf Lodge",
-40,
-true,
-"travel",
-[
-"https://www.greatwolf.com/heroes"
-]
-],
-[
-"AT&T",
-25,
-false,
-"technology",
-[]
-]
-]
+"read_utc": "2026-12-17T17:14Z",
+"rows": []
 },
 "https://www.wearethemighty.com/entertainment/our-huge-list-of-year-round-military-freebies-discounts-and-deals/": {
-"read_utc": "2026-12-16T20:19Z",
+"read_utc": "2026-12-17T17:14Z",
 "rows": [
 [
 "Adidas",
@@ -798,7 +493,7 @@ true,
 ]
 },
 "https://www.dealnews.com/features/Oorah-Ka-Ching-Guide-to-Military-Discounts/1114657.html": {
-"read_utc": "2026-12-16T20:19Z",
+"read_utc": "2026-12-17T17:14Z",
 "rows": [
 [
 "Paramount Plus",
@@ -1025,7 +720,7 @@ false,
 ]
 },
 "https://militaryfamilies.com/?p=32765": {
-"read_utc": "2026-12-16T20:19Z",
+"read_utc": "2026-12-17T17:14Z",
 "rows": [
 [
 "ASICS",
@@ -1066,11 +761,11 @@ false,
 ]
 },
 "https://barbend.com/?p=218235": {
-"read_utc": "2026-12-16T20:19Z",
+"read_utc": "2026-12-17T17:14Z",
 "rows": []
 },
 "https://www.honestmos.com/resources/veteran-discounts/category/clothing-apparel": {
-"read_utc": "2026-12-16T20:19Z",
+"read_utc": "2026-12-17T17:14Z",
 "rows": [
 [
 "Reebok",
@@ -1082,7 +777,7 @@ false,
 ]
 },
 "https://www.sheerid.com/?p=71432": {
-"read_utc": "2026-12-16T20:19Z",
+"read_utc": "2026-12-17T17:14Z",
 "rows": [
 [
 "Florence Marine X",
@@ -1200,7 +895,7 @@ false,
 ]
 },
 "https://veteran.com/military-discounts/": {
-"read_utc": "2026-12-16T20:19Z",
+"read_utc": "2026-12-17T17:14Z",
 "rows": [
 [
 "Helix Mattress Helix Mattress",
@@ -1225,7 +920,7 @@ false,
 ]
 },
 "https://couponfollow.com/research/best-military-discounts": {
-"read_utc": "2026-12-16T20:19Z",
+"read_utc": "2026-12-17T17:14Z",
 "rows": [
 [
 "Great Wolf Lodge",
@@ -1248,7 +943,7 @@ false,
 ]
 },
 "https://www.operationmilitarykids.org/military-veterans-discounts/": {
-"read_utc": "2026-12-16T20:19Z",
+"read_utc": "2026-12-17T17:14Z",
 "rows": [
 [
 "Dollywood",
@@ -1274,11 +969,11 @@ false,
 ]
 },
 "https://claimraven.com/military-discounts": {
-"read_utc": "2026-12-16T20:19Z",
+"read_utc": "2026-12-17T17:14Z",
 "rows": []
 },
 "https://vetunlock.com/blog/year-round-veteran-discounts-2026-complete-guide": {
-"read_utc": "2026-12-16T20:19Z",
+"read_utc": "2026-12-17T17:14Z",
 "rows": [
 [
 "Adidas",
@@ -1332,7 +1027,7 @@ true,
 ]
 },
 "https://guidetobargain.com/guides/military-discounts": {
-"read_utc": "2026-12-16T20:19Z",
+"read_utc": "2026-12-17T17:14Z",
 "rows": [
 [
 "adidas",
@@ -1365,7 +1060,7 @@ false,
 ]
 },
 "https://savingsgrove.com/blogs/guides/military-discount-list": {
-"read_utc": "2026-12-16T20:19Z",
+"read_utc": "2026-12-17T17:14Z",
 "rows": [
 [
 "Paramount+",
@@ -1417,7 +1112,7 @@ false,
 ]
 },
 "https://www.veteransbenefitskb.com/discounts-deals": {
-"read_utc": "2026-12-16T20:19Z",
+"read_utc": "2026-12-17T17:14Z",
 "rows": [
 [
 "Take 5 Oil Change",
@@ -2066,7 +1761,7 @@ false,
 ]
 },
 "https://www.dealnews.com/features/discounts/military-discounts/": {
-"read_utc": "2026-12-16T20:19Z",
+"read_utc": "2026-12-17T17:14Z",
 "rows": [
 [
 "Paramount Plus",
@@ -2225,15 +1920,15 @@ false,
 ]
 },
 "https://www.military.com/discounts/best-retail-military-discounts.html": {
-"read_utc": "2026-12-16T20:19Z",
+"read_utc": "2026-12-17T17:14Z",
 "rows": []
 },
 "https://www.militarybenefit.org/get-educated/military-discounts/": {
-"read_utc": "2026-12-16T20:19Z",
+"read_utc": "2026-12-17T17:14Z",
 "rows": []
 },
 "https://baseneed.com/blog/military-discounts-2026-complete-list": {
-"read_utc": "2026-12-16T20:19Z",
+"read_utc": "2026-12-17T17:14Z",
 "rows": [
 [
 "AT&T",
@@ -2259,7 +1954,7 @@ false,
 ]
 },
 "https://storepolicies.com/discounts-for-soldiers/": {
-"read_utc": "2026-12-16T20:19Z",
+"read_utc": "2026-12-17T17:14Z",
 "rows": [
 [
 "Adidas",
@@ -2306,236 +2001,11 @@ false,
 ]
 },
 "https://news.va.gov/150505/2026-veterans-day-discounts-free-meals-offers/": {
-"read_utc": "2026-12-16T20:19Z",
-"pairs": [
-[
-"Applebee's",
-"Veterans and active duty receive a free dine\u2011in entr\u00e9e from a special Veterans Day menu on Nov. 11, 2026. Proof of service required; beverages and gratuity not included."
-],
-[
-"Aspen Creek Grill",
-"Offers Veterans and active duty a free $15 meal voucher on Nov. 11, 2026 (available 11 a.m. \u2013 6 p.m.). Voucher redeemable through Dec. 24, 2026. Dine\u2011in only and ID required."
-],
-[
-"Bar Louie",
-"Veterans and active duty get a free burger (excluding the Big Louie) on Nov. 10\u201311, 2026; dine\u2011in only and ID required."
-],
-[
-"Biscuit Belly",
-"Free breakfast biscuit sandwich and coffee or fountain drink. Dine-in only; all locations listed."
-],
-[
-"Bob Evans",
-"Provides Veterans and active duty a free meal from a special menu on Nov. 11, 2026; dine\u2011in only; valid service ID required."
-],
-[
-"Bonefish Grill",
-"Veterans, active duty and families receive a free Bang Bang Shrimp entr\u00e9e plus a nonalcoholic beverage on Nov. 11, 2026 with ID."
-],
-[
-"Bubbakoo's",
-"is honoring Veterans and active duty military members with a free chicken or beef burrito or bowl. The offer is available all day in-restaurant with a valid military ID and no purchase is required. The offer is valid for in-restaurant orders only, with additional charges for modifiers and add-ons."
-],
-[
-"Chili's",
-"At participating locations, Veterans and active duty receive a free entr\u00e9e from a select Veterans Day menu on Nov. 11, 2026; dine\u2011in only and ID required."
-],
-[
-"Circle K",
-"This Veterans Day, Circle K is honoring Veterans with one free medium hot or iced coffee on Wednesday, Nov. 11, no additional purchase required. The one-day offer is available at participating Circle K locations across the U.S. Veterans can redeem it by presenting a valid military ID at purchase."
-],
-[
-"Chipotle",
-"At participating locations on Nov. 11, 2026, Veterans and active duty with ID receive free chips + choice of guac, queso blanco or salsa with a $5 purchase at participating locations."
-],
-[
-"Cotton Patch Cafe",
-"Veterans and active duty get a free Chicken Fried Steak or Chicken Fried Chicken entr\u00e9e on Nov. 11, 2026; dine\u2011in only with military ID."
-],
-[
-"Denny's",
-"Offers Veterans and active duty a free Original Grand Slam on Nov. 11, 2026, 5 a.m. to 12 p.m.; dine\u2011in only and ID required."
-],
-[
-"Freddy's Frozen Custard & Steakburgers",
-"Veterans and active duty who visit on Nov. 11, 2026, receive a free combo\u2011meal card redeemable through Nov. 25, 2026."
-],
-[
-"Golden Corral",
-"Annual Military Appreciation Night on Nov. 11, 2026, offering Veterans a free buffet; dine\u2011in only."
-],
-[
-"Hot Dog on a Stick",
-"This Veterans Day, Hot Dog on a Stick is honoring those who have served by offering a free 16 oz. Original Lemonade for Veterans and active duty military members on Wednesday, Nov. 11, at participating Hot Dog on a Stick locations nationwide to redeem the offer in-store with a valid military ID. No purchase is necessary."
-],
-[
-"In-N-Out Burger",
-"On Nov. 11, Veterans, active duty military, Reserve and National Guard get a complimentary meal, including any burger, fries and beverage on In-N-Out Burger's menu. All current and former members of the U.S. military will also receive a special-edition Veterans Day decal. Present proof of military service."
-],
-[
-"Margaritas Mexican Restaurant",
-"Veterans get 50% off an entree on Nov. 11 when dining in at locations in the Northeast."
-],
-[
-"McCormick and Schmick's",
-"Veterans, Gold Star families and active duty receive a half\u2011priced entr\u00e9e on Sunday, Nov. 8, 2026 (their traditional Veterans Appreciation Day)."
-],
-[
-"Paisano's Pizza",
-"If you're in the Delaware/Maryland/Virginia (and Washington, D.C.) area for Veterans Day, Paisano's Pizza is offering a free Large 1-Topping Pizza to Veterans and active duty military at all 40 locations across the DMV on Wednesday, November 11, as a thank you to those who serve."
-],
-[
-"Playa Bowls",
-"On Wednesday, November 11, Playa Bowls is offering 50% off bowls to all Veterans, active duty and retired military personnel at all shops nationwide . The offer is available in-shop only with a valid military ID. Guests can choose from Playa's selection of made-to-order a\u00e7a\u00ed, pitaya, coconut, mango and green bowls, topped with fresh fruit, granola and drizzles."
-],
-[
-"Prince St. Pizza",
-"This Veterans Day, Prince St. Pizza is teaming up with NCIS: New York to give back to those who have served through a nationwide charitable initiative benefiting the American Red Cross Service to the Armed Forces program. On Wednesday, Nov. 11, Prince St. Pizza will donate 10% of in-store sales at participating locations to the organization, with NCIS: New York matching the donation up to $10,000."
-],
-[
-"Red Lobster",
-"Veterans, active duty and reservists receive a free Shrimp & Chips meal on Nov. 11, 2026, dine\u2011in only; ID required."
-],
-[
-"Red Robin",
-"Veterans and active duty get a free Red's Big Tavern Burger with bottomless fries on Nov. 11, 2026; dine\u2011in only; ID required."
-],
-[
-"Rubio's",
-"On Nov. 11, buy one entr\u00e9e, get one free for Veterans using code VETS26. Valid in-store only with military ID."
-],
-[
-"Ruby Tuesday",
-"This Veterans Day, Ruby Tuesday is thanking the brave men and women who have served or are serving to try its new \"Everyday Fresh Meals\" for free, valued at up to $17.99. Offer good to Veterans and active duty military, including Reserve and National Guard, who show proof of military service. Offer includes a choice of one of 13 select entr\u00e9es + The Garden Bar + a bottomless drink. Valid Wednesday"
-],
-[
-"Shake Shack",
-"Shake Shack is honoring Veterans Day on Wednesday, Nov. 11, and showing appreciation for those who serve with a free single ShackBurger. Active military personnel and Veterans can simply show a valid military ID or proof of service, no purchase required. The offer is available in-Shack nationwide."
-],
-[
-"Sizzler",
-"On Nov. 11, from open until 4 p.m., Veterans and active duty service members can enjoy a complimentary lunch and non-alcoholic beverage. Guests can choose between three dishes: 6 oz. Tri-Tip Sirloin Steak, Malibu Chicken or half dozen Crispy Shrimp."
-],
-[
-"Smashburger",
-"Offers Veterans a free All\u2011American Smashburger on Nov. 11, 2026 at participating locations; ID required."
-],
-[
-"Texas Roadhouse",
-"On Veterans Day, Texas Roadhouse is honored to to offer free meals to Veterans and active military members across the country. Veterans and military should verify locally for participation."
-],
-[
-"Torchy's Tacos",
-"Provides veterans and active\u2011duty a free taco + drink on November 11, 2026; in\u2011store only; proof of service required."
-],
-[
-"Twin Peaks",
-"On Wednesday, Nov. 11, Veterans and active duty military members can enjoy a complimentary entr\u00e9e all day at any Twin Peaks restaurant nationwide. The dine-in offer requires a valid military ID and includes a choice of five meals, from a Cheeseburger & Fries or Chicken Tenders & Fries to a Chicken Caesar Salad, OG Pepperoni Flatbread or Boneless Wings & Fries. Twin Peaks is also extending its appr"
-],
-[
-"WOB Bar & Kitchen",
-"WOB is honoring the brave men and women who have served and continue to serve our country this Veterans Day with a complimentary meal at participating locations nationwide . On Wednesday, Nov. 11, veterans and active-duty service members are invited to enjoy a free Smash Burger and a side of fries as a small token of appreciation for their service and sacrifice."
-],
-[
-"Yard House",
-"Veterans and active duty military receive a free appetizer on Nov. 11, 2026. Ask your server for details."
-],
-[
-"Food Lion",
-"Veterans and active duty service members receive 10% off in\u2011store on Nov. 11, 2026, with military ID and MVP card; exclusions apply."
-],
-[
-"Kohl's",
-"Provides 30% off in\u2011store for military, veterans, and families on November 10-11, 2026, with valid ID; exclusions apply."
-],
-[
-"Publix",
-"Offers 10% off groceries on Nov. 11, 2026 for Veterans, active duty and families with proof of service; standard exclusions apply."
-],
-[
-"Rack Room Shoes",
-"Offers 20% off in\u2011store on Veterans Day for Veterans, active duty and dependents; ID required."
-],
-[
-"Target",
-"In conjunction with Veterans Day, Target is offering a Target Circle Military Appreciation Discount of 20% off one qualifying storewide purchase from Nov. 5 through Nov. 11 to verified military members, Veterans and their families who are Target Circle members."
-],
-[
-"Tractor Supply Company",
-"Verified military through Hometown Heroes receive 10% off on Veterans Day, plus year\u2011round perks like quarterly 5% off coupons and 2% rewards."
-],
-[
-"Great Clips",
-"Veterans and active duty receive a free haircut on Nov. 11, 2026; anyone getting a haircut that day can request a free haircut card to give a Veteran."
-],
-[
-"Sport Clips",
-"Participating locations provide free or discounted haircuts on Nov. 11, 2026 for Veterans and service members with valid ID."
-],
-[
-"American Forces Travel",
-"Your next cruise with American Forces Travel could earn you a $100 hotel coupon! Book a qualifying 6+ night cruise between Nov. 3\u201317, 2026, and use your hotel coupon to extend the adventure with a stay before you set sail or after you return. Valid on sailings through Dec. 31, 2027."
-],
-[
-"Aquarium of the Pacific",
-"Veterans and active duty receive free admission on Nov. 11, 2026; advance reservations required due to limited capacity."
-],
-[
-"Colonial Williamsburg",
-"Provides free admission for active duty, retirees, Veterans, Guard/Reserve, and dependents from Nov. 6\u201311, 2026; ID required."
-],
-[
-"Eisenhower Presidential Library & Museum",
-"(Abilene, Kansas) : Free museum admission on Nov. 11, 2026, from 9 a.m. to 4:30 p.m. CT."
-],
-[
-"Harley\u2011Davidson Museum",
-"(Milwaukee, Wisconsin) : Free admission on Nov. 11, 2026, for Veterans and active duty military plus one adult guest and up to four children; also 10% off at the shop and restaurant onsite."
-],
-[
-"Legoland Florida and New York",
-"Free admission to eligible military personnel, Veterans and first responders, plus discounted tickets for accompanying guests. Offer dates: Oct. 1\u2013Nov. 30, 2026, including Veterans Day, on Nov. 11. Eligibility: U.S. military personnel, Veterans, law enforcement officers, firefighters, EMTs and EMS personnel."
-],
-[
-"Mount Vernon",
-"Offers free admission to active duty and Veterans on Nov. 11, 2026, with special programming."
-],
-[
-"Museum of the American Revolution",
-"Free admission for active duty, Veterans and Blue Star families from Nov. 8\u201311, 2026."
-],
-[
-"National WWI Museum and Memorial",
-"Provides free admission for Veterans and active duty during Veterans Day Weekend 2026 (Nov. 6\u20139 & 11); the public receives half\u2011price admission."
-],
-[
-"Old Town Trolley",
-"Savannah : Veterans, active duty, and first responders receive free admission on November 11, 2026 to listed attractions with valid ID."
-],
-[
-"Old Town Trolley",
-"St. Augustine : Offers free admission on Nov. 11, 2026 for Veterans, active duty and first responders at select attractions with valid ID."
-],
-[
-"San Antonio Zoo",
-"Provides free admission in November 2026 for Veterans and active duty; up to four family members receive 50% off. ID required."
-],
-[
-"AutoNation",
-"is offering Veterans and active duty service members 15% off services, parts and accessories on Veterans Day and year-round at AutoNation-branded locations nationwide. During the month of November, eligible customers can also receive 15% off through AutoNation Mobile Service ."
-],
-[
-"Grace for Vets",
-"Participating locations nationwide offer free car washes to all Veterans and active duty personnel on Nov. 11, 2026."
-],
-[
-"ModWash",
-"The express car wash with 134 locations in 12 states is honoring first responders and Veterans with a special deal through Veterans Day: one month of membership for the cost of one wash. Monthly memberships renew at the regular price. Veterans and active duty military personnel receive 10% off monthly renewals with a valid military ID. Applicable taxes may apply."
-]
-]
+"read_utc": "2026-12-17T17:14Z",
+"pairs": []
 },
 "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html": {
-"read_utc": "2026-12-16T20:19Z",
+"read_utc": "2026-12-17T17:14Z",
 "pairs": [
 [
 "110 Grill",
@@ -3332,7 +2802,7 @@ false,
 ]
 },
 "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/": {
-"read_utc": "2026-12-16T20:19Z",
+"read_utc": "2026-12-17T17:14Z",
 "pairs": [
 [
 "Editor's Note 11/11/26",
@@ -3949,7 +3419,7 @@ false,
 ]
 },
 "https://calegion.org/veterans-day-2026-discounts-and-deals-for-veterans-and-service-members/": {
-"read_utc": "2026-12-16T20:19Z",
+"read_utc": "2026-12-17T17:14Z",
 "pairs": [
 [
 "Editor's Note",
@@ -4438,7 +3908,7 @@ false,
 ]
 },
 "https://usveteransmagazine.com/usvm/veterans-day-discounts-and-freebies-2026/": {
-"read_utc": "2026-12-16T20:19Z",
+"read_utc": "2026-12-17T17:14Z",
 "pairs": [
 [
 "Food & Dining",
@@ -4727,7 +4197,7 @@ false,
 ]
 },
 "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/": {
-"read_utc": "2026-12-16T20:19Z",
+"read_utc": "2026-12-17T17:14Z",
 "pairs": [
 [
 "2027 VA Disability Pay Rates",
@@ -6798,7 +6268,7 @@ false,
 ]
 },
 "https://www.dinova.com/dining-guide/veterans-day-guide/": {
-"read_utc": "2026-12-16T20:19Z",
+"read_utc": "2026-12-17T17:14Z",
 "pairs": [
 [
 "BRAVO! Italian Kitchen",
@@ -6835,7 +6305,7 @@ false,
 ]
 },
 "https://blog.ahrn.com/veterans-day-discounts/": {
-"read_utc": "2026-12-16T20:19Z",
+"read_utc": "2026-12-17T17:14Z",
 "pairs": [
 [
 "Applebee's",
@@ -6884,7 +6354,7 @@ false,
 ]
 },
 "https://www.militarytoolkit.com/guides/veterans-day-free-meals-discounts-2026": {
-"read_utc": "2026-12-16T20:19Z",
+"read_utc": "2026-12-17T17:14Z",
 "pairs": [
 [
 "Chili's",
@@ -6949,7 +6419,7 @@ false,
 ]
 },
 "https://veteransdmv.com/veterans-day-discounts/": {
-"read_utc": "2026-12-16T20:19Z",
+"read_utc": "2026-12-17T17:14Z",
 "pairs": [
 [
 "Last updated",
@@ -8042,7 +7512,7 @@ false,
 ]
 },
 "https://www.combatfitness.co/post/veterans-day": {
-"read_utc": "2026-12-16T20:19Z",
+"read_utc": "2026-12-17T17:14Z",
 "pairs": [
 [
 "Start Training for Free",
@@ -8287,7 +7757,7 @@ false,
 ]
 },
 "https://saltyvagabonds.com/veterans-day-freebies-and-deals-for-2024/": {
-"read_utc": "2026-12-16T20:19Z",
+"read_utc": "2026-12-17T17:14Z",
 "pairs": [
 [
 "Applebee's",
@@ -9220,7 +8690,7 @@ false,
 ]
 },
 "https://themilitarywallet.com/veterans-day-retail-discounts/": {
-"read_utc": "2026-12-16T20:19Z",
+"read_utc": "2026-12-17T17:14Z",
 "pairs": [
 [
 "Editor's Note",
@@ -10273,7 +9743,7 @@ false,
 ]
 },
 "https://www.military.com/veterans-day/retailers-veterans-day-military-discounts.html": {
-"read_utc": "2026-12-16T20:19Z",
+"read_utc": "2026-12-17T17:14Z",
 "pairs": [
 [
 "4Patriots",
@@ -10438,7 +9908,7 @@ false,
 ]
 },
 "https://valoannetwork.com/veterans-day-deals-2026/": {
-"read_utc": "2026-12-16T20:19Z",
+"read_utc": "2026-12-17T17:14Z",
 "pairs": [
 [
 "Chili's",
@@ -10955,7 +10425,7 @@ false,
 ]
 },
 "https://thekrazycouponlady.com/tips/money/35-veterans-day-freebies-free-oil-change-flu-shot-dinner-dessert": {
-"read_utc": "2026-12-16T20:19Z",
+"read_utc": "2026-12-17T17:14Z",
 "pairs": [
 [
 "But Wait, There's More",
@@ -12377,7 +11847,7 @@ false,
 ]
 },
 "https://fedratecalc.com/veterans-day-free-meals-2026/": {
-"read_utc": "2026-12-16T20:19Z",
+"read_utc": "2026-12-17T17:14Z",
 "pairs": [
 [
 "Chili's Grill & Bar",
