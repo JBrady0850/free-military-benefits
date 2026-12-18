@@ -1,26 +1,26 @@
 {
- "generated": "2026-12-17 17:16 UTC",
- "data_version": "2026-12-17",
+ "generated": "2026-12-18 16:51 UTC",
+ "data_version": "2026-12-18",
  "counts": {
   "hidden": 10,
-  "veterans-day": 271,
+  "veterans-day": 275,
   "travel": 3,
   "free": 13,
   "discount": 6,
-  "crawled": 48
+  "crawled": 58
  },
- "total": 351,
+ "total": 365,
  "stats": {
-  "brand_confirmed": 34,
-  "over_20": 73,
+  "brand_confirmed": 40,
+  "over_20": 83,
   "stale": 6,
-  "distinct_sites": 118,
+  "distinct_sites": 127,
   "source_pages": 44,
-  "source_pages_read": 40
+  "source_pages_read": 41
  },
  "watch": {
-  "checked": "2026-12-17",
-  "run_utc": "2026-12-17T17:14Z",
+  "checked": "2026-12-18",
+  "run_utc": "2026-12-18T16:48Z",
   "source": "https://news.va.gov/150505/2026-veterans-day-discounts-free-meals-offers/",
   "new_names": [],
   "held_single_source": [
@@ -31,20 +31,18 @@
    "Armor Concepts",
    "Avis / Budget",
    "BURST Oral Care",
-   "Birch",
-   "Brooks Running",
+   "Black Rifle Coffee",
    "Chaco",
    "Columbia Sportswear",
+   "DOG iD",
    "Disney World Resort",
-   "Disney+",
    "Dixxon Flannel Company",
    "Dockers",
    "Dollywood",
+   "Ghost Bed",
    "Hawk's Cay Resort",
-   "Helix Sleep",
    "Hertz",
    "Home Chef",
-   "Jungle Island",
    "Lazarus Naturals",
    "LensCrafters",
    "Levi's",
@@ -53,6 +51,7 @@
    "Montana Knife Co",
    "NASCAR Racing Experience",
    "NBA League Pass",
+   "NBA TV",
    "Nine27 Athletics",
    "Opticann Opticann",
    "Pimsleur",
@@ -62,70 +61,74 @@
    "Sam's Club",
    "Sixt",
    "Specialized",
+   "Stanley",
    "Steve Madden",
    "TIDAL",
    "Take 5",
    "Targus",
    "Trident University",
+   "Uncharted Supply Co",
    "Verizon",
    "WellnessMats",
+   "Winkler Knives",
    "Wrangler",
-   "YETI"
+   "YETI",
+   "e.l.f Cosmetics"
   ],
   "sources": [
    {
     "url": "https://dealhack.com/blog/military-discounts-guide",
     "kind": "directory",
     "rows": 32,
-    "last_try": "2026-12-17T17:14Z",
-    "last_ok": "2026-12-17T17:14Z",
+    "last_try": "2026-12-18T16:48Z",
+    "last_ok": "2026-12-18T16:48Z",
     "carried_from": null
    },
    {
     "url": "https://hip2save.com/deals/military-discounts/",
     "kind": "directory",
     "rows": 9,
-    "last_try": "2026-12-17T17:14Z",
-    "last_ok": "2026-12-17T17:14Z",
+    "last_try": "2026-12-18T16:48Z",
+    "last_ok": "2026-12-18T16:48Z",
     "carried_from": null
    },
    {
     "url": "https://www.military.com/discounts/best-military-discounts-clothes.html",
     "kind": "directory",
     "rows": 1,
-    "last_try": "2026-12-17T17:14Z",
-    "last_ok": "2026-12-17T17:14Z",
+    "last_try": "2026-12-18T16:48Z",
+    "last_ok": "2026-12-18T16:48Z",
     "carried_from": null
    },
    {
     "url": "https://news.va.gov/85765/veteran-discounts-available-year-round/",
     "kind": "directory",
-    "rows": 0,
-    "last_try": "2026-12-17T17:14Z",
-    "last_ok": "2026-12-17T17:14Z",
+    "rows": 34,
+    "last_try": "2026-12-18T16:48Z",
+    "last_ok": "2026-12-18T16:48Z",
     "carried_from": null
    },
    {
     "url": "https://www.wearethemighty.com/entertainment/our-huge-list-of-year-round-military-freebies-discounts-and-deals/",
     "kind": "directory",
     "rows": 12,
-    "last_try": "2026-12-17T17:14Z",
-    "last_ok": "2026-12-17T17:14Z",
+    "last_try": "2026-12-18T16:48Z",
+    "last_ok": "2026-12-18T16:48Z",
     "carried_from": null
    },
    {
     "url": "https://www.dealnews.com/features/Oorah-Ka-Ching-Guide-to-Military-Discounts/1114657.html",
     "kind": "directory",
     "rows": 22,
-    "last_try": "2026-12-17T17:14Z",
-    "last_ok": "2026-12-17T17:14Z",
+    "last_try": "2026-12-18T16:48Z",
+    "last_ok": "2026-12-18T16:48Z",
     "carried_from": null
    },
    {
     "url": "https://usmilitary.com/top-25-military-discounts/",
     "kind": "directory",
     "rows": null,
-    "last_try": "2026-12-17T17:14Z",
+    "last_try": "2026-12-18T16:48Z",
     "last_ok": "2026-11-08T20:11Z",
     "carried_from": null
    },
@@ -133,287 +136,287 @@
     "url": "https://militaryfamilies.com/?p=32765",
     "kind": "directory",
     "rows": 4,
-    "last_try": "2026-12-17T17:14Z",
-    "last_ok": "2026-12-17T17:14Z",
+    "last_try": "2026-12-18T16:48Z",
+    "last_ok": "2026-12-18T16:48Z",
     "carried_from": null
    },
    {
     "url": "https://barbend.com/?p=218235",
     "kind": "directory",
     "rows": 0,
-    "last_try": "2026-12-17T17:14Z",
-    "last_ok": "2026-12-17T17:14Z",
+    "last_try": "2026-12-18T16:48Z",
+    "last_ok": "2026-12-18T16:48Z",
     "carried_from": null
    },
    {
     "url": "https://www.honestmos.com/resources/veteran-discounts/category/clothing-apparel",
     "kind": "directory",
     "rows": 1,
-    "last_try": "2026-12-17T17:14Z",
-    "last_ok": "2026-12-17T17:14Z",
+    "last_try": "2026-12-18T16:48Z",
+    "last_ok": "2026-12-18T16:48Z",
     "carried_from": null
    },
    {
     "url": "https://www.sheerid.com/?p=71432",
     "kind": "directory",
     "rows": 13,
-    "last_try": "2026-12-17T17:14Z",
-    "last_ok": "2026-12-17T17:14Z",
+    "last_try": "2026-12-18T16:48Z",
+    "last_ok": "2026-12-18T16:48Z",
     "carried_from": null
    },
    {
     "url": "https://veteran.com/military-discounts/",
     "kind": "directory",
     "rows": 2,
-    "last_try": "2026-12-17T17:14Z",
-    "last_ok": "2026-12-17T17:14Z",
+    "last_try": "2026-12-18T16:48Z",
+    "last_ok": "2026-12-18T16:48Z",
     "carried_from": null
    },
    {
     "url": "https://couponfollow.com/research/best-military-discounts",
     "kind": "directory",
     "rows": 2,
-    "last_try": "2026-12-17T17:14Z",
-    "last_ok": "2026-12-17T17:14Z",
+    "last_try": "2026-12-18T16:48Z",
+    "last_ok": "2026-12-18T16:48Z",
     "carried_from": null
    },
    {
     "url": "https://www.operationmilitarykids.org/military-veterans-discounts/",
     "kind": "directory",
     "rows": 3,
-    "last_try": "2026-12-17T17:14Z",
-    "last_ok": "2026-12-17T17:14Z",
+    "last_try": "2026-12-18T16:48Z",
+    "last_ok": "2026-12-18T16:48Z",
     "carried_from": null
    },
    {
     "url": "https://claimraven.com/military-discounts",
     "kind": "directory",
     "rows": 0,
-    "last_try": "2026-12-17T17:14Z",
-    "last_ok": "2026-12-17T17:14Z",
+    "last_try": "2026-12-18T16:48Z",
+    "last_ok": "2026-12-18T16:48Z",
     "carried_from": null
    },
    {
     "url": "https://vetunlock.com/blog/year-round-veteran-discounts-2026-complete-guide",
     "kind": "directory",
     "rows": 7,
-    "last_try": "2026-12-17T17:14Z",
-    "last_ok": "2026-12-17T17:14Z",
+    "last_try": "2026-12-18T16:48Z",
+    "last_ok": "2026-12-18T16:48Z",
     "carried_from": null
    },
    {
     "url": "https://guidetobargain.com/guides/military-discounts",
     "kind": "directory",
     "rows": 4,
-    "last_try": "2026-12-17T17:14Z",
-    "last_ok": "2026-12-17T17:14Z",
+    "last_try": "2026-12-18T16:48Z",
+    "last_ok": "2026-12-18T16:48Z",
     "carried_from": null
    },
    {
     "url": "https://savingsgrove.com/blogs/guides/military-discount-list",
     "kind": "directory",
     "rows": 5,
-    "last_try": "2026-12-17T17:14Z",
-    "last_ok": "2026-12-17T17:14Z",
+    "last_try": "2026-12-18T16:48Z",
+    "last_ok": "2026-12-18T16:48Z",
     "carried_from": null
    },
    {
     "url": "https://www.veteransbenefitskb.com/discounts-deals",
     "kind": "directory",
     "rows": 72,
-    "last_try": "2026-12-17T17:14Z",
-    "last_ok": "2026-12-17T17:14Z",
+    "last_try": "2026-12-18T16:48Z",
+    "last_ok": "2026-12-18T16:48Z",
     "carried_from": null
    },
    {
     "url": "https://www.dealnews.com/features/discounts/military-discounts/",
     "kind": "directory",
     "rows": 22,
-    "last_try": "2026-12-17T17:14Z",
-    "last_ok": "2026-12-17T17:14Z",
+    "last_try": "2026-12-18T16:48Z",
+    "last_ok": "2026-12-18T16:48Z",
     "carried_from": null
    },
    {
     "url": "https://www.military.com/discounts/best-retail-military-discounts.html",
     "kind": "directory",
     "rows": 0,
-    "last_try": "2026-12-17T17:14Z",
-    "last_ok": "2026-12-17T17:14Z",
+    "last_try": "2026-12-18T16:48Z",
+    "last_ok": "2026-12-18T16:48Z",
     "carried_from": null
    },
    {
     "url": "https://www.militarybenefit.org/get-educated/military-discounts/",
     "kind": "directory",
     "rows": 0,
-    "last_try": "2026-12-17T17:14Z",
-    "last_ok": "2026-12-17T17:14Z",
+    "last_try": "2026-12-18T16:48Z",
+    "last_ok": "2026-12-18T16:48Z",
     "carried_from": null
    },
    {
     "url": "https://baseneed.com/blog/military-discounts-2026-complete-list",
     "kind": "directory",
     "rows": 2,
-    "last_try": "2026-12-17T17:14Z",
-    "last_ok": "2026-12-17T17:14Z",
+    "last_try": "2026-12-18T16:48Z",
+    "last_ok": "2026-12-18T16:48Z",
     "carried_from": null
    },
    {
     "url": "https://storepolicies.com/discounts-for-soldiers/",
     "kind": "directory",
     "rows": 6,
-    "last_try": "2026-12-17T17:14Z",
-    "last_ok": "2026-12-17T17:14Z",
+    "last_try": "2026-12-18T16:48Z",
+    "last_ok": "2026-12-18T16:48Z",
     "carried_from": null
    },
    {
     "url": "https://news.va.gov/150505/2026-veterans-day-discounts-free-meals-offers/",
     "kind": "veterans-day",
-    "rows": 0,
-    "last_try": "2026-12-17T17:14Z",
-    "last_ok": "2026-12-17T17:14Z",
+    "rows": 55,
+    "last_try": "2026-12-18T16:48Z",
+    "last_ok": "2026-12-18T16:48Z",
     "carried_from": null
    },
    {
     "url": "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html",
     "kind": "veterans-day",
     "rows": 198,
-    "last_try": "2026-12-17T17:14Z",
-    "last_ok": "2026-12-17T17:14Z",
+    "last_try": "2026-12-18T16:48Z",
+    "last_ok": "2026-12-18T16:48Z",
     "carried_from": null
    },
    {
     "url": "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/",
     "kind": "veterans-day",
     "rows": 143,
-    "last_try": "2026-12-17T17:14Z",
-    "last_ok": "2026-12-17T17:14Z",
+    "last_try": "2026-12-18T16:48Z",
+    "last_ok": "2026-12-18T16:48Z",
     "carried_from": null
    },
    {
     "url": "https://calegion.org/veterans-day-2026-discounts-and-deals-for-veterans-and-service-members/",
     "kind": "veterans-day",
     "rows": 120,
-    "last_try": "2026-12-17T17:14Z",
-    "last_ok": "2026-12-17T17:14Z",
+    "last_try": "2026-12-18T16:48Z",
+    "last_ok": "2026-12-18T16:48Z",
     "carried_from": null
    },
    {
     "url": "https://usveteransmagazine.com/usvm/veterans-day-discounts-and-freebies-2026/",
     "kind": "veterans-day",
     "rows": 70,
-    "last_try": "2026-12-17T17:14Z",
-    "last_ok": "2026-12-17T17:14Z",
+    "last_try": "2026-12-18T16:48Z",
+    "last_ok": "2026-12-18T16:48Z",
     "carried_from": null
    },
    {
     "url": "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/",
     "kind": "veterans-day",
     "rows": 145,
-    "last_try": "2026-12-17T17:14Z",
-    "last_ok": "2026-12-17T17:14Z",
+    "last_try": "2026-12-18T16:48Z",
+    "last_ok": "2026-12-18T16:48Z",
     "carried_from": null
    },
    {
     "url": "https://freshcalendars.com/news/veterans-day-free-meals-discounts/",
     "kind": "veterans-day",
     "rows": null,
-    "last_try": "2026-12-17T17:14Z",
+    "last_try": "2026-12-18T16:48Z",
     "last_ok": "2026-11-14T06:24Z",
     "carried_from": null
    },
    {
     "url": "https://veteransdaydeals.us/free-meals/",
     "kind": "veterans-day",
-    "rows": null,
-    "last_try": "2026-12-17T17:14Z",
-    "last_ok": "2026-12-16T20:19Z",
-    "carried_from": "2026-12-16T20:19Z"
+    "rows": 85,
+    "last_try": "2026-12-18T16:48Z",
+    "last_ok": "2026-12-18T16:48Z",
+    "carried_from": null
    },
    {
     "url": "https://www.dinova.com/dining-guide/veterans-day-guide/",
     "kind": "veterans-day",
     "rows": 8,
-    "last_try": "2026-12-17T17:14Z",
-    "last_ok": "2026-12-17T17:14Z",
+    "last_try": "2026-12-18T16:48Z",
+    "last_ok": "2026-12-18T16:48Z",
     "carried_from": null
    },
    {
     "url": "https://blog.ahrn.com/veterans-day-discounts/",
     "kind": "veterans-day",
     "rows": 11,
-    "last_try": "2026-12-17T17:14Z",
-    "last_ok": "2026-12-17T17:14Z",
+    "last_try": "2026-12-18T16:48Z",
+    "last_ok": "2026-12-18T16:48Z",
     "carried_from": null
    },
    {
     "url": "https://www.militarytoolkit.com/guides/veterans-day-free-meals-discounts-2026",
     "kind": "veterans-day",
     "rows": 15,
-    "last_try": "2026-12-17T17:14Z",
-    "last_ok": "2026-12-17T17:14Z",
+    "last_try": "2026-12-18T16:48Z",
+    "last_ok": "2026-12-18T16:48Z",
     "carried_from": null
    },
    {
     "url": "https://veteransdmv.com/veterans-day-discounts/",
     "kind": "veterans-day",
     "rows": 237,
-    "last_try": "2026-12-17T17:14Z",
-    "last_ok": "2026-12-17T17:14Z",
+    "last_try": "2026-12-18T16:48Z",
+    "last_ok": "2026-12-18T16:48Z",
     "carried_from": null
    },
    {
     "url": "https://www.combatfitness.co/post/veterans-day",
     "kind": "veterans-day",
     "rows": 32,
-    "last_try": "2026-12-17T17:14Z",
-    "last_ok": "2026-12-17T17:14Z",
+    "last_try": "2026-12-18T16:48Z",
+    "last_ok": "2026-12-18T16:48Z",
     "carried_from": null
    },
    {
     "url": "https://saltyvagabonds.com/veterans-day-freebies-and-deals-for-2024/",
     "kind": "veterans-day",
     "rows": 157,
-    "last_try": "2026-12-17T17:14Z",
-    "last_ok": "2026-12-17T17:14Z",
+    "last_try": "2026-12-18T16:48Z",
+    "last_ok": "2026-12-18T16:48Z",
     "carried_from": null
    },
    {
     "url": "https://themilitarywallet.com/veterans-day-retail-discounts/",
     "kind": "veterans-day",
     "rows": 251,
-    "last_try": "2026-12-17T17:14Z",
-    "last_ok": "2026-12-17T17:14Z",
+    "last_try": "2026-12-18T16:48Z",
+    "last_ok": "2026-12-18T16:48Z",
     "carried_from": null
    },
    {
     "url": "https://www.military.com/veterans-day/retailers-veterans-day-military-discounts.html",
     "kind": "veterans-day",
     "rows": 40,
-    "last_try": "2026-12-17T17:14Z",
-    "last_ok": "2026-12-17T17:14Z",
+    "last_try": "2026-12-18T16:48Z",
+    "last_ok": "2026-12-18T16:48Z",
     "carried_from": null
    },
    {
     "url": "https://valoannetwork.com/veterans-day-deals-2026/",
     "kind": "veterans-day",
     "rows": 128,
-    "last_try": "2026-12-17T17:14Z",
-    "last_ok": "2026-12-17T17:14Z",
+    "last_try": "2026-12-18T16:48Z",
+    "last_ok": "2026-12-18T16:48Z",
     "carried_from": null
    },
    {
     "url": "https://thekrazycouponlady.com/tips/money/35-veterans-day-freebies-free-oil-change-flu-shot-dinner-dessert",
     "kind": "veterans-day",
     "rows": 20,
-    "last_try": "2026-12-17T17:14Z",
-    "last_ok": "2026-12-17T17:14Z",
+    "last_try": "2026-12-18T16:48Z",
+    "last_ok": "2026-12-18T16:48Z",
     "carried_from": null
    },
    {
     "url": "https://www.hotdeals.com/blog/veterans-day-deals/",
     "kind": "veterans-day",
     "rows": null,
-    "last_try": "2026-12-17T17:14Z",
+    "last_try": "2026-12-18T16:48Z",
     "last_ok": "2026-11-08T20:11Z",
     "carried_from": null
    },
@@ -421,8 +424,8 @@
     "url": "https://fedratecalc.com/veterans-day-free-meals-2026/",
     "kind": "veterans-day",
     "rows": 18,
-    "last_try": "2026-12-17T17:14Z",
-    "last_ok": "2026-12-17T17:14Z",
+    "last_try": "2026-12-18T16:48Z",
+    "last_ok": "2026-12-18T16:48Z",
     "carried_from": null
    }
   ],
@@ -436,20 +439,16 @@
     "reason": "title is not a 2026 list"
    },
    {
-    "url": "https://veteransdaydeals.us/free-meals/",
-    "reason": "HTTP 403"
-   },
-   {
     "url": "https://www.hotdeals.com/blog/veterans-day-deals/",
     "reason": "HTTP 403"
    }
   ],
   "counts": {
-   "directory_listed": 48,
-   "veterans_day_listed": 215,
-   "held": 47,
-   "sources_read": 40,
-   "sources_carried": 1,
+   "directory_listed": 58,
+   "veterans_day_listed": 219,
+   "held": 50,
+   "sources_read": 41,
+   "sources_carried": 0,
    "sources_total": 44
   }
  },
@@ -890,7 +889,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -921,7 +920,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -951,7 +950,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -982,7 +981,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -1014,7 +1013,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -1046,7 +1045,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -1077,7 +1076,7 @@
     "military-id"
    ],
    "scope": "locations",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -1107,7 +1106,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -1137,7 +1136,7 @@
     "military-id"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -1167,7 +1166,7 @@
     "military-id"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -1199,7 +1198,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -1234,7 +1233,7 @@
     "sheerid"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -1265,7 +1264,7 @@
     "id.me"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -1296,7 +1295,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-09",
@@ -1325,7 +1324,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -1357,7 +1356,7 @@
     "military-id"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -1387,7 +1386,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -1416,7 +1415,7 @@
     "military-id"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -1448,7 +1447,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -1478,7 +1477,7 @@
     "id.me"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -1508,7 +1507,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -1539,7 +1538,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -1572,7 +1571,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -1604,7 +1603,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -1638,7 +1637,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -1672,7 +1671,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -1701,7 +1700,7 @@
     "military-id"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -1730,7 +1729,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -1764,7 +1763,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -1799,7 +1798,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -1829,7 +1828,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -1858,7 +1857,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -1887,7 +1886,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -1915,7 +1914,7 @@
     "military-id"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -1945,7 +1944,7 @@
     "promo-code"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -1975,7 +1974,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -2004,7 +2003,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -2035,7 +2034,37 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
+   "confidence": "community",
+   "auto": true,
+   "event_start": "2026-11-11",
+   "event_end": "2026-11-11",
+   "slot": "anytime",
+   "id": "auto-vd-bubbakoo-s",
+   "name": "Bubbakoo's",
+   "category": "food",
+   "offer": "Free Burrito or Bowl. Bring proof of service. Named on 2 independent lists. Confirm with your location.",
+   "osm_brand": [
+    "Bubbakoo's"
+   ],
+   "source_url": "https://news.va.gov/150505/2026-veterans-day-discounts-free-meals-offers/#:~:text=Bubbakoo%27s&text=Bubbakoo%E2%80%99s",
+   "sources": [
+    "https://news.va.gov/150505/2026-veterans-day-discounts-free-meals-offers/#:~:text=Bubbakoo%27s&text=Bubbakoo%E2%80%99s",
+    "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Bubbakoo%27s%20Burritos&text=Bubbakoo%E2%80%99s%20Burritos"
+   ],
+   "kind": "veterans-day"
+  },
+  {
+   "eligibility": [
+    "active-duty",
+    "veteran"
+   ],
+   "verification": [
+    "military-id",
+    "proof-of-service"
+   ],
+   "scope": "nationwide",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -2068,7 +2097,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -2101,7 +2130,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -2129,7 +2158,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -2159,7 +2188,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -2195,7 +2224,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -2225,7 +2254,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -2256,7 +2285,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -2289,7 +2318,7 @@
     "store-program"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -2320,7 +2349,7 @@
     "store-program"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -2351,7 +2380,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -2383,7 +2412,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -2411,7 +2440,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -2441,7 +2470,7 @@
     "military-id"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -2472,7 +2501,7 @@
     "military-id"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -2481,12 +2510,13 @@
    "id": "auto-vd-circle-k",
    "name": "Circle K",
    "category": "food",
-   "offer": "Free medium hot or iced coffee. Bring proof of service. Named on 3 independent lists, 2 of them with this offer. Confirm with your location.",
+   "offer": "Free medium hot or iced coffee. Bring proof of service. Named on 4 independent lists, 3 of them with this offer. Confirm with your location.",
    "osm_brand": [
     "Circle K"
    ],
-   "source_url": "https://veteransdmv.com/veterans-day-discounts/#:~:text=Circle%20K",
+   "source_url": "https://news.va.gov/150505/2026-veterans-day-discounts-free-meals-offers/#:~:text=Circle%20K",
    "sources": [
+    "https://news.va.gov/150505/2026-veterans-day-discounts-free-meals-offers/#:~:text=Circle%20K",
     "https://veteransdmv.com/veterans-day-discounts/#:~:text=Circle%20K",
     "https://themilitarywallet.com/veterans-day-retail-discounts/#:~:text=Circle%20K",
     "https://valoannetwork.com/veterans-day-deals-2026/#:~:text=Circle%20K"
@@ -2503,7 +2533,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -2533,7 +2563,7 @@
     "military-id"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -2563,7 +2593,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -2597,7 +2627,7 @@
     "store-program"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -2632,7 +2662,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -2661,7 +2691,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -2693,7 +2723,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-02",
@@ -2726,7 +2756,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -2759,7 +2789,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -2789,7 +2819,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -2820,7 +2850,7 @@
     "store-program"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -2854,7 +2884,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -2882,7 +2912,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -2912,7 +2942,7 @@
     "store-program"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -2942,7 +2972,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -2971,7 +3001,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -3000,7 +3030,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -3033,7 +3063,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -3062,7 +3092,7 @@
     "promo-code"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -3091,7 +3121,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -3120,7 +3150,7 @@
     "military-id"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -3152,7 +3182,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -3184,7 +3214,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-09",
@@ -3218,7 +3248,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -3255,7 +3285,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -3284,7 +3314,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -3314,7 +3344,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -3345,7 +3375,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -3376,7 +3406,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -3405,7 +3435,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -3435,7 +3465,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -3464,7 +3494,7 @@
     "promo-code"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -3494,7 +3524,7 @@
     "military-id"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -3524,7 +3554,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -3555,7 +3585,7 @@
     "military-id"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -3584,7 +3614,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -3615,7 +3645,7 @@
     "military-id"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -3650,7 +3680,7 @@
     "store-program"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -3683,7 +3713,7 @@
     "military-id"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -3712,7 +3742,7 @@
     "military-id"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -3744,7 +3774,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -3774,7 +3804,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -3805,7 +3835,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -3835,7 +3865,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -3870,7 +3900,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -3898,11 +3928,40 @@
     "veteran"
    ],
    "verification": [
+    "military-id"
+   ],
+   "scope": "nationwide",
+   "last_verified": "2026-12-18",
+   "confidence": "community",
+   "auto": true,
+   "event_start": "2026-11-11",
+   "event_end": "2026-11-11",
+   "slot": "anytime",
+   "id": "auto-vd-hot-dog-on-a-stick",
+   "name": "Hot Dog on a Stick",
+   "category": "food",
+   "offer": "Free 16 oz. Original Lemonade. Bring proof of service. At participating locations. Named on 2 independent lists. Confirm with your location.",
+   "osm_brand": [
+    "Hot Dog on a Stick"
+   ],
+   "source_url": "https://news.va.gov/150505/2026-veterans-day-discounts-free-meals-offers/#:~:text=Hot%20Dog%20on%20a%20Stick",
+   "sources": [
+    "https://news.va.gov/150505/2026-veterans-day-discounts-free-meals-offers/#:~:text=Hot%20Dog%20on%20a%20Stick",
+    "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Hot%20Dog%20on%20a%20Stick"
+   ],
+   "kind": "veterans-day"
+  },
+  {
+   "eligibility": [
+    "active-duty",
+    "veteran"
+   ],
+   "verification": [
     "military-id",
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -3932,7 +3991,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -3963,7 +4022,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -3993,7 +4052,7 @@
     "promo-code"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -4024,7 +4083,7 @@
     "promo-code"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -4056,7 +4115,7 @@
     "military-id"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-10",
@@ -4086,7 +4145,7 @@
     "military-id"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -4115,7 +4174,7 @@
     "military-id"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -4143,7 +4202,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -4174,7 +4233,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -4203,7 +4262,7 @@
     "military-id"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -4233,7 +4292,7 @@
     "military-id"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -4263,7 +4322,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -4295,7 +4354,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-09",
@@ -4327,7 +4386,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -4358,7 +4417,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-09",
@@ -4389,7 +4448,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -4420,7 +4479,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -4452,7 +4511,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -4486,7 +4545,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-10-01",
@@ -4514,7 +4573,7 @@
     "military-id"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -4547,7 +4606,7 @@
     "store-program"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -4582,7 +4641,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -4616,7 +4675,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -4644,7 +4703,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -4678,7 +4737,7 @@
     "sheerid"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -4707,7 +4766,7 @@
     "military-id"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -4736,7 +4795,7 @@
     "military-id"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -4769,7 +4828,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -4800,7 +4859,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -4828,7 +4887,7 @@
     "id.me"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -4857,7 +4916,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -4888,7 +4947,7 @@
     "military-id"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -4918,7 +4977,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -4947,7 +5006,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -4980,7 +5039,7 @@
     "store-program"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -5009,10 +5068,40 @@
     "veteran"
    ],
    "verification": [
+    "military-id"
+   ],
+   "scope": "nationwide",
+   "last_verified": "2026-12-18",
+   "confidence": "community",
+   "auto": true,
+   "event_start": "2026-11-11",
+   "event_end": "2026-11-11",
+   "slot": "anytime",
+   "id": "auto-vd-modwash",
+   "name": "ModWash",
+   "category": "retail",
+   "offer": "10% off. Bring proof of service. Named on 2 independent lists. Confirm with your location.",
+   "osm_brand": [
+    "ModWash"
+   ],
+   "source_url": "https://news.va.gov/150505/2026-veterans-day-discounts-free-meals-offers/#:~:text=ModWash",
+   "sources": [
+    "https://news.va.gov/150505/2026-veterans-day-discounts-free-meals-offers/#:~:text=ModWash",
+    "https://www.military.com/veterans-day/retailers-veterans-day-military-discounts.html#:~:text=ModWash"
+   ],
+   "kind": "veterans-day",
+   "percent": 10
+  },
+  {
+   "eligibility": [
+    "active-duty",
+    "veteran"
+   ],
+   "verification": [
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -5042,7 +5131,7 @@
     "see-source"
    ],
    "scope": "locations",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -5072,7 +5161,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -5102,7 +5191,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -5131,7 +5220,7 @@
     "military-id"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -5161,7 +5250,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -5197,7 +5286,7 @@
     "proof-of-service"
    ],
    "scope": "locations",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-07",
@@ -5228,7 +5317,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -5257,7 +5346,7 @@
     "military-id"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -5285,7 +5374,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -5318,7 +5407,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -5351,7 +5440,7 @@
     "id.me"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -5383,7 +5472,7 @@
     "promo-code"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -5392,12 +5481,13 @@
    "id": "auto-vd-paisano-s-pizza",
    "name": "Paisano's Pizza",
    "category": "food",
-   "offer": "25% off. Named on 2 independent lists. Confirm with your location.",
+   "offer": "25% off. Named on 3 independent lists. Confirm with your location.",
    "osm_brand": [
     "Paisano's Pizza"
    ],
-   "source_url": "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Paisano%27s%20Pizza&text=Paisano%E2%80%99s%20Pizza",
+   "source_url": "https://news.va.gov/150505/2026-veterans-day-discounts-free-meals-offers/#:~:text=Paisano%27s%20Pizza&text=Paisano%E2%80%99s%20Pizza",
    "sources": [
+    "https://news.va.gov/150505/2026-veterans-day-discounts-free-meals-offers/#:~:text=Paisano%27s%20Pizza&text=Paisano%E2%80%99s%20Pizza",
     "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Paisano%27s%20Pizza&text=Paisano%E2%80%99s%20Pizza",
     "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Paisano%27s%20Pizza&text=Paisano%E2%80%99s%20Pizza"
    ],
@@ -5414,7 +5504,7 @@
     "military-id"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -5447,7 +5537,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -5479,7 +5569,7 @@
     "military-id"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -5512,7 +5602,7 @@
     "military-id"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -5543,7 +5633,7 @@
     "military-id"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -5552,12 +5642,13 @@
    "id": "auto-vd-playa-bowls",
    "name": "Playa Bowls",
    "category": "food",
-   "offer": "50% off. Bring proof of service. At participating locations. Named on 6 independent lists, 4 of them with this offer. Confirm with your location.",
+   "offer": "50% off. Bring proof of service. At participating locations. Named on 7 independent lists, 5 of them with this offer. Confirm with your location.",
    "osm_brand": [
     "Playa Bowls"
    ],
-   "source_url": "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Playa%20Bowls",
+   "source_url": "https://news.va.gov/150505/2026-veterans-day-discounts-free-meals-offers/#:~:text=Playa%20Bowls",
    "sources": [
+    "https://news.va.gov/150505/2026-veterans-day-discounts-free-meals-offers/#:~:text=Playa%20Bowls",
     "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Playa%20Bowls",
     "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Playa%20Bowls",
     "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Playa%20Bowls",
@@ -5565,6 +5656,7 @@
     "https://saltyvagabonds.com/veterans-day-freebies-and-deals-for-2024/#:~:text=Playa%20Bowls",
     "https://valoannetwork.com/veterans-day-deals-2026/#:~:text=Playa%20Bowls"
    ],
+   "family": true,
    "kind": "veterans-day",
    "percent": 50
   },
@@ -5577,7 +5669,7 @@
     "military-id"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -5607,7 +5699,7 @@
     "proof-of-service"
    ],
    "scope": "locations",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -5636,7 +5728,7 @@
     "military-id"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-10",
@@ -5666,7 +5758,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -5689,13 +5781,43 @@
   {
    "eligibility": [
     "active-duty",
+    "veteran"
+   ],
+   "verification": [
+    "military-id",
+    "proof-of-service"
+   ],
+   "scope": "nationwide",
+   "last_verified": "2026-12-18",
+   "confidence": "community",
+   "auto": true,
+   "event_start": "2026-11-11",
+   "event_end": "2026-11-11",
+   "slot": "anytime",
+   "id": "auto-vd-prince-st-pizza",
+   "name": "Prince St. Pizza",
+   "category": "food",
+   "offer": "Free slice of pizza. At participating locations. Bring proof of service. Named on 2 independent lists. Confirm with your location.",
+   "osm_brand": [
+    "Prince St. Pizza"
+   ],
+   "source_url": "https://news.va.gov/150505/2026-veterans-day-discounts-free-meals-offers/#:~:text=Prince%20St.%20Pizza",
+   "sources": [
+    "https://news.va.gov/150505/2026-veterans-day-discounts-free-meals-offers/#:~:text=Prince%20St.%20Pizza",
+    "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Prince%20St.%20Pizza"
+   ],
+   "kind": "veterans-day"
+  },
+  {
+   "eligibility": [
+    "active-duty",
     "retiree"
    ],
    "verification": [
     "military-id"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -5727,7 +5849,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-09",
@@ -5758,7 +5880,7 @@
     "military-id"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -5789,7 +5911,7 @@
     "store-program"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -5819,7 +5941,7 @@
     "military-id"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -5849,7 +5971,7 @@
     "military-id"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -5880,7 +6002,7 @@
     "military-id"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -5909,7 +6031,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -5938,7 +6060,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -5968,7 +6090,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -6002,7 +6124,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-09",
@@ -6031,7 +6153,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -6059,7 +6181,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -6089,7 +6211,7 @@
     "military-id"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -6124,7 +6246,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -6156,7 +6278,7 @@
     "military-id"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -6187,7 +6309,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -6220,7 +6342,7 @@
     "store-program"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -6229,12 +6351,13 @@
    "id": "auto-vd-shake-shack",
    "name": "Shake Shack",
    "category": "food",
-   "offer": "Free Single ShackBurger. Bring proof of service. At participating locations. Named on 8 independent lists, 4 of them with this offer. Confirm with your location.",
+   "offer": "Free single ShackBurger. Bring proof of service. At participating locations. Named on 9 independent lists, 5 of them with this offer. Confirm with your location.",
    "osm_brand": [
     "Shake Shack"
    ],
-   "source_url": "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Shake%20Shack",
+   "source_url": "https://news.va.gov/150505/2026-veterans-day-discounts-free-meals-offers/#:~:text=Shake%20Shack",
    "sources": [
+    "https://news.va.gov/150505/2026-veterans-day-discounts-free-meals-offers/#:~:text=Shake%20Shack",
     "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Shake%20Shack",
     "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Shake%20Shack",
     "https://veteran.com/veterans-day-discounts-sales-deals-free-meals/#:~:text=Shake%20Shack",
@@ -6256,7 +6379,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -6290,7 +6413,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -6321,7 +6444,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -6352,7 +6475,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -6383,7 +6506,7 @@
     "see-source"
    ],
    "scope": "locations",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -6415,7 +6538,7 @@
     "promo-code"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-03",
@@ -6447,7 +6570,7 @@
     "military-id"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -6478,7 +6601,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -6508,7 +6631,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -6543,7 +6666,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-09",
@@ -6576,7 +6699,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -6605,7 +6728,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -6635,7 +6758,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-05",
@@ -6644,12 +6767,13 @@
    "id": "auto-vd-target",
    "name": "Target",
    "category": "retail",
-   "offer": "20% off. Named on 7 independent lists, 3 of them with this offer. Confirm with your location.",
+   "offer": "20% off. Named on 8 independent lists, 4 of them with this offer. Confirm with your location.",
    "osm_brand": [
     "Target"
    ],
-   "source_url": "https://usveteransmagazine.com/usvm/veterans-day-discounts-and-freebies-2026/#:~:text=Target",
+   "source_url": "https://news.va.gov/150505/2026-veterans-day-discounts-free-meals-offers/#:~:text=Target",
    "sources": [
+    "https://news.va.gov/150505/2026-veterans-day-discounts-free-meals-offers/#:~:text=Target",
     "https://usveteransmagazine.com/usvm/veterans-day-discounts-and-freebies-2026/#:~:text=Target",
     "https://veteransdmv.com/veterans-day-discounts/#:~:text=Target",
     "https://saltyvagabonds.com/veterans-day-freebies-and-deals-for-2024/#:~:text=Target",
@@ -6672,7 +6796,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -6703,7 +6827,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -6735,7 +6859,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -6765,7 +6889,7 @@
     "store-program"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -6798,7 +6922,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -6807,12 +6931,13 @@
    "id": "auto-vd-texas-roadhouse",
    "name": "Texas Roadhouse",
    "category": "food",
-   "offer": "Free meal. Includes something to use later. Bring proof of service. Named on 10 independent lists, 2 of them with this offer. Confirm with your location.",
+   "offer": "Free meal. Includes something to use later. Bring proof of service. Named on 11 independent lists, 2 of them with this offer. Confirm with your location.",
    "osm_brand": [
     "Texas Roadhouse"
    ],
-   "source_url": "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Texas%20Roadhouse",
+   "source_url": "https://news.va.gov/150505/2026-veterans-day-discounts-free-meals-offers/#:~:text=Texas%20Roadhouse",
    "sources": [
+    "https://news.va.gov/150505/2026-veterans-day-discounts-free-meals-offers/#:~:text=Texas%20Roadhouse",
     "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Texas%20Roadhouse",
     "https://themilitarywallet.com/veterans-day-free-meals-and-discounts/#:~:text=Texas%20Roadhouse",
     "https://usveteransmagazine.com/usvm/veterans-day-discounts-and-freebies-2026/#:~:text=Texas%20Roadhouse",
@@ -6836,7 +6961,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -6868,7 +6993,7 @@
     "promo-code"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -6898,7 +7023,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -6928,7 +7053,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -6957,7 +7082,7 @@
     "military-id"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -6966,12 +7091,13 @@
    "id": "auto-vd-twin-peaks",
    "name": "Twin Peaks",
    "category": "food",
-   "offer": "Free entr\u00e9e. Also mentions 20% off; see a source for what it covers. Bring proof of service. Named on 3 independent lists, 2 of them with this offer. Confirm with your location.",
+   "offer": "Free entr\u00e9e. Bring proof of service. Also mentions 20% off; see a source for what it covers. Named on 4 independent lists, 2 of them with this offer. Confirm with your location.",
    "osm_brand": [
     "Twin Peaks"
    ],
-   "source_url": "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Twin%20Peaks",
+   "source_url": "https://news.va.gov/150505/2026-veterans-day-discounts-free-meals-offers/#:~:text=Twin%20Peaks",
    "sources": [
+    "https://news.va.gov/150505/2026-veterans-day-discounts-free-meals-offers/#:~:text=Twin%20Peaks",
     "https://www.military.com/veterans-day/restaurants-veterans-day-military-discounts.html#:~:text=Twin%20Peaks",
     "https://usveteransmagazine.com/usvm/veterans-day-discounts-and-freebies-2026/#:~:text=Twin%20Peaks",
     "https://veteransdmv.com/veterans-day-discounts/#:~:text=Twin%20Peaks"
@@ -6987,7 +7113,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -7018,7 +7144,7 @@
     "id.me"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -7048,7 +7174,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -7081,7 +7207,7 @@
     "id.me"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -7112,7 +7238,7 @@
     "store-program"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -7141,7 +7267,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -7171,7 +7297,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -7200,7 +7326,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -7231,7 +7357,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -7264,7 +7390,7 @@
     "store-program"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -7295,7 +7421,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -7329,7 +7455,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -7361,7 +7487,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -7390,7 +7516,7 @@
     "military-id"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -7421,7 +7547,7 @@
     "proof-of-service"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -7449,7 +7575,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -7478,7 +7604,7 @@
     "military-id"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -7507,7 +7633,7 @@
     "military-id"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -7538,7 +7664,7 @@
     "see-source"
    ],
    "scope": "nationwide",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "confidence": "community",
    "auto": true,
    "event_start": "2026-11-11",
@@ -9674,7 +9800,7 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "auto": true,
    "id": "auto-1-800-flowers-com",
    "name": "1-800-Flowers.com",
@@ -9699,12 +9825,12 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "auto": true,
    "id": "auto-adidas",
    "name": "Adidas",
    "category": "retail",
-   "offer": "30% off with the military discount, as reported by 11 independent directories (dealhack.com, hip2save.com, wearethemighty.com, dealnews.com, militaryfamilies.com, operationmilitarykids.org, vetunlock.com, guidetobargain.com, savingsgrove.com, veteransbenefitskb.com, storepolicies.com). Confirm current terms and who qualifies before buying.",
+   "offer": "30% off with the military discount, as reported by 12 independent directories (dealhack.com, hip2save.com, va.gov, wearethemighty.com, dealnews.com, militaryfamilies.com, operationmilitarykids.org, vetunlock.com, guidetobargain.com, savingsgrove.com, veteransbenefitskb.com, storepolicies.com). Confirm current terms and who qualifies before buying.",
    "percent": 30,
    "percent_up": false,
    "verified_by": "two directories",
@@ -9713,6 +9839,7 @@
    "sources": [
     "https://dealhack.com/blog/military-discounts-guide#:~:text=Adidas",
     "https://hip2save.com/deals/military-discounts/#:~:text=Adidas",
+    "https://news.va.gov/85765/veteran-discounts-available-year-round/#:~:text=Adidas",
     "https://www.wearethemighty.com/entertainment/our-huge-list-of-year-round-military-freebies-discounts-and-deals/#:~:text=Adidas",
     "https://www.dealnews.com/features/Oorah-Ka-Ching-Guide-to-Military-Discounts/1114657.html#:~:text=adidas",
     "https://militaryfamilies.com/?p=32765#:~:text=Adidas",
@@ -9733,7 +9860,7 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "auto": true,
    "id": "auto-alpha-industries",
    "name": "Alpha Industries",
@@ -9759,12 +9886,12 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "auto": true,
    "id": "auto-alpine-rings",
    "name": "Alpine Rings",
    "category": "apparel",
-   "offer": "30% off with the military discount. Confirmed on the brand's own page; also listed by dealhack.com, veteransbenefitskb.com. Confirm current terms and who qualifies before buying.",
+   "offer": "30% off with the military discount. Confirmed on the brand's own page; also listed by dealhack.com, va.gov, veteransbenefitskb.com. Confirm current terms and who qualifies before buying.",
    "percent": 30,
    "percent_up": false,
    "verified_by": "brand page",
@@ -9773,6 +9900,7 @@
    "sources": [
     "https://alpinerings.com/pages/military-and-first-responder-discounts",
     "https://dealhack.com/blog/military-discounts-guide#:~:text=Alpine%20Rings",
+    "https://news.va.gov/85765/veteran-discounts-available-year-round/#:~:text=Alpine%20Rings",
     "https://www.veteransbenefitskb.com/discounts-deals#:~:text=Alpine%20Rings"
    ],
    "kind": "crawled"
@@ -9785,12 +9913,12 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "auto": true,
    "id": "auto-asics",
    "name": "ASICS",
    "category": "apparel",
-   "offer": "40% off with the military discount, as reported by 6 independent directories (wearethemighty.com, dealnews.com, militaryfamilies.com, vetunlock.com, hip2save.com, veteransbenefitskb.com). Confirm current terms and who qualifies before buying.",
+   "offer": "40% off with the military discount, as reported by 7 independent directories (wearethemighty.com, dealnews.com, militaryfamilies.com, vetunlock.com, hip2save.com, va.gov, veteransbenefitskb.com). Confirm current terms and who qualifies before buying.",
    "percent": 40,
    "percent_up": false,
    "verified_by": "two directories",
@@ -9803,6 +9931,7 @@
     "https://militaryfamilies.com/?p=32765#:~:text=ASICS",
     "https://vetunlock.com/blog/year-round-veteran-discounts-2026-complete-guide#:~:text=Asics",
     "https://hip2save.com/deals/military-discounts/#:~:text=ASICS",
+    "https://news.va.gov/85765/veteran-discounts-available-year-round/#:~:text=Asics",
     "https://www.veteransbenefitskb.com/discounts-deals#:~:text=Asics"
    ],
    "kind": "crawled"
@@ -9815,12 +9944,12 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "auto": true,
    "id": "auto-at-t",
    "name": "AT&T",
    "category": "technology",
-   "offer": "25% off with the military discount, as reported by 5 independent directories (wearethemighty.com, dealnews.com, vetunlock.com, savingsgrove.com, baseneed.com). Confirm current terms and who qualifies before buying.",
+   "offer": "25% off with the military discount, as reported by 6 independent directories (va.gov, wearethemighty.com, dealnews.com, vetunlock.com, savingsgrove.com, baseneed.com). Confirm current terms and who qualifies before buying.",
    "percent": 25,
    "percent_up": false,
    "verified_by": "two directories",
@@ -9828,6 +9957,7 @@
    "source_url": "https://www.att.com/offers/discount-program/military-discount/",
    "sources": [
     "https://www.att.com/offers/discount-program/military-discount/",
+    "https://news.va.gov/85765/veteran-discounts-available-year-round/#:~:text=AT%26T",
     "https://www.wearethemighty.com/entertainment/our-huge-list-of-year-round-military-freebies-discounts-and-deals/#:~:text=AT%26T",
     "https://www.dealnews.com/features/Oorah-Ka-Ching-Guide-to-Military-Discounts/1114657.html#:~:text=AT%26T",
     "https://vetunlock.com/blog/year-round-veteran-discounts-2026-complete-guide#:~:text=AT%26T",
@@ -9844,7 +9974,7 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "auto": true,
    "id": "auto-avis",
    "name": "Avis",
@@ -9870,7 +10000,7 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "auto": true,
    "id": "auto-bear-mattress",
    "name": "Bear Mattress",
@@ -9895,12 +10025,12 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "auto": true,
    "id": "auto-beard-sorcery",
    "name": "Beard Sorcery",
-   "category": "health",
-   "offer": "25% off with the military discount. Confirmed on the brand's own page; also listed by veteransbenefitskb.com. Confirm current terms and who qualifies before buying.",
+   "category": "retail",
+   "offer": "25% off with the military discount. Confirmed on the brand's own page; also listed by va.gov, veteransbenefitskb.com. Confirm current terms and who qualifies before buying.",
    "percent": 25,
    "percent_up": false,
    "verified_by": "brand page",
@@ -9908,6 +10038,7 @@
    "source_url": "https://beardsorcery.com/military",
    "sources": [
     "https://beardsorcery.com/military",
+    "https://news.va.gov/85765/veteran-discounts-available-year-round/#:~:text=Beard%20Sorcery",
     "https://www.veteransbenefitskb.com/discounts-deals#:~:text=Beard%20Sorcery"
    ],
    "kind": "crawled"
@@ -9920,7 +10051,7 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "auto": true,
    "id": "auto-berklee-online",
    "name": "Berklee Online",
@@ -9945,7 +10076,7 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "auto": true,
    "id": "auto-bioionic",
    "name": "Bioionic",
@@ -9970,7 +10101,58 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
+   "auto": true,
+   "id": "auto-birch",
+   "name": "Birch",
+   "category": "retail",
+   "offer": "25% off with the military discount, as reported by 2 independent directories (veteransbenefitskb.com, va.gov). Confirm current terms and who qualifies before buying.",
+   "percent": 25,
+   "percent_up": false,
+   "verified_by": "two directories",
+   "confidence": "community",
+   "source_url": "https://birchliving.com/pages/discount-military?irclickid=XCYTeny2vxyLU6V0MdV3iVCmUkETRlxmEUgW0o0&irgwc=1",
+   "sources": [
+    "https://birchliving.com/pages/discount-military?irclickid=XCYTeny2vxyLU6V0MdV3iVCmUkETRlxmEUgW0o0&irgwc=1",
+    "https://www.veteransbenefitskb.com/discounts-deals#:~:text=Birch",
+    "https://news.va.gov/85765/veteran-discounts-available-year-round/#:~:text=Birch"
+   ],
+   "kind": "crawled"
+  },
+  {
+   "eligibility": [
+    "military"
+   ],
+   "verification": [
+    "see-source"
+   ],
+   "scope": "online",
+   "last_verified": "2026-12-18",
+   "auto": true,
+   "id": "auto-brooks-running",
+   "name": "Brooks Running",
+   "category": "apparel",
+   "offer": "25% off with the military discount, as reported by 2 independent directories (va.gov, veteransbenefitskb.com). Confirm current terms and who qualifies before buying.",
+   "percent": 25,
+   "percent_up": false,
+   "verified_by": "two directories",
+   "confidence": "community",
+   "source_url": "https://news.va.gov/85765/veteran-discounts-available-year-round/#:~:text=Brooks%20Running",
+   "sources": [
+    "https://news.va.gov/85765/veteran-discounts-available-year-round/#:~:text=Brooks%20Running",
+    "https://www.veteransbenefitskb.com/discounts-deals#:~:text=Brooks%20Running"
+   ],
+   "kind": "crawled"
+  },
+  {
+   "eligibility": [
+    "military"
+   ],
+   "verification": [
+    "see-source"
+   ],
+   "scope": "online",
+   "last_verified": "2026-12-18",
    "auto": true,
    "id": "auto-budget",
    "name": "Budget",
@@ -9996,7 +10178,7 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "auto": true,
    "id": "auto-budget-car-rental",
    "name": "Budget Car Rental",
@@ -10006,9 +10188,9 @@
    "percent_up": true,
    "verified_by": "brand page",
    "confidence": "official",
-   "source_url": "https://www.budget.com/en/offers/partner-offers/25-off-car-rentals-for-military-veterans?x-target=euwest-30",
+   "source_url": "https://go.budget.com/en/offers/partner-offers/25-off-car-rentals-for-military-veterans?x-target=global-30",
    "sources": [
-    "https://www.budget.com/en/offers/partner-offers/25-off-car-rentals-for-military-veterans?x-target=euwest-30",
+    "https://go.budget.com/en/offers/partner-offers/25-off-car-rentals-for-military-veterans?x-target=global-30",
     "https://dealhack.com/blog/military-discounts-guide#:~:text=Budget%20Car%20Rental"
    ],
    "kind": "crawled"
@@ -10021,7 +10203,7 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "auto": true,
    "id": "auto-butchart-gardens",
    "name": "Butchart Gardens",
@@ -10046,7 +10228,7 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "auto": true,
    "id": "auto-carhartt",
    "name": "Carhartt",
@@ -10071,7 +10253,7 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "auto": true,
    "id": "auto-codecademy",
    "name": "Codecademy",
@@ -10096,7 +10278,33 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
+   "auto": true,
+   "id": "auto-disney",
+   "name": "Disney+",
+   "category": "technology",
+   "offer": "25% off with the military discount, as reported by 2 independent directories (va.gov, veteransbenefitskb.com). Confirm current terms and who qualifies before buying.",
+   "percent": 25,
+   "percent_up": false,
+   "verified_by": "two directories",
+   "confidence": "community",
+   "source_url": "https://www.shopmyexchange.com/disney-military-exclusive-offer/3255283",
+   "sources": [
+    "https://www.shopmyexchange.com/disney-military-exclusive-offer/3255283",
+    "https://news.va.gov/85765/veteran-discounts-available-year-round/#:~:text=Disney%2B",
+    "https://www.veteransbenefitskb.com/discounts-deals#:~:text=Disney%2B"
+   ],
+   "kind": "crawled"
+  },
+  {
+   "eligibility": [
+    "military"
+   ],
+   "verification": [
+    "see-source"
+   ],
+   "scope": "online",
+   "last_verified": "2026-12-18",
    "auto": true,
    "id": "auto-eset",
    "name": "ESET",
@@ -10121,7 +10329,7 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "auto": true,
    "id": "auto-florence-marine-x",
    "name": "Florence Marine X",
@@ -10146,7 +10354,7 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "auto": true,
    "id": "auto-flying-squirrel-trampoline-park",
    "name": "Flying Squirrel Trampoline Park",
@@ -10171,7 +10379,7 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "auto": true,
    "id": "auto-ford-s-theatre",
    "name": "Ford's Theatre",
@@ -10196,12 +10404,12 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "auto": true,
    "id": "auto-gelpro",
    "name": "GelPro",
    "category": "services",
-   "offer": "25% off with the military discount. Confirmed on the brand's own page; also listed by dealhack.com, sheerid.com, veteransbenefitskb.com. Confirm current terms and who qualifies before buying.",
+   "offer": "25% off with the military discount. Confirmed on the brand's own page; also listed by dealhack.com, va.gov, sheerid.com, veteransbenefitskb.com. Confirm current terms and who qualifies before buying.",
    "percent": 25,
    "percent_up": false,
    "verified_by": "brand page",
@@ -10210,6 +10418,7 @@
    "sources": [
     "https://www.gelpro.com/military-discounts/",
     "https://dealhack.com/blog/military-discounts-guide#:~:text=GelPro",
+    "https://news.va.gov/85765/veteran-discounts-available-year-round/#:~:text=GelPro",
     "https://www.sheerid.com/?p=71432#:~:text=Gelpro",
     "https://www.veteransbenefitskb.com/discounts-deals#:~:text=Gel%20Pro"
    ],
@@ -10223,12 +10432,12 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "auto": true,
    "id": "auto-great-wolf-lodge",
    "name": "Great Wolf Lodge",
    "category": "services",
-   "offer": "Up to 40% off with the military discount. Confirmed on the brand's own page; also listed by hip2save.com, couponfollow.com, veteransbenefitskb.com, dealhack.com, wearethemighty.com, dealnews.com. Confirm current terms and who qualifies before buying.",
+   "offer": "Up to 40% off with the military discount. Confirmed on the brand's own page; also listed by hip2save.com, va.gov, couponfollow.com, veteransbenefitskb.com, dealhack.com, wearethemighty.com, dealnews.com. Confirm current terms and who qualifies before buying.",
    "percent": 40,
    "percent_up": true,
    "verified_by": "brand page",
@@ -10237,6 +10446,7 @@
    "sources": [
     "https://www.greatwolf.com/deals/heroes",
     "https://hip2save.com/deals/military-discounts/#:~:text=Great%20Wolf%20Lodge",
+    "https://news.va.gov/85765/veteran-discounts-available-year-round/#:~:text=Great%20Wolf%20Lodge",
     "https://couponfollow.com/research/best-military-discounts#:~:text=Great%20Wolf%20Lodge",
     "https://www.veteransbenefitskb.com/discounts-deals#:~:text=Great%20Wolf%20Lodge",
     "https://dealhack.com/blog/military-discounts-guide#:~:text=Great%20Wolf%20Lodge",
@@ -10253,7 +10463,7 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "auto": true,
    "id": "auto-harry-david",
    "name": "Harry & David",
@@ -10278,7 +10488,7 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "auto": true,
    "id": "auto-helix-mattress-helix-mattress",
    "name": "Helix Mattress Helix Mattress",
@@ -10303,7 +10513,33 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
+   "auto": true,
+   "id": "auto-helix-sleep",
+   "name": "Helix Sleep",
+   "category": "retail",
+   "offer": "30% off with the military discount, as reported by 2 independent directories (va.gov, veteransbenefitskb.com). Confirm current terms and who qualifies before buying.",
+   "percent": 30,
+   "percent_up": false,
+   "verified_by": "two directories",
+   "confidence": "community",
+   "source_url": "https://helixsleep.com/pages/military-discount?irgwc=1&irclickid=zc%3AxRfy2qxyLRkt0TbWK8Xs3UkETRlW3EUgW0o0",
+   "sources": [
+    "https://helixsleep.com/pages/military-discount?irgwc=1&irclickid=zc%3AxRfy2qxyLRkt0TbWK8Xs3UkETRlW3EUgW0o0",
+    "https://news.va.gov/85765/veteran-discounts-available-year-round/#:~:text=Helix",
+    "https://www.veteransbenefitskb.com/discounts-deals#:~:text=Helix%20Sleep"
+   ],
+   "kind": "crawled"
+  },
+  {
+   "eligibility": [
+    "military"
+   ],
+   "verification": [
+    "see-source"
+   ],
+   "scope": "online",
+   "last_verified": "2026-12-18",
    "auto": true,
    "id": "auto-hellofresh",
    "name": "HelloFresh",
@@ -10328,18 +10564,19 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "auto": true,
    "id": "auto-helly-hansen",
    "name": "Helly Hansen",
-   "category": "services",
-   "offer": "25% off with the military discount, as reported by 2 independent directories (dealnews.com, sheerid.com). Confirm current terms and who qualifies before buying.",
-   "percent": 25,
+   "category": "apparel",
+   "offer": "35% off with the military discount, as reported by 3 independent directories (va.gov, dealnews.com, sheerid.com). Confirm current terms and who qualifies before buying.",
+   "percent": 35,
    "percent_up": false,
    "verified_by": "two directories",
    "confidence": "community",
-   "source_url": "https://www.dealnews.com/features/Oorah-Ka-Ching-Guide-to-Military-Discounts/1114657.html#:~:text=Helly%20Hansen",
+   "source_url": "https://news.va.gov/85765/veteran-discounts-available-year-round/#:~:text=Helly%20Hansen",
    "sources": [
+    "https://news.va.gov/85765/veteran-discounts-available-year-round/#:~:text=Helly%20Hansen",
     "https://www.dealnews.com/features/Oorah-Ka-Ching-Guide-to-Military-Discounts/1114657.html#:~:text=Helly%20Hansen",
     "https://www.sheerid.com/?p=71432#:~:text=Helly%20Hansen"
    ],
@@ -10353,7 +10590,7 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "auto": true,
    "id": "auto-helm-audio",
    "name": "HELM Audio",
@@ -10378,7 +10615,7 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "auto": true,
    "id": "auto-houston-zoo",
    "name": "Houston Zoo",
@@ -10403,18 +10640,19 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "auto": true,
    "id": "auto-hp-hewlett-packard",
    "name": "HP (Hewlett Packard)",
    "category": "technology",
-   "offer": "Up to 40% off with the military discount, as reported by 2 independent directories (wearethemighty.com, dealnews.com). Confirm current terms and who qualifies before buying.",
+   "offer": "Up to 40% off with the military discount, as reported by 3 independent directories (va.gov, wearethemighty.com, dealnews.com). Confirm current terms and who qualifies before buying.",
    "percent": 40,
    "percent_up": true,
    "verified_by": "two directories",
    "confidence": "community",
-   "source_url": "https://www.wearethemighty.com/entertainment/our-huge-list-of-year-round-military-freebies-discounts-and-deals/#:~:text=HP",
+   "source_url": "https://news.va.gov/85765/veteran-discounts-available-year-round/#:~:text=HP",
    "sources": [
+    "https://news.va.gov/85765/veteran-discounts-available-year-round/#:~:text=HP",
     "https://www.wearethemighty.com/entertainment/our-huge-list-of-year-round-military-freebies-discounts-and-deals/#:~:text=HP",
     "https://www.dealnews.com/features/Oorah-Ka-Ching-Guide-to-Military-Discounts/1114657.html#:~:text=HP"
    ],
@@ -10428,19 +10666,21 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "auto": true,
    "id": "auto-hulu",
    "name": "Hulu",
    "category": "technology",
-   "offer": "25% off with the military discount, as reported by 2 independent directories (hip2save.com, veteransbenefitskb.com). Confirm current terms and who qualifies before buying.",
+   "offer": "25% off with the military discount, as reported by 3 independent directories (hip2save.com, va.gov, veteransbenefitskb.com). Confirm current terms and who qualifies before buying.",
    "percent": 25,
    "percent_up": false,
    "verified_by": "two directories",
    "confidence": "community",
-   "source_url": "https://hip2save.com/deals/military-discounts/#:~:text=Hulu",
+   "source_url": "https://www.aafes.com/exchange-stores/patrons.htm",
    "sources": [
+    "https://www.aafes.com/exchange-stores/patrons.htm",
     "https://hip2save.com/deals/military-discounts/#:~:text=Hulu",
+    "https://news.va.gov/85765/veteran-discounts-available-year-round/#:~:text=Hulu",
     "https://www.veteransbenefitskb.com/discounts-deals#:~:text=Hulu"
    ],
    "kind": "crawled"
@@ -10453,7 +10693,32 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
+   "auto": true,
+   "id": "auto-jungle-island",
+   "name": "Jungle Island",
+   "category": "attractions",
+   "offer": "50% off with the military discount. Confirmed on the brand's own page; also listed by dealhack.com. Confirm current terms and who qualifies before buying.",
+   "percent": 50,
+   "percent_up": false,
+   "verified_by": "brand page",
+   "confidence": "official",
+   "source_url": "https://www.jungleisland.com/discounts/",
+   "sources": [
+    "https://www.jungleisland.com/discounts/",
+    "https://dealhack.com/blog/military-discounts-guide#:~:text=Jungle%20Island"
+   ],
+   "kind": "crawled"
+  },
+  {
+   "eligibility": [
+    "military"
+   ],
+   "verification": [
+    "see-source"
+   ],
+   "scope": "online",
+   "last_verified": "2026-12-18",
    "auto": true,
    "id": "auto-kawaii-stop",
    "name": "Kawaii Stop",
@@ -10478,7 +10743,7 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "auto": true,
    "id": "auto-leatherman",
    "name": "Leatherman",
@@ -10505,7 +10770,32 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
+   "auto": true,
+   "id": "auto-mlb-tv",
+   "name": "MLB TV",
+   "category": "technology",
+   "offer": "35% off with the military discount. Confirmed on the brand's own page; also listed by va.gov. Confirm current terms and who qualifies before buying.",
+   "percent": 35,
+   "percent_up": false,
+   "verified_by": "brand page",
+   "confidence": "official",
+   "source_url": "https://www.mlb.com/news/us-military-college-students-eligible-for-mlbtv-discount/c-119835004",
+   "sources": [
+    "https://www.mlb.com/news/us-military-college-students-eligible-for-mlbtv-discount/c-119835004",
+    "https://news.va.gov/85765/veteran-discounts-available-year-round/#:~:text=MLB%20TV"
+   ],
+   "kind": "crawled"
+  },
+  {
+   "eligibility": [
+    "military"
+   ],
+   "verification": [
+    "see-source"
+   ],
+   "scope": "online",
+   "last_verified": "2026-12-18",
    "auto": true,
    "id": "auto-mountain-khakis",
    "name": "Mountain Khakis",
@@ -10530,7 +10820,7 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "auto": true,
    "id": "auto-new-balance",
    "name": "New Balance",
@@ -10555,7 +10845,7 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "auto": true,
    "id": "auto-nutrex",
    "name": "Nutrex",
@@ -10580,12 +10870,12 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "auto": true,
    "id": "auto-oakley",
    "name": "Oakley",
-   "category": "services",
-   "offer": "Up to 50% off with the military discount, as reported by 4 independent directories (dealnews.com, operationmilitarykids.org, vetunlock.com, veteransbenefitskb.com). Confirm current terms and who qualifies before buying.",
+   "category": "retail",
+   "offer": "Up to 50% off with the military discount, as reported by 5 independent directories (dealnews.com, va.gov, operationmilitarykids.org, vetunlock.com, veteransbenefitskb.com). Confirm current terms and who qualifies before buying.",
    "percent": 50,
    "percent_up": true,
    "verified_by": "two directories",
@@ -10593,6 +10883,7 @@
    "source_url": "https://www.dealnews.com/features/Oorah-Ka-Ching-Guide-to-Military-Discounts/1114657.html#:~:text=Oakley",
    "sources": [
     "https://www.dealnews.com/features/Oorah-Ka-Ching-Guide-to-Military-Discounts/1114657.html#:~:text=Oakley",
+    "https://news.va.gov/85765/veteran-discounts-available-year-round/#:~:text=Oakley",
     "https://www.operationmilitarykids.org/military-veterans-discounts/#:~:text=Oakley",
     "https://vetunlock.com/blog/year-round-veteran-discounts-2026-complete-guide#:~:text=Oakley",
     "https://www.veteransbenefitskb.com/discounts-deals#:~:text=Oakley"
@@ -10607,7 +10898,7 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "auto": true,
    "id": "auto-oakley-standard-issue",
    "name": "Oakley Standard Issue",
@@ -10632,19 +10923,21 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "auto": true,
    "id": "auto-paramount",
    "name": "Paramount+",
    "category": "technology",
-   "offer": "50% off with the military discount, as reported by 5 independent directories (hip2save.com, dealnews.com, sheerid.com, savingsgrove.com, veteransbenefitskb.com). Confirm current terms and who qualifies before buying.",
+   "offer": "50% off with the military discount, as reported by 6 independent directories (hip2save.com, va.gov, dealnews.com, sheerid.com, savingsgrove.com, veteransbenefitskb.com). Confirm current terms and who qualifies before buying.",
    "percent": 50,
    "percent_up": false,
    "verified_by": "two directories",
    "confidence": "community",
-   "source_url": "https://hip2save.com/deals/military-discounts/#:~:text=Paramount%2B",
+   "source_url": "https://services.sheerid.com/verify/635044dddc9b1e36a888e212/?layout=landing&gclsrc=aw.ds&ds_rl=1289065&ftag=PPM-02-10cbc4c&vndid=google$null$null$paramount%20plus%20veterans%20discount&gad_source=1&gad_campaignid=17873670690&gbraid=0AAAAADtO7xETLApVPZZmbLuTS_UN-AZ7E#:~:text=Paramount%2B",
    "sources": [
+    "https://services.sheerid.com/verify/635044dddc9b1e36a888e212/?layout=landing&gclsrc=aw.ds&ds_rl=1289065&ftag=PPM-02-10cbc4c&vndid=google$null$null$paramount%20plus%20veterans%20discount&gad_source=1&gad_campaignid=17873670690&gbraid=0AAAAADtO7xETLApVPZZmbLuTS_UN-AZ7E#:~:text=Paramount%2B",
     "https://hip2save.com/deals/military-discounts/#:~:text=Paramount%2B",
+    "https://news.va.gov/85765/veteran-discounts-available-year-round/#:~:text=Paramount%2B",
     "https://www.dealnews.com/features/Oorah-Ka-Ching-Guide-to-Military-Discounts/1114657.html#:~:text=Paramount%20Plus",
     "https://www.sheerid.com/?p=71432#:~:text=Paramount%2B",
     "https://savingsgrove.com/blogs/guides/military-discount-list#:~:text=Paramount%2B",
@@ -10660,7 +10953,57 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
+   "auto": true,
+   "id": "auto-pods",
+   "name": "PODS",
+   "category": "retail",
+   "offer": "Up to 30% off with the military discount. Confirmed on the brand's own page; also listed by va.gov. Confirm current terms and who qualifies before buying.",
+   "percent": 30,
+   "percent_up": true,
+   "verified_by": "brand page",
+   "confidence": "official",
+   "source_url": "https://www.pods.com/partners/military",
+   "sources": [
+    "https://www.pods.com/partners/military",
+    "https://news.va.gov/85765/veteran-discounts-available-year-round/#:~:text=PODS"
+   ],
+   "kind": "crawled"
+  },
+  {
+   "eligibility": [
+    "military"
+   ],
+   "verification": [
+    "see-source"
+   ],
+   "scope": "online",
+   "last_verified": "2026-12-18",
+   "auto": true,
+   "id": "auto-pure-flix",
+   "name": "Pure Flix",
+   "category": "technology",
+   "offer": "50% off with the military discount. Confirmed on the brand's own page; also listed by va.gov. Confirm current terms and who qualifies before buying.",
+   "percent": 50,
+   "percent_up": false,
+   "verified_by": "brand page",
+   "confidence": "official",
+   "source_url": "https://www.pureflix.com/service-plans",
+   "sources": [
+    "https://www.pureflix.com/service-plans",
+    "https://news.va.gov/85765/veteran-discounts-available-year-round/#:~:text=Pure%20Flix"
+   ],
+   "kind": "crawled"
+  },
+  {
+   "eligibility": [
+    "military"
+   ],
+   "verification": [
+    "see-source"
+   ],
+   "scope": "online",
+   "last_verified": "2026-12-18",
    "auto": true,
    "id": "auto-reebok",
    "name": "Reebok",
@@ -10689,12 +11032,37 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
+   "auto": true,
+   "id": "auto-roboform",
+   "name": "RoboForm",
+   "category": "retail",
+   "offer": "Up to 40% off with the military discount. Confirmed on the brand's own page; also listed by va.gov. Confirm current terms and who qualifies before buying.",
+   "percent": 40,
+   "percent_up": true,
+   "verified_by": "brand page",
+   "confidence": "official",
+   "source_url": "https://www.roboform.com/military-discount",
+   "sources": [
+    "https://www.roboform.com/military-discount",
+    "https://news.va.gov/85765/veteran-discounts-available-year-round/#:~:text=RoboForm"
+   ],
+   "kind": "crawled"
+  },
+  {
+   "eligibility": [
+    "military"
+   ],
+   "verification": [
+    "see-source"
+   ],
+   "scope": "online",
+   "last_verified": "2026-12-18",
    "auto": true,
    "id": "auto-samsung",
    "name": "Samsung",
    "category": "technology",
-   "offer": "Up to 30% off with the military discount. Confirmed on the brand's own page; also listed by dealhack.com, hip2save.com, wearethemighty.com, dealnews.com, guidetobargain.com, savingsgrove.com, veteransbenefitskb.com. Confirm current terms and who qualifies before buying.",
+   "offer": "Up to 30% off with the military discount. Confirmed on the brand's own page; also listed by dealhack.com, hip2save.com, va.gov, wearethemighty.com, dealnews.com, guidetobargain.com, savingsgrove.com, veteransbenefitskb.com. Confirm current terms and who qualifies before buying.",
    "percent": 30,
    "percent_up": true,
    "verified_by": "brand page",
@@ -10704,6 +11072,7 @@
     "https://www.samsung.com/us/shop/offer-program/military/",
     "https://dealhack.com/blog/military-discounts-guide#:~:text=Samsung",
     "https://hip2save.com/deals/military-discounts/#:~:text=Samsung",
+    "https://news.va.gov/85765/veteran-discounts-available-year-round/#:~:text=Samsung",
     "https://www.wearethemighty.com/entertainment/our-huge-list-of-year-round-military-freebies-discounts-and-deals/#:~:text=Samsung",
     "https://www.dealnews.com/features/Oorah-Ka-Ching-Guide-to-Military-Discounts/1114657.html#:~:text=Samsung",
     "https://guidetobargain.com/guides/military-discounts#:~:text=Samsung",
@@ -10720,12 +11089,12 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "auto": true,
    "id": "auto-siriusxm",
    "name": "SiriusXM",
-   "category": "services",
-   "offer": "25% off with the military discount. Confirmed on the brand's own page; also listed by dealnews.com, sheerid.com, veteransbenefitskb.com. Confirm current terms and who qualifies before buying.",
+   "category": "technology",
+   "offer": "25% off with the military discount. Confirmed on the brand's own page; also listed by va.gov, dealnews.com, sheerid.com, veteransbenefitskb.com. Confirm current terms and who qualifies before buying.",
    "percent": 25,
    "percent_up": false,
    "verified_by": "brand page",
@@ -10733,6 +11102,7 @@
    "source_url": "https://www.siriusxm.com/offers/military",
    "sources": [
     "https://www.siriusxm.com/offers/military",
+    "https://news.va.gov/85765/veteran-discounts-available-year-round/#:~:text=Sirius%20XM",
     "https://www.dealnews.com/features/Oorah-Ka-Ching-Guide-to-Military-Discounts/1114657.html#:~:text=SiriusXM",
     "https://www.sheerid.com/?p=71432#:~:text=SiriusXM",
     "https://www.veteransbenefitskb.com/discounts-deals#:~:text=Sirius%20XM"
@@ -10747,7 +11117,7 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "auto": true,
    "id": "auto-siriusxm-radio",
    "name": "SiriusXM Radio",
@@ -10772,7 +11142,7 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "auto": true,
    "id": "auto-t-mobile",
    "name": "T-Mobile",
@@ -10798,12 +11168,12 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "auto": true,
    "id": "auto-take-5-oil-change",
    "name": "Take 5 Oil Change",
    "category": "services",
-   "offer": "25% off with the military discount. Confirmed on the brand's own page; also listed by veteransbenefitskb.com. Confirm current terms and who qualifies before buying.",
+   "offer": "25% off with the military discount. Confirmed on the brand's own page; also listed by va.gov, veteransbenefitskb.com. Confirm current terms and who qualifies before buying.",
    "percent": 25,
    "percent_up": false,
    "verified_by": "brand page",
@@ -10811,6 +11181,7 @@
    "source_url": "https://www.take5.com/newsroom/veterans-discount/",
    "sources": [
     "https://www.take5.com/newsroom/veterans-discount/",
+    "https://news.va.gov/85765/veteran-discounts-available-year-round/#:~:text=Take%205%20Oil%20Change",
     "https://www.veteransbenefitskb.com/discounts-deals#:~:text=Take%205%20Oil%20Change"
    ],
    "kind": "crawled"
@@ -10823,7 +11194,7 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "auto": true,
    "id": "auto-tarte-cosmetics",
    "name": "Tarte Cosmetics",
@@ -10848,12 +11219,12 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "auto": true,
    "id": "auto-tough-mudder",
    "name": "Tough Mudder",
    "category": "services",
-   "offer": "Up to 25% off with the military discount. Confirmed on the brand's own page; also listed by dealhack.com, veteransbenefitskb.com. Confirm current terms and who qualifies before buying.",
+   "offer": "Up to 25% off with the military discount. Confirmed on the brand's own page; also listed by dealhack.com, va.gov, veteransbenefitskb.com. Confirm current terms and who qualifies before buying.",
    "percent": 25,
    "percent_up": true,
    "verified_by": "brand page",
@@ -10862,6 +11233,7 @@
    "sources": [
     "https://toughmudder.com/tough-mudder-discounts/",
     "https://dealhack.com/blog/military-discounts-guide#:~:text=Tough%20Mudder",
+    "https://news.va.gov/85765/veteran-discounts-available-year-round/#:~:text=Tough%20Mudder",
     "https://www.veteransbenefitskb.com/discounts-deals#:~:text=Tough%20Mudder"
    ],
    "kind": "crawled"
@@ -10874,7 +11246,7 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "auto": true,
    "id": "auto-tri-county-humane-society",
    "name": "Tri-County Humane Society",
@@ -10899,12 +11271,12 @@
     "see-source"
    ],
    "scope": "online",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-18",
    "auto": true,
    "id": "auto-untuckit",
    "name": "UNTUCKit",
    "category": "retail",
-   "offer": "25% off with the military discount. Confirmed on the brand's own page; also listed by dealhack.com, military.com, veteransbenefitskb.com. Confirm current terms and who qualifies before buying.",
+   "offer": "25% off with the military discount. Confirmed on the brand's own page; also listed by dealhack.com, military.com, va.gov, veteransbenefitskb.com. Confirm current terms and who qualifies before buying.",
    "percent": 25,
    "percent_up": false,
    "verified_by": "brand page",
@@ -10914,7 +11286,33 @@
     "https://www.untuckit.com/pages/military",
     "https://dealhack.com/blog/military-discounts-guide#:~:text=UNTUCKit",
     "https://www.military.com/discounts/best-military-discounts-clothes.html#:~:text=UNTUCKit",
+    "https://news.va.gov/85765/veteran-discounts-available-year-round/#:~:text=UNTUCKit",
     "https://www.veteransbenefitskb.com/discounts-deals#:~:text=Untuck%20It"
+   ],
+   "kind": "crawled"
+  },
+  {
+   "eligibility": [
+    "military"
+   ],
+   "verification": [
+    "see-source"
+   ],
+   "scope": "online",
+   "last_verified": "2026-12-18",
+   "auto": true,
+   "id": "auto-yardsigns-com",
+   "name": "Yardsigns.com",
+   "category": "retail",
+   "offer": "25% off with the military discount. Confirmed on the brand's own page; also listed by va.gov. Confirm current terms and who qualifies before buying.",
+   "percent": 25,
+   "percent_up": false,
+   "verified_by": "brand page",
+   "confidence": "official",
+   "source_url": "https://yardsigns.com/pages/discount-for-military-and-veterans",
+   "sources": [
+    "https://yardsigns.com/pages/discount-for-military-and-veterans",
+    "https://news.va.gov/85765/veteran-discounts-available-year-round/#:~:text=Yardsigns.com"
    ],
    "kind": "crawled"
   }
